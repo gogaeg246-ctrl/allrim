@@ -5,6 +5,7 @@
 """
 import json
 import re
+import time
 from urllib.parse import urljoin
 
 import requests
@@ -126,6 +127,19 @@ MELON_DETAIL = "https://ticket.melon.com/csoon/detail.htm?csoonId={id}"
 
 
 def melon_list():
+    """멜론은 일부 해외 서버를 가끔 막음(423) → 잠깐 쉬었다가 최대 3번 시도."""
+    last = None
+    for attempt in range(3):
+        try:
+            return _melon_once()
+        except Exception as e:  # noqa: BLE001
+            last = e
+            if attempt < 2:
+                time.sleep(20)
+    raise RuntimeError(f"{last} (3번 시도, 다음 실행 때 다시 시도)")
+
+
+def _melon_once():
     errors = []
     # 방법 1: 목록을 불러오는 ajax
     try:
@@ -221,7 +235,7 @@ def ticketlink_list(state):
 def main_part(text, title):
     """메뉴·옆 목록에 섞인 다른 공연 날짜를 피하려고, 본문(제목이 나오는 곳부터)만 잘라냄."""
     key = re.sub(r"\s+", " ", title)[:14].strip()
-    flat = text
+    flat = ""
     if key:
         lines = text.splitlines()
         for i, line in enumerate(lines):

@@ -8,24 +8,28 @@ KST = timezone(timedelta(hours=9))
 DATE_RE = re.compile(
     r"(?:(20\d{2})\s*[년./-]\s*)?"
     r"(\d{1,2})\s*[월./-]\s*(\d{1,2})\s*일?\.?\s*"
-    r"(?:\(\s*[월화수목금토일]\s*\)|[월화수목금토일]요일)?\s*"
+    r"(?:\(\s*(?:[월화수목금토일]|MON|TUE|WED|THU|FRI|SAT|SUN)[A-Z]*\.?\s*\)|[월화수목금토일]요일)?\s*"
     r"(?:(오전|오후|AM|PM|am|pm)\s*)?"
-    r"(\d{1,2})\s*(?::\s*(\d{2})|시\s*(?:(\d{1,2})\s*분)?)"
+    r"(\d{1,2})\s*(?::\s*(\d{2})|시\s*(?:(\d{1,2})\s*분)?|(?=\s*(?:AM|PM|am|pm)))"
+    r"(?:\s*(AM|PM|am|pm))?",
+    re.I,
 )
 
-PRESALE_WORDS = ("선예매", "팬클럽", "FAN CLUB", "FANCLUB", "멤버십 예매", "멤버십예매", "선 예매")
-GENERAL_WORDS = ("일반예매", "일반 예매", "일반 판매", "일반판매", "티켓오픈", "티켓 오픈", "예매 오픈", "예매오픈", "오픈일")
+PRESALE_WORDS = ("선예매", "팬클럽", "FAN CLUB", "FANCLUB", "멤버십 예매", "멤버십예매", "선 예매", "PRESALE", "PRE-SALE")
+GENERAL_WORDS = ("일반예매", "일반 예매", "일반 판매", "일반판매", "티켓오픈", "티켓 오픈", "예매 오픈", "예매오픈", "오픈일", "GENERAL SALE", "GENERAL TICKET", "TICKET OPEN")
 
 
 def _to_dt(m, now):
-    year, mon, day, ampm, hour, minute, minute2 = m.groups()
+    year, mon, day, ampm, hour, minute, minute2, ampm2 = m.groups()
+    ampm = ampm or ampm2
     mon, day, hour = int(mon), int(day), int(hour)
     minute = int(minute or minute2 or 0)
     if not (1 <= mon <= 12 and 1 <= day <= 31 and 0 <= hour <= 24 and minute < 60):
         return None
-    if ampm in ("오후", "PM", "pm") and hour < 12:
+    ampm = (ampm or "").upper()
+    if ampm in ("오후", "PM") and hour < 12:
         hour += 12
-    if ampm in ("오전", "AM", "am") and hour == 12:
+    if ampm in ("오전", "AM") and hour == 12:
         hour = 0
     if hour == 24:
         hour = 23
@@ -61,15 +65,18 @@ def extract_open_times(text, now=None):
     found = []
     for i, line in enumerate(lines):
         kind = None
-        if any(w in line.upper() if w.isascii() else w in line for w in PRESALE_WORDS):
+        up = line.upper()
+        if any(w in up for w in PRESALE_WORDS):
             kind = "선예매"
-        elif any(w in line for w in GENERAL_WORDS):
+        elif any(w in up for w in GENERAL_WORDS):
             kind = "일반예매"
         if not kind:
             continue
         # 같은 줄에 날짜가 없으면 다음 두 줄까지 봄
         chunk = " ".join(lines[i:i + 3]) if not find_dates(line, now) else line
         dates = find_dates(chunk, now)
+        # 마감 시각(23:59 등)과 이미 하루 넘게 지난 시각은 뺌
+        dates = [d for d in dates if d.minute != 59 and d > now - timedelta(days=1)]
         if dates:
             found.append((kind, dates[0]))
     # 중복 제거, 시간순
