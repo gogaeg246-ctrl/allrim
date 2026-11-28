@@ -1,0 +1,313 @@
+{
+ "ticketlink_last_id": 66670,
+ "seen": [
+  "interpark:55119",
+  "interpark:55121",
+  "ticketlink:66631",
+  "ticketlink:66632",
+  "ticketlink:66633",
+  "ticketlink:66635",
+  "ticketlink:66636",
+  "ticketlink:66637",
+  "ticketlink:66638",
+  "ticketlink:66639",
+  "ticketlink:66640",
+  "ticketlink:66641",
+  "ticketlink:66642",
+  "ticketlink:66643",
+  "ticketlink:66644",
+  "ticketlink:66645",
+  "ticketlink:66646",
+  "ticketlink:66647",
+  "ticketlink:66648",
+  "ticketlink:66649",
+  "ticketlink:66650",
+  "ticketlink:66651",
+  "ticketlink:66652",
+  "ticketlink:66653",
+  "ticketlink:66654",
+  "ticketlink:66655",
+  "ticketlink:66656",
+  "ticketlink:66657",
+  "ticketlink:66658",
+  "ticketlink:66659",
+  "ticketlink:66660",
+  "ticketlink:66661",
+  "ticketlink:66662",
+  "ticketlink:66663",
+  "ticketlink:66664",
+  "ticketlink:66665",
+  "ticketlink:66666",
+  "ticketlink:66667",
+  "ticketlink:66668",
+  "ticketlink:66669",
+  "ticketlink:66670"
+ ],
+ "hot": {
+  "ticketlink:66633": {
+   "id": "66633",
+   "title": "[단독판매] 2027 이준호 팬콘서트 [Twilight] 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66633",
+   "source": "ticketlink",
+   "times": [
+    [
+     "선예매",
+     "2026-12-01T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-03T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-04T10:00:00+09:00"
+    ]
+   ],
+   "venue": "티켓링크 라이브 아레나",
+   "limit": 1,
+   "views": 22199,
+   "genre": "팬미팅",
+   "exclusive": true,
+   "score": 10,
+   "reasons": [
+    "선예매",
+    "1인 1매",
+    "팬미팅",
+    "단독판매",
+    "조회 22,199"
+   ]
+  },
+  "ticketlink:66635": {
+   "id": "66635",
+   "title": "[단독판매] 2026 JEONG EUNJI ENCORE CONCERT 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66635",
+   "source": "ticketlink",
+   "times": [
+    [
+     "선예매",
+     "2026-11-30T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-03T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-03T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": 1,
+   "views": 6956,
+   "genre": "콘서트",
+   "exclusive": true,
+   "score": 8,
+   "reasons": [
+    "선예매",
+    "1인 1매",
+    "콘서트",
+    "단독판매"
+   ]
+  },
+  "ticketlink:66636": {
+   "id": "66636",
+   "title": "[단독판매] 2026 IDID FAN PARTY 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66636",
+   "source": "ticketlink",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T14:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-08T14:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-11T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-14T21:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-14T21:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-15T10:00:00+09:00"
+    ]
+   ],
+   "venue": "연세대학교 대강당",
+   "limit": 1,
+   "views": 1872,
+   "genre": "기타",
+   "exclusive": true,
+   "score": 6,
+   "reasons": [
+    "선예매",
+    "1인 1매",
+    "단독판매"
+   ]
+  },
+  "ticketlink:66637": {
+   "id": "66637",
+   "title": "[단독판매] 2026 CRAVITY CHRISTMAS FAN PARTY 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66637",
+   "source": "ticketlink",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T14:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-08T14:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-10T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-14T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-14T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-15T10:00:00+09:00"
+    ]
+   ],
+   "venue": "연세대학교 대강당",
+   "limit": 1,
+   "views": 2306,
+   "genre": "기타",
+   "exclusive": true,
+   "score": 6,
+   "reasons": [
+    "선예매",
+    "1인 1매",
+    "단독판매"
+   ]
+  },
+  "ticketlink:66638": {
+   "id": "66638",
+   "title": "[단독판매] 2026 MONSTA X KIHYUN FAN PARTY 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66638",
+   "source": "ticketlink",
+   "times": [
+    [
+     "선예매",
+     "2026-11-30T00:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-08T14:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-08T14:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-11T19:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-14T19:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-14T19:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-15T10:00:00+09:00"
+    ]
+   ],
+   "venue": "연세대학교 대강당",
+   "limit": 1,
+   "views": 5299,
+   "genre": "기타",
+   "exclusive": true,
+   "score": 6,
+   "reasons": [
+    "선예매",
+    "1인 1매",
+    "단독판매"
+   ]
+  },
+  "ticketlink:66663": {
+   "id": "66663",
+   "title": "마마무(MAMAMOO) 2026 WORLD TOUR [4WARD] FINALE in SEOUL 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66663",
+   "source": "ticketlink",
+   "times": [
+    [
+     "선예매",
+     "2026-11-30T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-04T00:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-04T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-07T10:00:00+09:00"
+    ]
+   ],
+   "venue": "티켓링크 라이브 아레나",
+   "limit": 2,
+   "views": 1260,
+   "genre": "콘서트",
+   "exclusive": false,
+   "score": 7,
+   "reasons": [
+    "선예매",
+    "1인 2매",
+    "콘서트"
+   ]
+  },
+  "ticketlink:66665": {
+   "id": "66665",
+   "title": "2027 뮤지컬 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66665",
+   "source": "ticketlink",
+   "times": [
+    [
+     "선예매",
+     "2026-12-09T14:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-15T11:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-15T14:00:00+09:00"
+    ]
+   ],
+   "venue": "이화여자대학교 삼성홀",
+   "limit": null,
+   "views": 635,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "score": 6,
+   "reasons": [
+    "선예매",
+    "뮤지컬",
+    "소규모 공연장"
+   ]
+  }
+ },
+ "last_summary": "2026-11-29"
+}
