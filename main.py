@@ -1,0 +1,162 @@
+"""매진 유력 티켓오픈 알림봇.
+
+python -m bot.main --mode run      # 새 공지 확인 → 알림 (+ 정해진 시각엔 요약)
+python -m bot.main --mode check    # 수집·점수만 출력 (전송·저장 안 함, 점검용)
+python -m bot.main --mode summary  # 지금 바로 요약 보내기
+"""
+import argparse
+import json
+import os
+import time
+from datetime import datetime, timedelta
+from pathlib import Path
+
+import yaml
+
+from . import sources, telegram
+from .parse import KST, parse_notice
+from .score import score_notice
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE_PATH = ROOT / "state.json"
+
+
+def load_cfg():
+    return yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
+
+
+def load_state():
+    if STATE_PATH.exists():
+        return json.loads(STATE_PATH.read_text(encoding="utf-8"))
+    return {}
+
+
+def save_state(st):
+    STATE_PATH.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def collect(state, log):
+    """모든 예매처 공지 목록 수집. 실패한 예매처는 건너뜀."""
+    out = []
+    jobs = [("interpark", sources.interpark_list),
+            ("melon", sources.melon_list),
+            ("ticketlink", lambda: sources.ticketlink_list(state))]
+    for name, fn in jobs:
+        try:
+            items, how = fn()
+            if name == "ticketlink":
+                ids = [int(i["id"]) for i in items if i["id"].isdigit()]
+                if ids:
+                    state["ticketlink_last_id"] = max(ids + [int(state.get("ticketlink_last_id") or 0)])
+                items = [i for i in items if "오픈" in i["title"]]
+            for i in items:
+                i["source"] = name
+            log(f"✅ {name}: {len(items)}건 ({how})")
+            out += items
+        except Exception as e:  # noqa: BLE001
+            log(f"❌ {name}: {e}")
+    return out
+
+
+def evaluate(item, cfg):
+    text = sources.fetch_detail(item)
+    info = parse_notice(item["title"], text)
+    score, reasons = score_notice(item["title"], text, info, cfg)
+    return {**{k: v for k, v in item.items() if k != "extra"}, **info,
+            "score": score, "reasons": reasons}
+
+
+def upcoming(state, start, end):
+    rows = []
+    for n in state.get("hot", {}).values():
+        for kind, iso in n.get("times", []):
+            dt = datetime.fromisoformat(iso)
+            if start <= dt < end:
+                rows.append((iso, n))
+    return sorted(rows, key=lambda r: r[0])
+
+
+def send_summary(state):
+    now = datetime.now(KST)
+    today = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    rows = upcoming(state, now, today + timedelta(days=2))
+    telegram.send(telegram.summary_message(f"{now.month}/{now.day} 오늘·내일 매진 유력 오픈", rows))
+    state["last_summary"] = now.date().isoformat()
+
+
+def prune(state):
+    """오픈이 지난 지 7일 넘은 공연은 정리."""
+    cutoff = datetime.now(KST) - timedelta(days=7)
+    hot = state.get("hot", {})
+    for key in list(hot):
+        times = [datetime.fromisoformat(t) for _, t in hot[key].get("times", [])]
+        if times and max(times) < cutoff:
+            del hot[key]
+    seen = state.get("seen", [])
+    state["seen"] = seen[-3000:]
+
+
+def run(mode):
+    cfg = load_cfg()
+    state = load_state()
+    logs = []
+    log = lambda m: (print(m), logs.append(m))  # noqa: E731
+
+    if mode == "summary":
+        send_summary(state); save_state(state); return
+
+    first_run = "seen" not in state
+    seen = set(state.get("seen", []))
+    items = collect(state, log)
+    new = [i for i in items if f"{i['source']}:{i['id']}" not in seen]
+    if mode == "check":
+        new = items[:15]  # 점검 모드는 앞쪽 몇 건만 자세히
+    log(f"새 공지 {len(new)}건 분석")
+
+    hot_new = []
+    for item in new:
+        n = evaluate(item, cfg)
+        time.sleep(0.7)  # 예매처 서버에 부담 주지 않게
+        mark = "🔥" if n["score"] >= cfg["threshold"] else "  "
+        log(f"{mark} {n['score']:>2}점 [{n['source']}] {n['title'][:50]} | "
+            f"{n['genre']} | {n['venue'][:20]} | {n['times']} | {', '.join(n['reasons'])}")
+        if mode == "check":
+            continue
+        key = f"{n['source']}:{n['id']}"
+        seen.add(key)
+        state.setdefault("seen", []).append(key)
+        if n["score"] >= cfg["threshold"]:
+            state.setdefault("hot", {})[key] = n
+            hot_new.append(n)
+
+    if mode == "check":
+        return
+
+    if first_run:
+        telegram.send(f"🤖 티켓오픈 알림봇 시작!\n현재 공지 {len(items)}건 중 매진 유력 {len(hot_new)}건을 찾았어요.\n"
+                      "지금부터 새 공지만 알려드릴게요.")
+        state["seen"] = sorted(seen)
+        send_summary(state)
+    else:
+        for n in hot_new:
+            telegram.send(telegram.notice_message(n))
+            time.sleep(1)
+
+    now = datetime.now(KST)
+    if now.hour >= cfg.get("summary_hour", 9) and state.get("last_summary") != now.date().isoformat():
+        send_summary(state)
+
+    # 3개 예매처가 전부 실패하면 알려줌 (하루 한 번)
+    if all(l.startswith("❌") for l in logs[:3]) and state.get("last_error_alert") != now.date().isoformat():
+        telegram.send("⚠️ 티켓 알림봇: 예매처 공지를 하나도 못 가져왔어요. GitHub Actions 로그를 확인해 주세요.\n"
+                      + "\n".join(logs[:3]))
+        state["last_error_alert"] = now.date().isoformat()
+
+    prune(state)
+    save_state(state)
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("--mode", default=os.environ.get("MODE", "run"), choices=["run", "check", "summary"])
+    run(p.parse_args().mode)
