@@ -20,8 +20,11 @@ def notice_message(n):
     if n.get("venue"):
         lines.append(f"📍 {e(n['venue'])}")
     lines.append(f"🎟 {SOURCE_NAME.get(n['source'], n['source'])}")
-    for kind, iso in n.get("times", []):
+    times = n.get("times", [])
+    for kind, iso in times[:4]:
         lines.append(f"⏰ {kind}  {fmt_dt(iso)}")
+    if len(times) > 4:
+        lines.append(f"   … 외 {len(times) - 4}개 회차 (공지 참고)")
     if not n.get("times"):
         lines.append("⏰ 오픈 일시: 공지에서 확인")
     if n.get("limit"):

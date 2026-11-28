@@ -5,6 +5,7 @@
 """
 import json
 import re
+from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
@@ -31,20 +32,25 @@ def page_text(html):
     return soup.get_text("\n")
 
 
-def _links(html, pattern, base):
-    """HTML에서 pattern(정규식, 그룹1=ID)에 맞는 링크와 제목을 뽑음."""
+def _links(html, pattern, base, page_url=None):
+    """HTML에서 pattern(정규식, 그룹1=ID)에 맞는 링크와 제목을 뽑음.
+    page_url을 주면 목록에 적힌 실제 링크 주소를 그대로 씀."""
     soup = BeautifulSoup(html, "html.parser")
     out = {}
     for a in soup.find_all("a"):
-        href = a.get("href", "") + " " + a.get("onclick", "")
+        raw = a.get("href", "")
+        href = raw + " " + a.get("onclick", "")
         m = re.search(pattern, href)
         if not m:
             continue
         title = " ".join(a.get_text(" ").split())
         nid = m.group(1)
-        if nid not in out or len(title) > len(out[nid]):
-            out[nid] = title
-    return [{"id": k, "title": v, "url": base.format(id=k)} for k, v in out.items()]
+        url = base.format(id=nid)
+        if page_url and raw and not raw.lower().startswith("javascript") and m.group(0) in raw:
+            url = urljoin(page_url, raw)
+        if nid not in out or len(title) > len(out[nid][0]):
+            out[nid] = (title, url)
+    return [{"id": k, "title": t, "url": u} for k, (t, u) in out.items()]
 
 
 def _walk_json(obj):
@@ -96,13 +102,17 @@ def interpark_list():
         except Exception as e:  # noqa: BLE001
             diag.append(f"{type(e).__name__}: {str(e)[:120]}")
 
-    # 방법 2: 예전 웹진 오픈공지 (제목에 '오픈'이 있는 것만)
+    # 방법 2: 예전 웹진 오픈공지 (제목에 '오픈'이 있는 것만, 1~3쪽)
     try:
-        r = _get("https://ticket.interpark.com/webzine/paper/TPNoticeList_iFrame.asp",
-                 params={"bbsno": 34, "pageno": 1, "KindOfGoods": "", "Genre": "",
-                         "sort": "WriteDate", "stext": ""},
-                 headers={"Referer": "https://ticket.interpark.com/webzine/paper/TPNoticeList.asp"})
-        items = [i for i in _links(r.text, r"[?&]no=(\d+)", INTERPARK_OLD_DETAIL) if "오픈" in i["title"]]
+        items, ids = [], set()
+        for page in (1, 2, 3):
+            r = _get("https://ticket.interpark.com/webzine/paper/TPNoticeList_iFrame.asp",
+                     params={"bbsno": 34, "pageno": page, "KindOfGoods": "", "Genre": "",
+                             "sort": "WriteDate", "stext": ""},
+                     headers={"Referer": "https://ticket.interpark.com/webzine/paper/TPNoticeList.asp"})
+            for i in _links(r.text, r"[?&]no=(\d+)", INTERPARK_OLD_DETAIL, page_url=r.url):
+                if "오픈" in i["title"] and i["id"] not in ids:
+                    ids.add(i["id"]); items.append(i)
         if items:
             return items, "old-webzine | new-api: " + " / ".join(diag)
         diag.append("old-webzine 오픈공지 0건")
@@ -125,7 +135,7 @@ def melon_list():
                    headers={"Referer": "https://ticket.melon.com/csoon/index.htm",
                             "X-Requested-With": "XMLHttpRequest"}, timeout=20)
         r.raise_for_status()
-        items = _links(r.text, r"csoonId=(\d+)", MELON_DETAIL)
+        items = _links(r.text, r"csoonId=(\d+)", MELON_DETAIL, page_url="https://ticket.melon.com/csoon/index.htm")
         if items:
             return items, "ajax"
     except Exception as e:  # noqa: BLE001
@@ -133,7 +143,7 @@ def melon_list():
     # 방법 2: 목록 페이지 HTML
     try:
         r = _get("https://ticket.melon.com/csoon/index.htm")
-        items = _links(r.text, r"csoonId=(\d+)", MELON_DETAIL)
+        items = _links(r.text, r"csoonId=(\d+)", MELON_DETAIL, page_url="https://ticket.melon.com/csoon/index.htm")
         if items:
             return items, "index"
         errors.append("index 결과 0건")
@@ -208,12 +218,25 @@ def ticketlink_list(state):
     return items, "probe"
 
 
+def main_part(text, title):
+    """메뉴·옆 목록에 섞인 다른 공연 날짜를 피하려고, 본문(제목이 나오는 곳부터)만 잘라냄."""
+    key = re.sub(r"\s+", " ", title)[:14].strip()
+    flat = text
+    if key:
+        lines = text.splitlines()
+        for i, line in enumerate(lines):
+            if key and key in re.sub(r"\s+", " ", line):
+                flat = "\n".join(lines[i:])
+                break
+    return flat[:6000]
+
+
 def fetch_detail(item):
     """공지 상세 본문 텍스트."""
     text = ""
     try:
         r = _get(item["url"])
-        text = page_text(r.text)
+        text = main_part(page_text(r.text), item["title"])
     except Exception:  # noqa: BLE001
         pass
     if item.get("extra"):

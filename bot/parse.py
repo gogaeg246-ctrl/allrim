@@ -95,16 +95,18 @@ def extract_views(text):
     return int(m.group(1).replace(",", "")) if m else None
 
 
-def detect_genre(title, text):
-    t = (title + " " + text[:600]).upper()
-    if any(k in t for k in ("팬미팅", "FANMEETING", "FAN MEETING", "FAN-CON", "팬콘")):
+def detect_genre(title, text=""):
+    """장르는 제목으로만 판단 (본문엔 메뉴 글자가 섞여 있어서)."""
+    t = title.upper()
+    if any(k in t for k in ("팬미팅", "FANMEETING", "FAN MEETING", "FAN-CON", "FANCON", "팬콘", "팬 콘서트")):
         return "팬미팅"
     if "뮤지컬" in t or "MUSICAL" in t:
         return "뮤지컬"
-    if any(k in t for k in ("콘서트", "CONCERT", "TOUR", "투어", "LIVE IN", "IN SEOUL", "페스티벌", "FESTIVAL")):
+    if "필름콘서트" in t.replace(" ", "") or "연극" in t or "클래식" in t or "오케스트라" in t:
+        return "기타"
+    if any(k in t for k in ("콘서트", "CONCERT", "TOUR", "투어", "LIVE", "라이브", "IN SEOUL",
+                            "단독 공연", "단독공연", "페스티벌", "FESTIVAL", "쇼케이스", "SHOWCASE")):
         return "콘서트"
-    if "연극" in t:
-        return "연극"
     return "기타"
 
 
@@ -115,5 +117,5 @@ def parse_notice(title, text, now=None):
         "limit": extract_limit(text),
         "views": extract_views(text),
         "genre": detect_genre(title, text),
-        "exclusive": "단독" in title,
+        "exclusive": bool(re.search(r"단독\s*판매|\[단독\]|단독\s*오픈|EXCLUSIVE", title, re.I)),
     }
