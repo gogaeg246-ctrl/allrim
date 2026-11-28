@@ -63,41 +63,52 @@ INTERPARK_OLD_DETAIL = "https://ticket.interpark.com/webzine/paper/TPNoticeView.
 
 
 def interpark_list():
-    # 방법 1: 새 사이트(NOL 티켓) 오픈공지 API
-    try:
-        r = _get("https://tickets.interpark.com/contents/api/open-notice/notice-list",
-                 params={"goodsGenre": "ALL", "goodsRegion": "ALL", "offset": 0,
-                         "pageSize": 60, "sorting": "OPEN_ASC"},
-                 headers={"Accept": "application/json",
-                          "Referer": "https://tickets.interpark.com/contents/notice"})
-        items = []
-        for d in _walk_json(r.json()):
-            nid = d.get("noticeId") or d.get("noticeNo") or d.get("id")
-            title = d.get("title") or d.get("goodsName") or d.get("noticeTitle")
-            if nid and title:
-                items.append({"id": str(nid), "title": title,
-                              "url": INTERPARK_NEW_DETAIL.format(id=nid),
-                              # 목록 API 자체에 오픈일·장소가 들어있는 경우가 많아 같이 보관
-                              "extra": json.dumps(d, ensure_ascii=False)})
-        if items:
-            return items, "new-api"
-    except Exception as e:  # noqa: BLE001
-        last = f"new-api 실패: {e}"
-    else:
-        last = "new-api 결과 0건"
+    diag = []
+    # 방법 1: 새 사이트(NOL 티켓) 오픈공지 API — 후보 주소를 차례로 시도
+    candidates = [
+        ("https://tickets.interpark.com/contents/api/open-notice/notice-list",
+         {"goodsGenre": "ALL", "goodsRegion": "ALL", "offset": 0, "pageSize": 60, "sorting": "OPEN_ASC"}),
+        ("https://tickets.interpark.com/contents/api/open-notice/notice-list",
+         {"goodsGenre": "ALL", "goodsRegion": "ALL", "offset": 0, "pageSize": 60, "sorting": "REG_DESC"}),
+        ("https://api-ticketfront.interpark.com/v1/notice/open",
+         {"page": 1, "pageSize": 60}),
+    ]
+    for url, params in candidates:
+        try:
+            r = S.get(url, params=params, timeout=20,
+                      headers={"Accept": "application/json",
+                               "Referer": "https://tickets.interpark.com/contents/notice"})
+            body = r.text[:200].replace("\n", " ")
+            if not r.ok:
+                diag.append(f"{r.status_code} {url.split('/')[-1]}")
+                continue
+            items = []
+            for d in _walk_json(r.json()):
+                nid = d.get("noticeId") or d.get("noticeNo") or d.get("goodsCode") or d.get("id")
+                title = d.get("title") or d.get("goodsName") or d.get("noticeTitle")
+                if nid and title and isinstance(title, str):
+                    items.append({"id": str(nid), "title": title,
+                                  "url": INTERPARK_NEW_DETAIL.format(id=nid),
+                                  "extra": json.dumps(d, ensure_ascii=False)})
+            if items:
+                return items, "new-api"
+            diag.append(f"0건, 응답 앞부분: {body}")
+        except Exception as e:  # noqa: BLE001
+            diag.append(f"{type(e).__name__}: {str(e)[:120]}")
 
-    # 방법 2: 예전 웹진 공지 목록
+    # 방법 2: 예전 웹진 오픈공지 (제목에 '오픈'이 있는 것만)
     try:
         r = _get("https://ticket.interpark.com/webzine/paper/TPNoticeList_iFrame.asp",
                  params={"bbsno": 34, "pageno": 1, "KindOfGoods": "", "Genre": "",
                          "sort": "WriteDate", "stext": ""},
                  headers={"Referer": "https://ticket.interpark.com/webzine/paper/TPNoticeList.asp"})
-        items = _links(r.text, r"[?&]no=(\d+)", INTERPARK_OLD_DETAIL)
+        items = [i for i in _links(r.text, r"[?&]no=(\d+)", INTERPARK_OLD_DETAIL) if "오픈" in i["title"]]
         if items:
-            return items, "old-webzine"
+            return items, "old-webzine | new-api: " + " / ".join(diag)
+        diag.append("old-webzine 오픈공지 0건")
     except Exception as e:  # noqa: BLE001
-        last += f" / old-webzine 실패: {e}"
-    raise RuntimeError(last)
+        diag.append(f"old-webzine 실패: {e}")
+    raise RuntimeError(" / ".join(diag))
 
 
 # ───────────────────────── 멜론티켓 ─────────────────────────
@@ -135,40 +146,65 @@ def melon_list():
 TICKETLINK_DETAIL = "https://www.ticketlink.co.kr/help/notice/{id}"
 
 
-def ticketlink_list(state):
-    errors = []
-    # 방법 1: 공지 목록 페이지
-    try:
-        r = _get("https://www.ticketlink.co.kr/help/notice")
-        items = _links(r.text, r"/help/notice/(\d+)", TICKETLINK_DETAIL)
-        if items:
-            return items, "list"
-        errors.append("list 결과 0건")
-    except Exception as e:  # noqa: BLE001
-        errors.append(f"list 실패: {e}")
+TICKETLINK_MOBILE = "https://m.ticketlink.co.kr/help/notice/{id}"
+_TL_GENERIC = ("티켓링크", "TICKETLINK", "공지사항", "")
 
-    # 방법 2: 공지 번호가 순서대로 붙으므로, 마지막으로 본 번호 다음부터 확인
-    last_id = int(state.get("ticketlink_last_id") or 0)
-    if not last_id:
-        errors.append("ticketlink_last_id 없음 (README 참고)")
-        raise RuntimeError(" / ".join(errors))
-    items, misses = [], 0
-    nid = last_id
-    while misses < 8 and len(items) < 30:
-        nid += 1
+
+def tl_title(nid):
+    """공지 번호가 있으면 제목, 없으면 None. (모바일 페이지 <title>에 공지 제목이 들어 있음)"""
+    for url in (TICKETLINK_MOBILE, TICKETLINK_DETAIL):
         try:
-            r = _get(TICKETLINK_DETAIL.format(id=nid))
-            soup = BeautifulSoup(r.text, "html.parser")
-            text = page_text(r.text)
-            m = re.search(r"제목\s*\n\s*(.+)", text)
-            title = m.group(1).strip() if m else ""
-            if not title:
-                misses += 1
-                continue
-            misses = 0
-            items.append({"id": str(nid), "title": title, "url": TICKETLINK_DETAIL.format(id=nid)})
+            r = _get(url.format(id=nid))
         except Exception:  # noqa: BLE001
+            continue
+        soup = BeautifulSoup(r.text, "html.parser")
+        t = soup.title.get_text(" ").strip() if soup.title else ""
+        t = re.sub(r"\s*[|:-]\s*(티켓링크|TICKETLINK).*$", "", t, flags=re.I).strip()
+        if t.upper() not in _TL_GENERIC and "오류" not in t and "존재하지" not in t:
+            return t
+        m = re.search(r"제목\s*\n\s*(.+)", page_text(r.text))
+        if m and m.group(1).strip():
+            return m.group(1).strip()
+    return None
+
+
+def tl_find_latest(start=65400, log=print):
+    """처음 한 번만: 가장 최근 공지 번호를 찾음 (중간에 빈 번호가 있어도 됨)."""
+    n = start
+    for _ in range(60):
+        nxt = n + 100
+        if any(tl_title(nxt + k) for k in range(0, 15, 3)):
+            n = nxt
+        else:
+            break
+    for k in range(n + 115, n - 1, -1):
+        if tl_title(k):
+            log(f"   티켓링크 최신 공지 번호: {k}")
+            return k
+    return n
+
+
+def ticketlink_list(state):
+    # 공지 번호가 순서대로 붙으므로, 마지막으로 본 번호 다음부터 확인
+    last_id = int(state.get("ticketlink_last_id") or 0)
+    first = not last_id
+    if first:
+        last_id = tl_find_latest()
+        start = last_id - 40   # 처음엔 최근 공지 40개 정도를 같이 봄
+    else:
+        start = last_id
+    items, misses, nid = [], 0, start
+    while misses < 10 and len(items) < 60:
+        nid += 1
+        title = tl_title(nid)
+        if not title:
             misses += 1
+            continue
+        misses = 0
+        items.append({"id": str(nid), "title": title, "url": TICKETLINK_DETAIL.format(id=nid)})
+    if not items and first:
+        raise RuntimeError("티켓링크 공지 페이지를 읽지 못함")
+    state["ticketlink_last_id"] = max([last_id] + [int(i["id"]) for i in items])
     return items, "probe"
 
 

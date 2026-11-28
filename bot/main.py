@@ -110,7 +110,9 @@ def run(mode):
     items = collect(state, log)
     new = [i for i in items if f"{i['source']}:{i['id']}" not in seen]
     if mode == "check":
-        new = items[:15]  # 점검 모드는 앞쪽 몇 건만 자세히
+        # 점검 모드는 예매처마다 앞쪽 6건씩만 자세히
+        new = [i for src in ("interpark", "melon", "ticketlink")
+               for i in [x for x in items if x["source"] == src][:6]]
     log(f"새 공지 {len(new)}건 분석")
 
     hot_new = []
