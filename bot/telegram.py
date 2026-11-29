@@ -31,6 +31,8 @@ def notice_message(n):
         lines.append(f"👤 1인 {n['limit']}매 제한")
     if n.get("views"):
         lines.append(f"👀 조회수 {n['views']:,}")
+    if n.get("rank"):
+        lines.append(f"🏆 멜론 조회순 {n['rank']}위")
     if n.get("likes"):
         lines.append(f"❤️ 관심 {n['likes']:,}")
     lines += ["", f"근거: {e(' · '.join(n['reasons']))}",

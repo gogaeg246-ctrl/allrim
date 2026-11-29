@@ -35,12 +35,12 @@ def save_state(st):
     STATE_PATH.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def collect(state, log):
+def collect(state, log, lookback=0):
     """모든 예매처 공지 목록 수집. 실패한 예매처는 건너뜀."""
     out = []
-    jobs = [("interpark", lambda: sources.interpark_list(state)),
+    jobs = [("interpark", lambda: sources.interpark_list(state, lookback * 10)),
             ("melon", sources.melon_list),
-            ("ticketlink", lambda: sources.ticketlink_list(state)),
+            ("ticketlink", lambda: sources.ticketlink_list(state, lookback)),
             ("yes24", sources.yes24_list)]
     for name, fn in jobs:
         try:
@@ -62,6 +62,7 @@ def collect(state, log):
 def evaluate(item, cfg):
     text = sources.fetch_detail(item)
     info = parse_notice(item["title"], text)
+    info["rank"] = item.get("rank")
     score, reasons = score_notice(item["title"], text, info, cfg)
     return {**{k: v for k, v in item.items() if k not in ("extra", "text")}, **info,
             "score": score, "reasons": reasons}
@@ -113,7 +114,7 @@ def run(mode):
     first_run = "seen" not in state
     backfill = "all" not in state   # 목록 페이지용 기록이 아직 없으면 현재 공지를 전부 다시 분석
     seen = set(state.get("seen", []))
-    items = collect(state, log)
+    items = collect(state, log, lookback=15 if mode == "check" else 0)
     if backfill and mode != "check":
         new = items
     else:

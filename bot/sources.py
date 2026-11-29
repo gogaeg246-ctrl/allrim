@@ -111,7 +111,7 @@ def nol_find_latest(start, log=print):
     return n
 
 
-def interpark_list(state):
+def interpark_list(state, lookback=0):
     """인터파크 = NOL 티켓. 상품 번호를 따라가며 '오픈 예정' 공연만 모음."""
     yy = datetime.now().year % 100
     last = int(state.get("nol_last_id") or 0)
@@ -120,11 +120,11 @@ def interpark_list(state):
         last = nol_find_latest(int(state.get("nol_seed") or 26014000))
         start = last - 150          # 처음엔 최근 상품 150개 정도를 같이 봄
     else:
-        start = last
+        start = last - lookback
         if last // 1000000 < yy:     # 해가 바뀌면 새 번호대(예: 27000001~)도 확인
             if nol_page(yy * 1000000 + 1) or nol_page(yy * 1000000 + 2):
                 start = yy * 1000000
-    items, misses, pid, newest = [], 0, start, last
+    items, misses, pid, newest, readable = [], 0, start, last, 0
     while misses < 30 and pid - start < 400:
         pid += 1
         got = nol_page(pid)
@@ -132,15 +132,16 @@ def interpark_list(state):
             misses += 1
             continue
         misses = 0
+        readable += 1
         newest = max(newest, pid)
         title, text = got
         if _is_upcoming(title, text):
             items.append({"id": str(pid), "title": title, "url": NOL_PRODUCT.format(id=pid), "text": text})
         time.sleep(0.3)
-    if newest == last and first:
+    if first and not readable:
         raise RuntimeError("NOL 상품 페이지를 읽지 못함")
     state["nol_last_id"] = newest
-    return items, f"nol-probe (최신 {newest})"
+    return items, f"nol-probe (최신 {newest}, 읽은 상품 {readable}개 중 오픈예정 {len(items)}개)"
 
 
 # ───────────────────────── 멜론티켓 ─────────────────────────
@@ -161,29 +162,41 @@ def melon_list():
 
 
 def _melon_once():
+    """orderType=2 = 조회순. 목록 순서를 '멜론 조회순 순위'로 기록."""
     errors = []
-    # 방법 1: 목록을 불러오는 ajax
+    # 방법 1: 목록을 불러오는 ajax (1~3쪽)
     try:
-        r = S.post("https://ticket.melon.com/csoon/ajax/listTicketOpen.htm",
-                   data={"orderType": "2", "pageIndex": "1", "schGcode": "GENRE_ALL",
-                         "schText": "", "schDt": ""},
-                   headers={"Referer": "https://ticket.melon.com/csoon/index.htm",
-                            "X-Requested-With": "XMLHttpRequest"}, timeout=20)
-        r.raise_for_status()
-        items = _links(r.text, r"csoonId=(\d+)", MELON_DETAIL, page_url="https://ticket.melon.com/csoon/index.htm")
+        items, seen = [], set()
+        for page in ("1", "2", "3"):
+            r = S.post("https://ticket.melon.com/csoon/ajax/listTicketOpen.htm",
+                       data={"orderType": "2", "pageIndex": page, "schGcode": "GENRE_ALL",
+                             "schText": "", "schDt": ""},
+                       headers={"Referer": "https://ticket.melon.com/csoon/index.htm",
+                                "X-Requested-With": "XMLHttpRequest"}, timeout=20)
+            r.raise_for_status()
+            for i in _links(r.text, r"csoonId=(\d+)", MELON_DETAIL,
+                            page_url="https://ticket.melon.com/csoon/index.htm"):
+                if i["id"] not in seen:
+                    seen.add(i["id"]); items.append(i)
+            time.sleep(1)
         if items:
-            return items, "ajax"
+            for n, i in enumerate(items, 1):
+                i["rank"] = n
+            return items, "ajax 조회순"
+        errors.append("ajax 0건")
     except Exception as e:  # noqa: BLE001
-        errors.append(f"ajax 실패: {e}")
-    # 방법 2: 목록 페이지 HTML
-    try:
-        r = _get("https://ticket.melon.com/csoon/index.htm")
-        items = _links(r.text, r"csoonId=(\d+)", MELON_DETAIL, page_url="https://ticket.melon.com/csoon/index.htm")
-        if items:
-            return items, "index"
-        errors.append("index 결과 0건")
-    except Exception as e:  # noqa: BLE001
-        errors.append(f"index 실패: {e}")
+        errors.append(f"ajax 실패: {str(e)[:70]}")
+    # 방법 2: 목록 페이지 HTML (PC → 모바일)
+    for url in ("https://ticket.melon.com/csoon/index.htm", "https://m.ticket.melon.com/csoon/index.htm"):
+        host = url.split("//")[1].split("/")[0]
+        try:
+            r = _get(url)
+            items = _links(r.text, r"csoonId=(\d+)", MELON_DETAIL, page_url=url)
+            if items:
+                return items, host
+            errors.append(f"{host} 0건")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{host}: {str(e)[:60]}")
     raise RuntimeError(" / ".join(errors))
 
 
@@ -229,7 +242,7 @@ def tl_find_latest(start=65400, log=print):
     return n
 
 
-def ticketlink_list(state):
+def ticketlink_list(state, lookback=0):
     # 공지 번호가 순서대로 붙으므로, 마지막으로 본 번호 다음부터 확인
     last_id = int(state.get("ticketlink_last_id") or 0)
     first = not last_id
@@ -237,7 +250,7 @@ def ticketlink_list(state):
         last_id = tl_find_latest()
         start = last_id - 40   # 처음엔 최근 공지 40개 정도를 같이 봄
     else:
-        start = last_id
+        start = last_id - lookback
     items, misses, nid = [], 0, start
     while misses < 10 and len(items) < 60:
         nid += 1
@@ -269,7 +282,22 @@ def main_part(text, title):
 # ───────────────────────── 예스24 티켓 ─────────────────────────
 YES24_BASE = "http://ticket.yes24.com"
 YES24_DETAIL = YES24_BASE + "/New/Notice/NoticeDetail.aspx?bid={id}"
-_YES24_ID = r"(?:[?&]bid=|GoNoticeDetail\(\s*'?|NoticeDetail\(\s*'?|jsf_\w*Notice\w*\(\s*'?)(\d{3,})"
+_YES24_ID = (r"(?:[?&](?:bid|Bid|BID|nid|noticeId|NoticeId|idx|Idx|seq|no)=|"
+             r"Notice\w*\(\s*['\"]?|/Notice/\w*/?)(\d{3,})")
+
+
+def _sample_links(html, n=6):
+    """점검용: Notice/Detail/bid가 들어간 링크 몇 개를 그대로 보여줌."""
+    soup = BeautifulSoup(html, "html.parser")
+    out = []
+    for a in soup.find_all(True):
+        h = " ".join(x for x in (a.get("href", ""), a.get("onclick", ""), a.get("data-url", "")) if x)
+        if h and re.search(r"otice|etail|bid|Bid", h):
+            out.append(h[:90])
+        if len(out) >= n:
+            break
+    title = soup.title.get_text(strip=True)[:30] if soup.title else ""
+    return f"[제목:{title} 길이:{len(html)} 링크예시:{' | '.join(out) or '없음'}]"
 
 
 def yes24_list():
@@ -294,7 +322,7 @@ def yes24_list():
             items = [i for i in items if i["title"]]
             if items:
                 return items, url.rsplit("/", 1)[-1]
-            diag.append(f"{url.rsplit('/', 1)[-1]} 0건")
+            diag.append(f"{url.rsplit('/', 1)[-1]} 0건 {_sample_links(r.text)}")
         except Exception as e:  # noqa: BLE001
             diag.append(f"{url.rsplit('/', 1)[-1]}: {str(e)[:80]}")
     raise RuntimeError(" / ".join(diag))
