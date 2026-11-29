@@ -87,10 +87,14 @@ def extract_open_times(text, now=None):
 
 
 def extract_venue(text):
-    for line in _lines(text):
-        m = re.match(r"^[\-·•▶■*\s]*(?:공연\s*)?장소\s*[:：]?\s*(.+)$", line)
-        if m and len(m.group(1)) < 60:
-            return m.group(1).strip()
+    lines = _lines(text)
+    for i, line in enumerate(lines):
+        m = re.match(r"^[\-·•▶■*\s]*(?:공연\s*)?장소\s*[:：]?\s*(.*)$", line)
+        if not m:
+            continue
+        v = m.group(1).strip() or (lines[i + 1].lstrip(":： ").strip() if i + 1 < len(lines) else "")
+        if v and len(v) < 60:
+            return v
     return ""
 
 

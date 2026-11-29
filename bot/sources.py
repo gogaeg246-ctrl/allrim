@@ -162,12 +162,14 @@ def melon_list():
 
 
 def _melon_once():
-    """orderType=2 = 조회순. 목록 순서를 '멜론 조회순 순위'로 기록."""
+    """멜론 티켓오픈 목록 전체. (조회수는 상세 페이지에서 읽음)"""
     errors = []
-    # 방법 1: 목록을 불러오는 ajax (1~3쪽)
+    # 방법 1: 목록을 불러오는 ajax (끝 쪽까지)
+    items, seen = [], set()
     try:
-        items, seen = [], set()
-        for page in ("1", "2", "3"):
+        for page in range(1, 21):          # 목록 끝 쪽까지 (최대 20쪽)
+            page = str(page)
+            before = len(items)
             r = S.post("https://ticket.melon.com/csoon/ajax/listTicketOpen.htm",
                        data={"orderType": "2", "pageIndex": page, "schGcode": "GENRE_ALL",
                              "schText": "", "schDt": ""},
@@ -178,13 +180,15 @@ def _melon_once():
                             page_url="https://ticket.melon.com/csoon/index.htm"):
                 if i["id"] not in seen:
                     seen.add(i["id"]); items.append(i)
+            if len(items) == before:       # 새 공지가 없으면 마지막 쪽
+                break
             time.sleep(1)
         if items:
-            for n, i in enumerate(items, 1):
-                i["rank"] = n
-            return items, "ajax 조회순"
+            return items, f"ajax {page}쪽까지"
         errors.append("ajax 0건")
     except Exception as e:  # noqa: BLE001
+        if items:                          # 중간 쪽에서 막혀도 읽은 데까지는 사용
+            return items, f"ajax (중간에 끊김: {str(e)[:40]})"
         errors.append(f"ajax 실패: {str(e)[:70]}")
     # 방법 2: 목록 페이지 HTML (PC → 모바일)
     for url in ("https://ticket.melon.com/csoon/index.htm", "https://m.ticket.melon.com/csoon/index.htm"):
