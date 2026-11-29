@@ -38,9 +38,10 @@ def save_state(st):
 def collect(state, log):
     """모든 예매처 공지 목록 수집. 실패한 예매처는 건너뜀."""
     out = []
-    jobs = [("interpark", sources.interpark_list),
+    jobs = [("interpark", lambda: sources.interpark_list(state)),
             ("melon", sources.melon_list),
-            ("ticketlink", lambda: sources.ticketlink_list(state))]
+            ("ticketlink", lambda: sources.ticketlink_list(state)),
+            ("yes24", sources.yes24_list)]
     for name, fn in jobs:
         try:
             items, how = fn()
@@ -62,7 +63,7 @@ def evaluate(item, cfg):
     text = sources.fetch_detail(item)
     info = parse_notice(item["title"], text)
     score, reasons = score_notice(item["title"], text, info, cfg)
-    return {**{k: v for k, v in item.items() if k != "extra"}, **info,
+    return {**{k: v for k, v in item.items() if k not in ("extra", "text")}, **info,
             "score": score, "reasons": reasons}
 
 
@@ -85,13 +86,17 @@ def send_summary(state):
 
 
 def prune(state):
-    """오픈이 지난 지 7일 넘은 공연은 정리."""
-    cutoff = datetime.now(KST) - timedelta(days=7)
-    hot = state.get("hot", {})
-    for key in list(hot):
-        times = [datetime.fromisoformat(t) for _, t in hot[key].get("times", [])]
-        if times and max(times) < cutoff:
-            del hot[key]
+    """오픈이 지난 지 7일 넘은 공연, 날짜 없이 30일 넘은 공지는 정리."""
+    now = datetime.now(KST)
+    for bucket in ("hot", "all"):
+        d = state.get(bucket, {})
+        for key in list(d):
+            times = [datetime.fromisoformat(t) for _, t in d[key].get("times", [])]
+            found = datetime.fromisoformat(d[key].get("found") or now.isoformat())
+            if (times and max(times) < now - timedelta(days=7)) or (not times and found < now - timedelta(days=30)):
+                del d[key]
+    state["updated"] = now.isoformat()
+    state["threshold"] = load_cfg().get("threshold", 6)
     seen = state.get("seen", [])
     state["seen"] = seen[-3000:]
 
@@ -106,12 +111,16 @@ def run(mode):
         send_summary(state); save_state(state); return
 
     first_run = "seen" not in state
+    backfill = "all" not in state   # 목록 페이지용 기록이 아직 없으면 현재 공지를 전부 다시 분석
     seen = set(state.get("seen", []))
     items = collect(state, log)
-    new = [i for i in items if f"{i['source']}:{i['id']}" not in seen]
+    if backfill and mode != "check":
+        new = items
+    else:
+        new = [i for i in items if f"{i['source']}:{i['id']}" not in seen]
     if mode == "check":
         # 점검 모드는 예매처마다 앞쪽 6건씩만 자세히
-        new = [i for src in ("interpark", "melon", "ticketlink")
+        new = [i for src in ("interpark", "melon", "ticketlink", "yes24")
                for i in [x for x in items if x["source"] == src][:6]]
     log(f"새 공지 {len(new)}건 분석")
 
@@ -125,11 +134,16 @@ def run(mode):
         if mode == "check":
             continue
         key = f"{n['source']}:{n['id']}"
-        seen.add(key)
-        state.setdefault("seen", []).append(key)
+        already = key in seen
+        n["found"] = state.get("all", {}).get(key, {}).get("found") or datetime.now(KST).isoformat()
+        state.setdefault("all", {})[key] = n          # 목록 페이지(index.html)에 보여줄 전체 기록
+        if not already:
+            seen.add(key)
+            state.setdefault("seen", []).append(key)
         if n["score"] >= cfg["threshold"]:
             state.setdefault("hot", {})[key] = n
-            hot_new.append(n)
+            if not already:
+                hot_new.append(n)
 
     if mode == "check":
         return
@@ -149,9 +163,9 @@ def run(mode):
         send_summary(state)
 
     # 3개 예매처가 전부 실패하면 알려줌 (하루 한 번)
-    if all(l.startswith("❌") for l in logs[:3]) and state.get("last_error_alert") != now.date().isoformat():
+    if all(l.startswith("❌") for l in logs[:4]) and state.get("last_error_alert") != now.date().isoformat():
         telegram.send("⚠️ 티켓 알림봇: 예매처 공지를 하나도 못 가져왔어요. GitHub Actions 로그를 확인해 주세요.\n"
-                      + "\n".join(logs[:3]))
+                      + "\n".join(logs[:4]))
         state["last_error_alert"] = now.date().isoformat()
 
     prune(state)

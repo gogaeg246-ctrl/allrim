@@ -42,4 +42,7 @@ def score_notice(title, text, info, cfg):
     if info["views"] and info["views"] >= cfg.get("popular_views", 10000):
         points += s["popular"]; reasons.append(f"조회 {info['views']:,}")
 
+    if info.get("likes") and info["likes"] >= cfg.get("popular_likes", 1000):
+        points += s["popular"]; reasons.append(f"관심 {info['likes']:,}")
+
     return points, reasons

@@ -98,7 +98,13 @@ def extract_limit(text):
 
 
 def extract_views(text):
-    m = re.search(r"조회\s*수?\s*[:：]?\s*([\d,]+)", text)
+    m = re.search(r"조회\s*수?\s*[:：]?\s*([\d,]{2,})", text)
+    return int(m.group(1).replace(",", "")) if m else None
+
+
+def extract_likes(text):
+    """관심·찜·좋아요 수 (NOL 등 조회수 대신 관심 수를 보여주는 곳)."""
+    m = re.search(r"(?:관심|찜|좋아요|기대평)\s*(?:수)?\s*[:：]?\s*([\d,]{2,})", text)
     return int(m.group(1).replace(",", "")) if m else None
 
 
@@ -123,6 +129,7 @@ def parse_notice(title, text, now=None):
         "venue": extract_venue(text),
         "limit": extract_limit(text),
         "views": extract_views(text),
+        "likes": extract_likes(text),
         "genre": detect_genre(title, text),
         "exclusive": bool(re.search(r"단독\s*판매|\[단독\]|단독\s*오픈|EXCLUSIVE", title, re.I)),
     }

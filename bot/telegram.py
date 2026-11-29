@@ -5,7 +5,7 @@ from datetime import datetime
 import requests
 
 WEEK = "월화수목금토일"
-SOURCE_NAME = {"interpark": "인터파크(NOL)", "melon": "멜론티켓", "ticketlink": "티켓링크"}
+SOURCE_NAME = {"interpark": "인터파크(NOL)", "melon": "멜론티켓", "ticketlink": "티켓링크", "yes24": "예스24"}
 
 
 def fmt_dt(iso):
@@ -29,6 +29,10 @@ def notice_message(n):
         lines.append("⏰ 오픈 일시: 공지에서 확인")
     if n.get("limit"):
         lines.append(f"👤 1인 {n['limit']}매 제한")
+    if n.get("views"):
+        lines.append(f"👀 조회수 {n['views']:,}")
+    if n.get("likes"):
+        lines.append(f"❤️ 관심 {n['likes']:,}")
     lines += ["", f"근거: {e(' · '.join(n['reasons']))}",
               f'🔗 <a href="{e(n["url"])}">공지 바로가기</a>']
     return "\n".join(lines)

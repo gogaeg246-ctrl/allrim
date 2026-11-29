@@ -6,6 +6,7 @@
 import json
 import re
 import time
+from datetime import datetime
 from urllib.parse import urljoin
 
 import requests
@@ -28,9 +29,9 @@ def _get(url, **kw):
 
 def page_text(html):
     soup = BeautifulSoup(html, "html.parser")
-    for t in soup(["script", "style", "noscript"]):
+    for t in soup(["script", "style", "noscript", "title", "head"]):
         t.decompose()
-    return soup.get_text("\n")
+    return (soup.body or soup).get_text("\n")
 
 
 def _links(html, pattern, base, page_url=None):
@@ -69,57 +70,77 @@ INTERPARK_NEW_DETAIL = "https://tickets.interpark.com/contents/notice/detail/{id
 INTERPARK_OLD_DETAIL = "https://ticket.interpark.com/webzine/paper/TPNoticeView.asp?bbsno=34&no={id}"
 
 
-def interpark_list():
-    diag = []
-    # 방법 1: 새 사이트(NOL 티켓) 오픈공지 API — 후보 주소를 차례로 시도
-    candidates = [
-        ("https://tickets.interpark.com/contents/api/open-notice/notice-list",
-         {"goodsGenre": "ALL", "goodsRegion": "ALL", "offset": 0, "pageSize": 60, "sorting": "OPEN_ASC"}),
-        ("https://tickets.interpark.com/contents/api/open-notice/notice-list",
-         {"goodsGenre": "ALL", "goodsRegion": "ALL", "offset": 0, "pageSize": 60, "sorting": "REG_DESC"}),
-        ("https://api-ticketfront.interpark.com/v1/notice/open",
-         {"page": 1, "pageSize": 60}),
-    ]
-    for url, params in candidates:
-        try:
-            r = S.get(url, params=params, timeout=20,
-                      headers={"Accept": "application/json",
-                               "Referer": "https://tickets.interpark.com/contents/notice"})
-            body = r.text[:200].replace("\n", " ")
-            if not r.ok:
-                diag.append(f"{r.status_code} {url.split('/')[-1]}")
-                continue
-            items = []
-            for d in _walk_json(r.json()):
-                nid = d.get("noticeId") or d.get("noticeNo") or d.get("goodsCode") or d.get("id")
-                title = d.get("title") or d.get("goodsName") or d.get("noticeTitle")
-                if nid and title and isinstance(title, str):
-                    items.append({"id": str(nid), "title": title,
-                                  "url": INTERPARK_NEW_DETAIL.format(id=nid),
-                                  "extra": json.dumps(d, ensure_ascii=False)})
-            if items:
-                return items, "new-api"
-            diag.append(f"0건, 응답 앞부분: {body}")
-        except Exception as e:  # noqa: BLE001
-            diag.append(f"{type(e).__name__}: {str(e)[:120]}")
+NOL_PRODUCT = "https://nol.yanolja.com/ticket/products/{id}"
+_NOL_GENERIC = ("NOL", "NOL 티켓", "NOL TICKET", "야놀자", "")
 
-    # 방법 2: 예전 웹진 오픈공지 (제목에 '오픈'이 있는 것만, 1~3쪽)
+
+def nol_page(pid):
+    """상품 번호 → (제목, 본문) 또는 None."""
     try:
-        items, ids = [], set()
-        for page in (1, 2, 3):
-            r = _get("https://ticket.interpark.com/webzine/paper/TPNoticeList_iFrame.asp",
-                     params={"bbsno": 34, "pageno": page, "KindOfGoods": "", "Genre": "",
-                             "sort": "WriteDate", "stext": ""},
-                     headers={"Referer": "https://ticket.interpark.com/webzine/paper/TPNoticeList.asp"})
-            for i in _links(r.text, r"[?&]no=(\d+)", INTERPARK_OLD_DETAIL, page_url=r.url):
-                if "오픈" in i["title"] and i["id"] not in ids:
-                    ids.add(i["id"]); items.append(i)
-        if items:
-            return items, "old-webzine | new-api: " + " / ".join(diag)
-        diag.append("old-webzine 오픈공지 0건")
-    except Exception as e:  # noqa: BLE001
-        diag.append(f"old-webzine 실패: {e}")
-    raise RuntimeError(" / ".join(diag))
+        r = _get(NOL_PRODUCT.format(id=pid))
+    except Exception:  # noqa: BLE001
+        return None
+    soup = BeautifulSoup(r.text, "html.parser")
+    t = soup.title.get_text(" ").strip() if soup.title else ""
+    t = re.sub(r"\s*[|\-:]\s*(NOL|놀|야놀자).*$", "", t, flags=re.I).strip()
+    if t.upper() in _NOL_GENERIC or "찾을 수 없" in t:
+        return None
+    return t, page_text(r.text)
+
+
+def _is_upcoming(title, text):
+    """메뉴에도 '오픈 예정' 글자가 있어서, 본문(제목 아래)에서만 확인."""
+    if "공지된 일정에 맞춰 예매를 시작" in text:
+        return True
+    body = main_part(text, title)
+    return "오픈 예정" in body or "오픈예정" in body
+
+
+def nol_find_latest(start, log=print):
+    n = start
+    for _ in range(80):
+        nxt = n + 200
+        if any(nol_page(nxt + k) for k in range(0, 40, 8)):
+            n = nxt
+        else:
+            break
+    for k in range(n + 240, n - 1, -1):
+        if nol_page(k):
+            log(f"   NOL 최신 상품 번호: {k}")
+            return k
+    return n
+
+
+def interpark_list(state):
+    """인터파크 = NOL 티켓. 상품 번호를 따라가며 '오픈 예정' 공연만 모음."""
+    yy = datetime.now().year % 100
+    last = int(state.get("nol_last_id") or 0)
+    first = not last
+    if first:
+        last = nol_find_latest(int(state.get("nol_seed") or 26014000))
+        start = last - 150          # 처음엔 최근 상품 150개 정도를 같이 봄
+    else:
+        start = last
+        if last // 1000000 < yy:     # 해가 바뀌면 새 번호대(예: 27000001~)도 확인
+            if nol_page(yy * 1000000 + 1) or nol_page(yy * 1000000 + 2):
+                start = yy * 1000000
+    items, misses, pid, newest = [], 0, start, last
+    while misses < 30 and pid - start < 400:
+        pid += 1
+        got = nol_page(pid)
+        if not got:
+            misses += 1
+            continue
+        misses = 0
+        newest = max(newest, pid)
+        title, text = got
+        if _is_upcoming(title, text):
+            items.append({"id": str(pid), "title": title, "url": NOL_PRODUCT.format(id=pid), "text": text})
+        time.sleep(0.3)
+    if newest == last and first:
+        raise RuntimeError("NOL 상품 페이지를 읽지 못함")
+    state["nol_last_id"] = newest
+    return items, f"nol-probe (최신 {newest})"
 
 
 # ───────────────────────── 멜론티켓 ─────────────────────────
@@ -245,8 +266,44 @@ def main_part(text, title):
     return flat[:6000]
 
 
+# ───────────────────────── 예스24 티켓 ─────────────────────────
+YES24_BASE = "http://ticket.yes24.com"
+YES24_DETAIL = YES24_BASE + "/New/Notice/NoticeDetail.aspx?bid={id}"
+_YES24_ID = r"(?:[?&]bid=|GoNoticeDetail\(\s*'?|NoticeDetail\(\s*'?|jsf_\w*Notice\w*\(\s*'?)(\d{3,})"
+
+
+def yes24_list():
+    """예스24 티켓오픈 공지. 주소 후보를 차례로 시도."""
+    diag = []
+    tries = [
+        ("POST", YES24_BASE + "/New/Notice/Ajax/axList.aspx",
+         {"page": "1", "size": "40", "genre": "", "sort": "1", "keyword": ""}),
+        ("GET", YES24_BASE + "/New/Notice/NoticeMain.aspx", None),
+        ("GET", "https://m.ticket.yes24.com/Notice/NoticeList.aspx", None),
+    ]
+    for method, url, data in tries:
+        try:
+            if method == "POST":
+                r = S.post(url, data=data, timeout=20,
+                           headers={"Referer": YES24_BASE + "/New/Notice/NoticeMain.aspx",
+                                    "X-Requested-With": "XMLHttpRequest"})
+                r.raise_for_status()
+            else:
+                r = _get(url)
+            items = _links(r.text, _YES24_ID, YES24_DETAIL, page_url=r.url)
+            items = [i for i in items if i["title"]]
+            if items:
+                return items, url.rsplit("/", 1)[-1]
+            diag.append(f"{url.rsplit('/', 1)[-1]} 0건")
+        except Exception as e:  # noqa: BLE001
+            diag.append(f"{url.rsplit('/', 1)[-1]}: {str(e)[:80]}")
+    raise RuntimeError(" / ".join(diag))
+
+
 def fetch_detail(item):
     """공지 상세 본문 텍스트."""
+    if item.get("text"):
+        return main_part(item["text"], item["title"]) or item["text"][:6000]
     text = ""
     try:
         r = _get(item["url"])
