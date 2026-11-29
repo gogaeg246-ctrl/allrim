@@ -38,7 +38,7 @@ def save_state(st):
 def collect(state, log, lookback=0):
     """모든 예매처 공지 목록 수집. 실패한 예매처는 건너뜀."""
     out = []
-    jobs = [("interpark", lambda: sources.interpark_list(state, lookback * 10)),
+    jobs = [("interpark", lambda: sources.interpark_list(state, min(lookback * 10, 300))),
             ("melon", sources.melon_list),
             ("ticketlink", lambda: sources.ticketlink_list(state, lookback)),
             ("yes24", sources.yes24_list)]
@@ -112,11 +112,17 @@ def run(mode):
         send_summary(state); save_state(state); return
 
     first_run = "seen" not in state
-    backfill = "all" not in state   # 목록 페이지용 기록이 아직 없으면 현재 공지를 전부 다시 분석
+    # 예전 기록(hot)을 목록 페이지용 기록(all)에 합침
+    for k, v in state.get("hot", {}).items():
+        state.setdefault("all", {}).setdefault(k, v)
+    # 한 번만: 최근 공지를 넓게 다시 훑어서 목록을 채움 (이미 알림 보낸 건 다시 안 보냄)
+    rescan = mode != "check" and not state.get("rescan_v2")
+    lookback = 15 if mode == "check" else (60 if rescan else 0)
     seen = set(state.get("seen", []))
-    items = collect(state, log, lookback=15 if mode == "check" else 0)
-    if backfill and mode != "check":
+    items = collect(state, log, lookback=lookback)
+    if rescan:
         new = items
+        state["rescan_v2"] = True
     else:
         new = [i for i in items if f"{i['source']}:{i['id']}" not in seen]
     if mode == "check":
@@ -137,6 +143,9 @@ def run(mode):
         key = f"{n['source']}:{n['id']}"
         already = key in seen
         n["found"] = state.get("all", {}).get(key, {}).get("found") or datetime.now(KST).isoformat()
+        old = state.get("all", {}).get(key)
+        if old and old.get("times") and not n.get("times") and old.get("score", 0) > n["score"]:
+            n = {**old, "found": n["found"]}           # 다시 읽기에 실패했으면 예전 정보 유지
         state.setdefault("all", {})[key] = n          # 목록 페이지(index.html)에 보여줄 전체 기록
         if not already:
             seen.add(key)

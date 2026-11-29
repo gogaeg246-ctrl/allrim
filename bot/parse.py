@@ -80,6 +80,8 @@ def extract_open_times(text, now=None):
         if dates:
             found.append((kind, dates[0]))
     # 중복 제거, 시간순
+    pre = {dt for k, dt in found if k == "선예매"}
+    found = [(k, dt) for k, dt in found if not (k == "일반예매" and dt in pre)]
     uniq = sorted(set(found), key=lambda x: x[1])
     return uniq
 
