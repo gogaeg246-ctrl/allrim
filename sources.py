@@ -5,6 +5,9 @@
 """
 import json
 import re
+import time
+from datetime import datetime
+from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
@@ -26,25 +29,30 @@ def _get(url, **kw):
 
 def page_text(html):
     soup = BeautifulSoup(html, "html.parser")
-    for t in soup(["script", "style", "noscript"]):
+    for t in soup(["script", "style", "noscript", "title", "head"]):
         t.decompose()
-    return soup.get_text("\n")
+    return (soup.body or soup).get_text("\n")
 
 
-def _links(html, pattern, base):
-    """HTML에서 pattern(정규식, 그룹1=ID)에 맞는 링크와 제목을 뽑음."""
+def _links(html, pattern, base, page_url=None):
+    """HTML에서 pattern(정규식, 그룹1=ID)에 맞는 링크와 제목을 뽑음.
+    page_url을 주면 목록에 적힌 실제 링크 주소를 그대로 씀."""
     soup = BeautifulSoup(html, "html.parser")
     out = {}
     for a in soup.find_all("a"):
-        href = a.get("href", "") + " " + a.get("onclick", "")
+        raw = a.get("href", "")
+        href = raw + " " + a.get("onclick", "")
         m = re.search(pattern, href)
         if not m:
             continue
         title = " ".join(a.get_text(" ").split())
         nid = m.group(1)
-        if nid not in out or len(title) > len(out[nid]):
-            out[nid] = title
-    return [{"id": k, "title": v, "url": base.format(id=k)} for k, v in out.items()]
+        url = base.format(id=nid)
+        if page_url and raw and not raw.lower().startswith("javascript") and m.group(0) in raw:
+            url = urljoin(page_url, raw)
+        if nid not in out or len(title) > len(out[nid][0]):
+            out[nid] = (title, url)
+    return [{"id": k, "title": t, "url": u} for k, (t, u) in out.items()]
 
 
 def _walk_json(obj):
@@ -62,42 +70,78 @@ INTERPARK_NEW_DETAIL = "https://tickets.interpark.com/contents/notice/detail/{id
 INTERPARK_OLD_DETAIL = "https://ticket.interpark.com/webzine/paper/TPNoticeView.asp?bbsno=34&no={id}"
 
 
-def interpark_list():
-    # 방법 1: 새 사이트(NOL 티켓) 오픈공지 API
-    try:
-        r = _get("https://tickets.interpark.com/contents/api/open-notice/notice-list",
-                 params={"goodsGenre": "ALL", "goodsRegion": "ALL", "offset": 0,
-                         "pageSize": 60, "sorting": "OPEN_ASC"},
-                 headers={"Accept": "application/json",
-                          "Referer": "https://tickets.interpark.com/contents/notice"})
-        items = []
-        for d in _walk_json(r.json()):
-            nid = d.get("noticeId") or d.get("noticeNo") or d.get("id")
-            title = d.get("title") or d.get("goodsName") or d.get("noticeTitle")
-            if nid and title:
-                items.append({"id": str(nid), "title": title,
-                              "url": INTERPARK_NEW_DETAIL.format(id=nid),
-                              # 목록 API 자체에 오픈일·장소가 들어있는 경우가 많아 같이 보관
-                              "extra": json.dumps(d, ensure_ascii=False)})
-        if items:
-            return items, "new-api"
-    except Exception as e:  # noqa: BLE001
-        last = f"new-api 실패: {e}"
-    else:
-        last = "new-api 결과 0건"
+NOL_PRODUCT = "https://nol.yanolja.com/ticket/products/{id}"
+_NOL_GENERIC = ("NOL", "NOL 티켓", "NOL TICKET", "야놀자", "")
 
-    # 방법 2: 예전 웹진 공지 목록
+
+def nol_page(pid):
+    """상품 번호 → (제목, 본문) 또는 None."""
     try:
-        r = _get("https://ticket.interpark.com/webzine/paper/TPNoticeList_iFrame.asp",
-                 params={"bbsno": 34, "pageno": 1, "KindOfGoods": "", "Genre": "",
-                         "sort": "WriteDate", "stext": ""},
-                 headers={"Referer": "https://ticket.interpark.com/webzine/paper/TPNoticeList.asp"})
-        items = _links(r.text, r"[?&]no=(\d+)", INTERPARK_OLD_DETAIL)
-        if items:
-            return items, "old-webzine"
-    except Exception as e:  # noqa: BLE001
-        last += f" / old-webzine 실패: {e}"
-    raise RuntimeError(last)
+        r = _get(NOL_PRODUCT.format(id=pid))
+    except Exception:  # noqa: BLE001
+        return None
+    soup = BeautifulSoup(r.text, "html.parser")
+    t = soup.title.get_text(" ").strip() if soup.title else ""
+    t = re.sub(r"\s*[|\-:]\s*(NOL|놀|야놀자).*$", "", t, flags=re.I).strip()
+    if t.upper() in _NOL_GENERIC or "찾을 수 없" in t:
+        return None
+    return t, page_text(r.text)
+
+
+def _is_upcoming(title, text):
+    """메뉴에도 '오픈 예정' 글자가 있어서, 본문(제목 아래)에서만 확인."""
+    if "공지된 일정에 맞춰 예매를 시작" in text:
+        return True
+    body = main_part(text, title)
+    return "오픈 예정" in body or "오픈예정" in body
+
+
+def nol_find_latest(start, log=print):
+    n = start
+    for _ in range(80):
+        nxt = n + 200
+        if any(nol_page(nxt + k) for k in range(0, 40, 8)):
+            n = nxt
+        else:
+            break
+    for k in range(n + 240, n - 1, -1):
+        if nol_page(k):
+            log(f"   NOL 최신 상품 번호: {k}")
+            return k
+    return n
+
+
+def interpark_list(state, lookback=0):
+    """인터파크 = NOL 티켓. 상품 번호를 따라가며 '오픈 예정' 공연만 모음."""
+    yy = datetime.now().year % 100
+    last = int(state.get("nol_last_id") or 0)
+    first = not last
+    if first:
+        last = nol_find_latest(int(state.get("nol_seed") or 26014000))
+        start = last - 150          # 처음엔 최근 상품 150개 정도를 같이 봄
+    else:
+        start = last - lookback
+        if last // 1000000 < yy:     # 해가 바뀌면 새 번호대(예: 27000001~)도 확인
+            if nol_page(yy * 1000000 + 1) or nol_page(yy * 1000000 + 2):
+                start = yy * 1000000
+    items, misses, pid, newest, readable = [], 0, start, last, 0
+    while misses < 30 and pid - start < 400:
+        pid += 1
+        got = nol_page(pid)
+        if not got:
+            misses += 1
+            continue
+        misses = 0
+        readable += 1
+        newest = max(newest, pid)
+        title, text = got
+        if _is_upcoming(title, text):
+            items.append({"id": str(pid), "title": title, "url": NOL_PRODUCT.format(id=pid), "text": text})
+        time.sleep(0.3)
+    if first and not readable:
+        raise RuntimeError("NOL 상품 페이지를 읽지 못함")
+    state["nol_last_id"] = newest
+    return items, f"nol-probe (최신 {newest}, 읽은 상품 {readable}개 중 오픈예정 {len(items)}개)"
 
 
 # ───────────────────────── 멜론티켓 ─────────────────────────
@@ -105,6 +149,19 @@ MELON_DETAIL = "https://ticket.melon.com/csoon/detail.htm?csoonId={id}"
 
 
 def melon_list():
+    """멜론은 일부 해외 서버를 가끔 막음(423) → 잠깐 쉬었다가 최대 3번 시도."""
+    last = None
+    for attempt in range(3):
+        try:
+            return _melon_once()
+        except Exception as e:  # noqa: BLE001
+            last = e
+            if attempt < 2:
+                time.sleep(20)
+    raise RuntimeError(f"{last} (3번 시도, 다음 실행 때 다시 시도)")
+
+
+def _melon_once():
     errors = []
     # 방법 1: 목록을 불러오는 ajax
     try:
@@ -114,20 +171,22 @@ def melon_list():
                    headers={"Referer": "https://ticket.melon.com/csoon/index.htm",
                             "X-Requested-With": "XMLHttpRequest"}, timeout=20)
         r.raise_for_status()
-        items = _links(r.text, r"csoonId=(\d+)", MELON_DETAIL)
+        items = _links(r.text, r"csoonId=(\d+)", MELON_DETAIL, page_url="https://ticket.melon.com/csoon/index.htm")
         if items:
             return items, "ajax"
     except Exception as e:  # noqa: BLE001
         errors.append(f"ajax 실패: {e}")
-    # 방법 2: 목록 페이지 HTML
-    try:
-        r = _get("https://ticket.melon.com/csoon/index.htm")
-        items = _links(r.text, r"csoonId=(\d+)", MELON_DETAIL)
-        if items:
-            return items, "index"
-        errors.append("index 결과 0건")
-    except Exception as e:  # noqa: BLE001
-        errors.append(f"index 실패: {e}")
+    # 방법 2: 목록 페이지 HTML (PC → 모바일)
+    for url in ("https://ticket.melon.com/csoon/index.htm", "https://m.ticket.melon.com/csoon/index.htm"):
+        host = url.split("//")[1].split("/")[0]
+        try:
+            r = _get(url)
+            items = _links(r.text, r"csoonId=(\d+)", MELON_DETAIL, page_url=url)
+            if items:
+                return items, host
+            errors.append(f"{host} 0건")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{host}: {str(e)[:60]}")
     raise RuntimeError(" / ".join(errors))
 
 
@@ -135,49 +194,138 @@ def melon_list():
 TICKETLINK_DETAIL = "https://www.ticketlink.co.kr/help/notice/{id}"
 
 
-def ticketlink_list(state):
-    errors = []
-    # 방법 1: 공지 목록 페이지
-    try:
-        r = _get("https://www.ticketlink.co.kr/help/notice")
-        items = _links(r.text, r"/help/notice/(\d+)", TICKETLINK_DETAIL)
-        if items:
-            return items, "list"
-        errors.append("list 결과 0건")
-    except Exception as e:  # noqa: BLE001
-        errors.append(f"list 실패: {e}")
+TICKETLINK_MOBILE = "https://m.ticketlink.co.kr/help/notice/{id}"
+_TL_GENERIC = ("티켓링크", "TICKETLINK", "공지사항", "")
 
-    # 방법 2: 공지 번호가 순서대로 붙으므로, 마지막으로 본 번호 다음부터 확인
-    last_id = int(state.get("ticketlink_last_id") or 0)
-    if not last_id:
-        errors.append("ticketlink_last_id 없음 (README 참고)")
-        raise RuntimeError(" / ".join(errors))
-    items, misses = [], 0
-    nid = last_id
-    while misses < 8 and len(items) < 30:
-        nid += 1
+
+def tl_title(nid):
+    """공지 번호가 있으면 제목, 없으면 None. (모바일 페이지 <title>에 공지 제목이 들어 있음)"""
+    for url in (TICKETLINK_MOBILE, TICKETLINK_DETAIL):
         try:
-            r = _get(TICKETLINK_DETAIL.format(id=nid))
-            soup = BeautifulSoup(r.text, "html.parser")
-            text = page_text(r.text)
-            m = re.search(r"제목\s*\n\s*(.+)", text)
-            title = m.group(1).strip() if m else ""
-            if not title:
-                misses += 1
-                continue
-            misses = 0
-            items.append({"id": str(nid), "title": title, "url": TICKETLINK_DETAIL.format(id=nid)})
+            r = _get(url.format(id=nid))
         except Exception:  # noqa: BLE001
+            continue
+        soup = BeautifulSoup(r.text, "html.parser")
+        t = soup.title.get_text(" ").strip() if soup.title else ""
+        t = re.sub(r"\s*[|:-]\s*(티켓링크|TICKETLINK).*$", "", t, flags=re.I).strip()
+        if t.upper() not in _TL_GENERIC and "오류" not in t and "존재하지" not in t:
+            return t
+        m = re.search(r"제목\s*\n\s*(.+)", page_text(r.text))
+        if m and m.group(1).strip():
+            return m.group(1).strip()
+    return None
+
+
+def tl_find_latest(start=65400, log=print):
+    """처음 한 번만: 가장 최근 공지 번호를 찾음 (중간에 빈 번호가 있어도 됨)."""
+    n = start
+    for _ in range(60):
+        nxt = n + 100
+        if any(tl_title(nxt + k) for k in range(0, 15, 3)):
+            n = nxt
+        else:
+            break
+    for k in range(n + 115, n - 1, -1):
+        if tl_title(k):
+            log(f"   티켓링크 최신 공지 번호: {k}")
+            return k
+    return n
+
+
+def ticketlink_list(state, lookback=0):
+    # 공지 번호가 순서대로 붙으므로, 마지막으로 본 번호 다음부터 확인
+    last_id = int(state.get("ticketlink_last_id") or 0)
+    first = not last_id
+    if first:
+        last_id = tl_find_latest()
+        start = last_id - 40   # 처음엔 최근 공지 40개 정도를 같이 봄
+    else:
+        start = last_id - lookback
+    items, misses, nid = [], 0, start
+    while misses < 10 and len(items) < 60:
+        nid += 1
+        title = tl_title(nid)
+        if not title:
             misses += 1
+            continue
+        misses = 0
+        items.append({"id": str(nid), "title": title, "url": TICKETLINK_DETAIL.format(id=nid)})
+    if not items and first:
+        raise RuntimeError("티켓링크 공지 페이지를 읽지 못함")
+    state["ticketlink_last_id"] = max([last_id] + [int(i["id"]) for i in items])
     return items, "probe"
+
+
+def main_part(text, title):
+    """메뉴·옆 목록에 섞인 다른 공연 날짜를 피하려고, 본문(제목이 나오는 곳부터)만 잘라냄."""
+    key = re.sub(r"\s+", " ", title)[:14].strip()
+    flat = ""
+    if key:
+        lines = text.splitlines()
+        for i, line in enumerate(lines):
+            if key and key in re.sub(r"\s+", " ", line):
+                flat = "\n".join(lines[i:])
+                break
+    return flat[:6000]
+
+
+# ───────────────────────── 예스24 티켓 ─────────────────────────
+YES24_BASE = "http://ticket.yes24.com"
+YES24_DETAIL = YES24_BASE + "/New/Notice/NoticeDetail.aspx?bid={id}"
+_YES24_ID = (r"(?:[?&](?:bid|Bid|BID|nid|noticeId|NoticeId|idx|Idx|seq|no)=|"
+             r"Notice\w*\(\s*['\"]?|/Notice/\w*/?)(\d{3,})")
+
+
+def _sample_links(html, n=6):
+    """점검용: Notice/Detail/bid가 들어간 링크 몇 개를 그대로 보여줌."""
+    soup = BeautifulSoup(html, "html.parser")
+    out = []
+    for a in soup.find_all(True):
+        h = " ".join(x for x in (a.get("href", ""), a.get("onclick", ""), a.get("data-url", "")) if x)
+        if h and re.search(r"otice|etail|bid|Bid", h):
+            out.append(h[:90])
+        if len(out) >= n:
+            break
+    title = soup.title.get_text(strip=True)[:30] if soup.title else ""
+    return f"[제목:{title} 길이:{len(html)} 링크예시:{' | '.join(out) or '없음'}]"
+
+
+def yes24_list():
+    """예스24 티켓오픈 공지. 주소 후보를 차례로 시도."""
+    diag = []
+    tries = [
+        ("POST", YES24_BASE + "/New/Notice/Ajax/axList.aspx",
+         {"page": "1", "size": "40", "genre": "", "sort": "1", "keyword": ""}),
+        ("GET", YES24_BASE + "/New/Notice/NoticeMain.aspx", None),
+        ("GET", "https://m.ticket.yes24.com/Notice/NoticeList.aspx", None),
+    ]
+    for method, url, data in tries:
+        try:
+            if method == "POST":
+                r = S.post(url, data=data, timeout=20,
+                           headers={"Referer": YES24_BASE + "/New/Notice/NoticeMain.aspx",
+                                    "X-Requested-With": "XMLHttpRequest"})
+                r.raise_for_status()
+            else:
+                r = _get(url)
+            items = _links(r.text, _YES24_ID, YES24_DETAIL, page_url=r.url)
+            items = [i for i in items if i["title"]]
+            if items:
+                return items, url.rsplit("/", 1)[-1]
+            diag.append(f"{url.rsplit('/', 1)[-1]} 0건 {_sample_links(r.text)}")
+        except Exception as e:  # noqa: BLE001
+            diag.append(f"{url.rsplit('/', 1)[-1]}: {str(e)[:80]}")
+    raise RuntimeError(" / ".join(diag))
 
 
 def fetch_detail(item):
     """공지 상세 본문 텍스트."""
+    if item.get("text"):
+        return main_part(item["text"], item["title"]) or item["text"][:6000]
     text = ""
     try:
         r = _get(item["url"])
-        text = page_text(r.text)
+        text = main_part(page_text(r.text), item["title"])
     except Exception:  # noqa: BLE001
         pass
     if item.get("extra"):
