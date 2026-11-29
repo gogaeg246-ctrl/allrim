@@ -300,28 +300,37 @@ def _sample_links(html, n=6):
     return f"[제목:{title} 길이:{len(html)} 링크예시:{' | '.join(out) or '없음'}]"
 
 
+def _yes24_parse(html, page_url):
+    """목록의 '/Notice?#id=18899&Gcode=...' 링크에서 공지 번호·제목·목록 문구(오픈일 등)를 뽑음."""
+    soup = BeautifulSoup(html, "html.parser")
+    out, seen = [], set()
+    for a in soup.find_all("a", href=True):
+        m = re.search(r"[#?&]id=(\d+)", a["href"])
+        if not m or "Notice" not in a["href"] or m.group(1) in seen:
+            continue
+        title = " ".join(a.get_text(" ").split())
+        box = a.find_parent(["li", "tr", "dd", "div"]) or a
+        box_text = box.get_text("\n")
+        if not title:
+            lines = [l.strip() for l in box_text.splitlines() if l.strip()]
+            title = max(lines, key=len) if lines else ""
+        if not title:
+            continue
+        seen.add(m.group(1))
+        out.append({"id": m.group(1), "title": title, "url": urljoin(page_url, a["href"]),
+                    "text": title + "\n" + box_text})
+    return out
+
+
 def yes24_list():
-    """예스24 티켓오픈 공지. 주소 후보를 차례로 시도."""
+    """예스24 티켓오픈 공지 목록."""
     diag = []
-    tries = [
-        ("POST", YES24_BASE + "/New/Notice/Ajax/axList.aspx",
-         {"page": "1", "size": "40", "genre": "", "sort": "1", "keyword": ""}),
-        ("GET", YES24_BASE + "/New/Notice/NoticeMain.aspx", None),
-        ("GET", "https://m.ticket.yes24.com/Notice/NoticeList.aspx", None),
-    ]
-    for method, url, data in tries:
+    for url in ("https://ticket.yes24.com/Notice", YES24_BASE + "/New/Notice/NoticeMain.aspx"):
         try:
-            if method == "POST":
-                r = S.post(url, data=data, timeout=20,
-                           headers={"Referer": YES24_BASE + "/New/Notice/NoticeMain.aspx",
-                                    "X-Requested-With": "XMLHttpRequest"})
-                r.raise_for_status()
-            else:
-                r = _get(url)
-            items = _links(r.text, _YES24_ID, YES24_DETAIL, page_url=r.url)
-            items = [i for i in items if i["title"]]
+            r = _get(url)
+            items = _yes24_parse(r.text, r.url)
             if items:
-                return items, url.rsplit("/", 1)[-1]
+                return items, "Notice 목록"
             diag.append(f"{url.rsplit('/', 1)[-1]} 0건 {_sample_links(r.text)}")
         except Exception as e:  # noqa: BLE001
             diag.append(f"{url.rsplit('/', 1)[-1]}: {str(e)[:80]}")
