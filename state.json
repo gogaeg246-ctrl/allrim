@@ -194,6 +194,23 @@
   "interpark:26017112",
   "interpark:26017113",
   "interpark:26017116",
+  "melon:13407",
+  "melon:13379",
+  "melon:13395",
+  "melon:13319",
+  "melon:13396",
+  "melon:13411",
+  "melon:13384",
+  "melon:13353",
+  "melon:13399",
+  "melon:13410",
+  "melon:13349",
+  "melon:13340",
+  "melon:13413",
+  "melon:13412",
+  "melon:12915",
+  "melon:11100",
+  "melon:12495",
   "ticketlink:66611",
   "ticketlink:66613",
   "ticketlink:66614",
@@ -246,7 +263,7 @@
     "단독판매",
     "조회 22,199"
    ],
-   "found": "2026-11-29T18:14:53.995715+09:00"
+   "found": "2026-11-29T18:22:37.770636+09:00"
   },
   "ticketlink:66635": {
    "id": "66635",
@@ -279,7 +296,7 @@
     "콘서트",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:54.839349+09:00"
+   "found": "2026-11-29T18:22:38.661153+09:00"
   },
   "ticketlink:66636": {
    "id": "66636",
@@ -323,7 +340,7 @@
     "1인 1매",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:55.693685+09:00"
+   "found": "2026-11-29T18:22:39.550548+09:00"
   },
   "ticketlink:66637": {
    "id": "66637",
@@ -367,7 +384,7 @@
     "1인 1매",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:56.540931+09:00"
+   "found": "2026-11-29T18:22:40.440541+09:00"
   },
   "ticketlink:66638": {
    "id": "66638",
@@ -415,7 +432,7 @@
     "1인 1매",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:57.391538+09:00"
+   "found": "2026-11-29T18:22:41.347036+09:00"
   },
   "ticketlink:66663": {
    "id": "66663",
@@ -442,7 +459,7 @@
    ],
    "venue": "티켓링크 라이브 아레나",
    "limit": 2,
-   "views": 1718,
+   "views": 1728,
    "likes": null,
    "genre": "콘서트",
    "exclusive": false,
@@ -453,7 +470,7 @@
     "1인 2매",
     "콘서트"
    ],
-   "found": "2026-11-29T18:15:18.866669+09:00"
+   "found": "2026-11-29T18:23:05.153706+09:00"
   },
   "ticketlink:66665": {
    "id": "66665",
@@ -485,13 +502,12 @@
     "뮤지컬",
     "소규모 공연장"
    ],
-   "found": "2026-11-29T18:15:20.563189+09:00"
+   "found": "2026-11-29T18:23:06.924972+09:00"
   },
   "melon:13400": {
    "id": "13400",
    "title": "EXO-KASE Fancon Tour - SILENT CITY in SEOUL 회차 추가 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13400",
-   "rank": 4,
    "source": "melon",
    "times": [
     [
@@ -525,16 +541,16 @@
    ],
    "venue": "고려대학교 화정체육관",
    "limit": 2,
-   "views": 3963,
+   "views": 3989,
    "likes": null,
    "genre": "팬미팅",
    "exclusive": false,
-   "score": 9,
+   "rank": null,
+   "score": 7,
    "reasons": [
     "선예매",
     "1인 2매",
-    "팬미팅",
-    "멜론 조회 4위"
+    "팬미팅"
    ],
    "found": "2026-11-29T17:58:13.059015+09:00"
   },
@@ -604,11 +620,218 @@
     "1인 1매",
     "콘서트"
    ],
-   "found": "2026-11-29T18:13:14.631010+09:00"
+   "found": "2026-11-29T18:20:29.333825+09:00"
+  },
+  "melon:13407": {
+   "id": "13407",
+   "title": "마마무(MAMAMOO) 2026 WORLD TOUR [4WARD] FINALE in SEOUL 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-11-30T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-04T20:00:00+09:00"
+    ]
+   ],
+   "venue": "티켓링크 라이브 아레나",
+   "limit": 2,
+   "views": 2650,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 7,
+   "reasons": [
+    "선예매",
+    "1인 2매",
+    "콘서트"
+   ],
+   "found": "2026-11-29T18:22:03.240320+09:00"
+  },
+  "melon:13319": {
+   "id": "13319",
+   "title": "TAEYEON CONCERT - F.L.Y. in Seoul 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13319",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-01T10:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-01T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-02T10:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-02T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-03T20:00:00+09:00"
+    ]
+   ],
+   "venue": "KSPO DOME",
+   "limit": 2,
+   "views": 8132,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 8,
+   "reasons": [
+    "선예매",
+    "1인 2매",
+    "콘서트",
+    "대형 공연장"
+   ],
+   "found": "2026-11-29T18:22:05.966766+09:00"
+  },
+  "melon:13396": {
+   "id": "13396",
+   "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN SEOUL 추가 회차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13396",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-02T10:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-02T14:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-02T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-03T10:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-03T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-04T10:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-04T20:00:00+09:00"
+    ]
+   ],
+   "venue": "고척스카이돔",
+   "limit": 2,
+   "views": 3077,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 8,
+   "reasons": [
+    "선예매",
+    "1인 2매",
+    "콘서트",
+    "대형 공연장"
+   ],
+   "found": "2026-11-29T18:22:06.887289+09:00"
+  },
+  "melon:13349": {
+   "id": "13349",
+   "title": "2026 ByeonWooSeok Asia Fanmeeting Tour 〈The Secret Library〉 Encore in Seoul 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13349",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-01T12:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-07T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-08T10:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-08T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-09T10:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": 1,
+   "views": 282162,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 9,
+   "reasons": [
+    "선예매",
+    "1인 1매",
+    "팬미팅",
+    "조회 282,162"
+   ],
+   "found": "2026-11-29T18:22:12.332660+09:00"
+  },
+  "melon:13340": {
+   "id": "13340",
+   "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13340",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-10T14:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-16T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-17T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-18T20:00:00+09:00"
+    ]
+   ],
+   "venue": "올림픽공원 KSPO DOME",
+   "limit": 1,
+   "views": 16185,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 10,
+   "reasons": [
+    "선예매",
+    "1인 1매",
+    "콘서트",
+    "대형 공연장",
+    "조회 16,185"
+   ],
+   "found": "2026-11-29T18:22:13.279797+09:00"
   }
  },
  "last_summary": "2026-11-29",
- "updated": "2026-11-29T18:15:30.553231+09:00",
+ "updated": "2026-11-29T18:23:24.533563+09:00",
  "threshold": 6,
  "nol_last_id": 26017267,
  "all": {
@@ -623,7 +846,7 @@
      "2026-12-02T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 8,
    "views": null,
    "likes": null,
@@ -640,7 +863,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017121",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -662,7 +885,7 @@
      "2026-12-01T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 2,
    "views": null,
    "likes": null,
@@ -681,7 +904,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017130",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -705,7 +928,7 @@
      "2026-12-16T15:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -727,7 +950,7 @@
      "2026-11-30T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -749,7 +972,7 @@
      "2026-12-16T15:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -783,7 +1006,7 @@
      "2027-12-16T15:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -807,7 +1030,7 @@
      "2026-12-16T15:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -824,7 +1047,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017137",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -843,7 +1066,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017139",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 2,
    "views": null,
    "likes": null,
@@ -862,7 +1085,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017140",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 2,
    "views": null,
    "likes": null,
@@ -886,7 +1109,7 @@
      "2026-12-02T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -908,7 +1131,7 @@
      "2026-12-02T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -930,7 +1153,7 @@
      "2026-12-02T15:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -952,7 +1175,7 @@
      "2026-12-02T19:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 2,
    "views": null,
    "likes": null,
@@ -977,7 +1200,7 @@
      "2026-12-16T15:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -994,7 +1217,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017147",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "성남아트리움 대극장",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1018,7 +1241,7 @@
      "2026-12-01T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1040,7 +1263,7 @@
      "2026-12-03T15:00:00+09:00"
     ]
    ],
-   "venue": "성남 아트센터 콘서트홀",
+   "venue": "리뷰",
    "limit": 6,
    "views": null,
    "likes": null,
@@ -1062,7 +1285,7 @@
      "2026-12-01T11:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1079,7 +1302,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017153",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1101,7 +1324,7 @@
      "2026-12-16T15:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -1123,7 +1346,7 @@
      "2026-12-16T15:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -1140,7 +1363,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017157",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1162,7 +1385,7 @@
      "2026-12-16T15:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -1184,7 +1407,7 @@
      "2026-12-04T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1203,7 +1426,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017163",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1220,7 +1443,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017164",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1244,7 +1467,7 @@
      "2026-12-04T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": 5,
    "views": null,
    "likes": null,
@@ -1266,7 +1489,7 @@
      "2026-12-17T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -1283,7 +1506,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017167",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1302,7 +1525,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017171",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1321,7 +1544,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017172",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1343,7 +1566,7 @@
      "2026-12-02T12:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1362,7 +1585,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017174",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 2,
    "views": null,
    "likes": null,
@@ -1408,7 +1631,7 @@
      "2026-12-01T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1425,7 +1648,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017179",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1449,7 +1672,7 @@
      "2026-12-01T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1471,7 +1694,7 @@
      "2026-12-02T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1488,7 +1711,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017182",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 1,
    "views": null,
    "likes": null,
@@ -1512,7 +1735,7 @@
      "2026-12-01T10:00:00+09:00"
     ]
    ],
-   "venue": "골목실험극장",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1534,7 +1757,7 @@
      "2026-12-01T11:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1551,7 +1774,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017186",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 2,
    "views": null,
    "likes": null,
@@ -1570,7 +1793,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017187",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1589,7 +1812,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017188",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1611,7 +1834,7 @@
      "2026-12-01T12:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1628,7 +1851,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017190",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1645,7 +1868,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017191",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1662,7 +1885,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017192",
    "source": "interpark",
    "times": [],
-   "venue": "남양주다산아트홀 공연장/경기도 남양주시 다산중앙로 7(다산동) 남양주 다산아트홀",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1686,7 +1909,7 @@
      "2026-11-30T12:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -1710,7 +1933,7 @@
      "2026-11-30T13:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1732,7 +1955,7 @@
      "2026-12-04T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1751,7 +1974,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017200",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1773,7 +1996,7 @@
      "2026-12-01T12:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1797,7 +2020,7 @@
      "2026-12-01T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1819,7 +2042,7 @@
      "2026-12-02T18:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "킨텍스 제2전시장 6,7,8,9홀",
    "limit": 1,
    "views": null,
    "likes": null,
@@ -1845,7 +2068,7 @@
      "2026-12-02T20:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1864,7 +2087,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017206",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1888,7 +2111,7 @@
      "2026-12-01T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1907,7 +2130,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017208",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 1,
    "views": null,
    "likes": null,
@@ -1926,7 +2149,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017209",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "관련 공연",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1950,7 +2173,7 @@
      "2026-12-01T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1972,7 +2195,7 @@
      "2026-12-02T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -1989,7 +2212,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017212",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "관련 공연",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2013,7 +2236,7 @@
      "2026-12-01T21:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2035,7 +2258,7 @@
      "2026-12-01T19:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2059,7 +2282,7 @@
      "2026-12-02T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2081,7 +2304,7 @@
      "2026-12-08T16:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2103,7 +2326,7 @@
      "2026-12-01T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2125,7 +2348,7 @@
      "2026-12-01T17:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2149,7 +2372,7 @@
      "2026-12-30T17:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2173,7 +2396,7 @@
      "2026-12-01T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "아트센터 림 아트홀",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2197,7 +2420,7 @@
      "2026-12-02T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2221,7 +2444,7 @@
      "2026-12-02T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2243,7 +2466,7 @@
      "2026-12-02T15:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2265,7 +2488,7 @@
      "2026-12-02T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2289,7 +2512,7 @@
      "2026-12-01T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2311,7 +2534,7 @@
      "2026-12-01T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2333,7 +2556,7 @@
      "2026-12-02T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2357,7 +2580,7 @@
      "2026-12-02T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2379,7 +2602,7 @@
      "2026-12-02T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2401,7 +2624,7 @@
      "2026-12-01T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2425,7 +2648,7 @@
      "2026-12-01T18:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2447,7 +2670,7 @@
      "2026-12-16T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -2469,7 +2692,7 @@
      "2026-12-02T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2491,7 +2714,7 @@
      "2026-12-04T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2515,7 +2738,7 @@
      "2026-12-01T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2537,7 +2760,7 @@
      "2026-12-04T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2559,7 +2782,7 @@
      "2026-12-03T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2581,7 +2804,7 @@
      "2026-12-02T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2603,7 +2826,7 @@
      "2026-12-01T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2627,7 +2850,7 @@
      "2026-12-01T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2644,7 +2867,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017251",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2663,7 +2886,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017252",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2687,7 +2910,7 @@
      "2026-12-03T11:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2709,7 +2932,7 @@
      "2026-12-02T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2731,7 +2954,7 @@
      "2026-12-04T17:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2755,7 +2978,7 @@
      "2026-12-02T12:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2777,7 +3000,7 @@
      "2026-12-03T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2799,7 +3022,7 @@
      "2026-12-02T11:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2821,7 +3044,7 @@
      "2026-12-02T11:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2843,7 +3066,7 @@
      "2026-12-02T11:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2865,7 +3088,7 @@
      "2026-12-03T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2889,7 +3112,7 @@
      "2026-12-02T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2911,7 +3134,7 @@
      "2026-12-02T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2935,7 +3158,7 @@
      "2026-12-02T09:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -2950,7 +3173,6 @@
    "id": "13383",
    "title": "이고도 정규 1집 발매 기념 단독 공연 〈외곽의 사람〉 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13383",
-   "rank": 1,
    "source": "melon",
    "times": [
     [
@@ -2960,14 +3182,14 @@
    ],
    "venue": "KT&G 상상마당 라이브홀",
    "limit": null,
-   "views": 1974,
+   "views": 1990,
    "likes": null,
    "genre": "콘서트",
    "exclusive": false,
-   "score": 4,
+   "rank": null,
+   "score": 2,
    "reasons": [
-    "콘서트",
-    "멜론 조회 1위"
+    "콘서트"
    ],
    "found": "2026-11-29T17:58:10.312295+09:00"
   },
@@ -2975,7 +3197,6 @@
    "id": "13301",
    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “초행성” in Goyang 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13301",
-   "rank": 2,
    "source": "melon",
    "times": [
     [
@@ -2989,15 +3210,15 @@
    ],
    "venue": "고양종합운동장 주경기장",
    "limit": 3,
-   "views": 5570,
+   "views": 5590,
    "likes": null,
    "genre": "콘서트",
    "exclusive": false,
-   "score": 7,
+   "rank": null,
+   "score": 5,
    "reasons": [
     "선예매",
-    "콘서트",
-    "멜론 조회 2위"
+    "콘서트"
    ],
    "found": "2026-11-29T17:58:11.221740+09:00"
   },
@@ -3005,7 +3226,6 @@
    "id": "13397",
    "title": "TUNE UP MEETS FRESH FINDS VOL. 4 [튠업 밋츠 프레시 파인즈] 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13397",
-   "rank": 3,
    "source": "melon",
    "times": [
     [
@@ -3015,21 +3235,19 @@
    ],
    "venue": "CJ아지트",
    "limit": null,
-   "views": 1813,
+   "views": 1831,
    "likes": null,
    "genre": "기타",
    "exclusive": false,
-   "score": 2,
-   "reasons": [
-    "멜론 조회 3위"
-   ],
+   "rank": null,
+   "score": 0,
+   "reasons": [],
    "found": "2026-11-29T17:58:12.138860+09:00"
   },
   "melon:13400": {
    "id": "13400",
    "title": "EXO-KASE Fancon Tour - SILENT CITY in SEOUL 회차 추가 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13400",
-   "rank": 4,
    "source": "melon",
    "times": [
     [
@@ -3063,16 +3281,16 @@
    ],
    "venue": "고려대학교 화정체육관",
    "limit": 2,
-   "views": 3963,
+   "views": 3989,
    "likes": null,
    "genre": "팬미팅",
    "exclusive": false,
-   "score": 9,
+   "rank": null,
+   "score": 7,
    "reasons": [
     "선예매",
     "1인 2매",
-    "팬미팅",
-    "멜론 조회 4위"
+    "팬미팅"
    ],
    "found": "2026-11-29T17:58:13.059015+09:00"
   },
@@ -3080,7 +3298,6 @@
    "id": "13403",
    "title": "TONE Studio Stay-easy 〈염소의 뿔 개의 심장〉 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13403",
-   "rank": 5,
    "source": "melon",
    "times": [
     [
@@ -3090,21 +3307,19 @@
    ],
    "venue": "톤스튜디오 서울",
    "limit": null,
-   "views": 1890,
+   "views": 1906,
    "likes": null,
    "genre": "기타",
    "exclusive": false,
-   "score": 2,
-   "reasons": [
-    "멜론 조회 5위"
-   ],
+   "rank": null,
+   "score": 0,
+   "reasons": [],
    "found": "2026-11-29T17:58:13.985755+09:00"
   },
   "melon:13355": {
    "id": "13355",
    "title": "A Voice of One Shouting 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13355",
-   "rank": 6,
    "source": "melon",
    "times": [
     [
@@ -3114,21 +3329,19 @@
    ],
    "venue": "서울여대 대강당",
    "limit": null,
-   "views": 1549,
+   "views": 1558,
    "likes": null,
    "genre": "기타",
    "exclusive": false,
-   "score": 2,
-   "reasons": [
-    "멜론 조회 6위"
-   ],
+   "rank": null,
+   "score": 0,
+   "reasons": [],
    "found": "2026-11-29T17:58:14.890938+09:00"
   },
   "melon:13348": {
    "id": "13348",
    "title": "스킵잭 크리스마스 단독 콘서트 : NAUGHTY LIST 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13348",
-   "rank": 7,
    "source": "melon",
    "times": [
     [
@@ -3138,14 +3351,14 @@
    ],
    "venue": "프리즘홀 (서울특별시 마포구 양화로12길 6, 부광빌딩 B1)",
    "limit": null,
-   "views": 1675,
+   "views": 1683,
    "likes": null,
    "genre": "콘서트",
    "exclusive": false,
-   "score": 4,
+   "rank": null,
+   "score": 2,
    "reasons": [
-    "콘서트",
-    "멜론 조회 7위"
+    "콘서트"
    ],
    "found": "2026-11-29T17:58:15.798596+09:00"
   },
@@ -3153,7 +3366,6 @@
    "id": "13401",
    "title": "숲세권 라이브 : 혜이니 단독 공연 〈당근밭의 파수꾼〉 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13401",
-   "rank": 8,
    "source": "melon",
    "times": [
     [
@@ -3163,14 +3375,14 @@
    ],
    "venue": "",
    "limit": null,
-   "views": 2186,
+   "views": 2204,
    "likes": null,
    "genre": "콘서트",
    "exclusive": false,
-   "score": 4,
+   "rank": null,
+   "score": 2,
    "reasons": [
-    "콘서트",
-    "멜론 조회 8위"
+    "콘서트"
    ],
    "found": "2026-11-29T17:58:16.704370+09:00"
   },
@@ -3178,7 +3390,6 @@
    "id": "13409",
    "title": "TUNE UP STAGE : 2026 웨터 단독공연 [LTNS] 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13409",
-   "rank": 9,
    "source": "melon",
    "times": [
     [
@@ -3188,14 +3399,14 @@
    ],
    "venue": "CJ아지트 광흥창",
    "limit": null,
-   "views": 1775,
+   "views": 1799,
    "likes": null,
    "genre": "콘서트",
    "exclusive": false,
-   "score": 4,
+   "rank": null,
+   "score": 2,
    "reasons": [
-    "콘서트",
-    "멜론 조회 9위"
+    "콘서트"
    ],
    "found": "2026-11-29T17:58:17.601096+09:00"
   },
@@ -3203,7 +3414,6 @@
    "id": "13352",
    "title": "TONE STUDIO LIVE 〈여유와설빈〉 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13352",
-   "rank": 10,
    "source": "melon",
    "times": [
     [
@@ -3213,14 +3423,14 @@
    ],
    "venue": "톤스튜디오 서울",
    "limit": null,
-   "views": 1677,
+   "views": 1686,
    "likes": null,
    "genre": "콘서트",
    "exclusive": false,
-   "score": 4,
+   "rank": null,
+   "score": 2,
    "reasons": [
-    "콘서트",
-    "멜론 조회 10위"
+    "콘서트"
    ],
    "found": "2026-11-29T17:58:18.520318+09:00"
   },
@@ -3228,7 +3438,6 @@
    "id": "13402",
    "title": "In A Minute 2026 Fanmeeting 〈IN A MINUTE : OUR MINUTE〉 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13402",
-   "rank": 11,
    "source": "melon",
    "times": [
     [
@@ -3238,10 +3447,11 @@
    ],
    "venue": "일지아트홀(서울 강남구 선릉로 806 B2)",
    "limit": null,
-   "views": 2181,
+   "views": 2198,
    "likes": null,
    "genre": "팬미팅",
    "exclusive": false,
+   "rank": null,
    "score": 2,
    "reasons": [
     "팬미팅"
@@ -3252,7 +3462,6 @@
    "id": "13408",
    "title": "다다다 2nd EP ‘FREDDIE’ 발매 기념 공연 티켓 오픈 안내",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13408",
-   "rank": 12,
    "source": "melon",
    "times": [
     [
@@ -3262,10 +3471,11 @@
    ],
    "venue": "재즈클럽 야누스",
    "limit": null,
-   "views": 1576,
+   "views": 1598,
    "likes": null,
    "genre": "기타",
    "exclusive": false,
+   "rank": null,
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T17:58:20.338073+09:00"
@@ -3419,7 +3629,7 @@
     "단독판매",
     "조회 22,199"
    ],
-   "found": "2026-11-29T18:14:53.995715+09:00"
+   "found": "2026-11-29T18:22:37.770636+09:00"
   },
   "ticketlink:66635": {
    "id": "66635",
@@ -3452,7 +3662,7 @@
     "콘서트",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:54.839349+09:00"
+   "found": "2026-11-29T18:22:38.661153+09:00"
   },
   "ticketlink:66636": {
    "id": "66636",
@@ -3496,7 +3706,7 @@
     "1인 1매",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:55.693685+09:00"
+   "found": "2026-11-29T18:22:39.550548+09:00"
   },
   "ticketlink:66637": {
    "id": "66637",
@@ -3540,7 +3750,7 @@
     "1인 1매",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:56.540931+09:00"
+   "found": "2026-11-29T18:22:40.440541+09:00"
   },
   "ticketlink:66638": {
    "id": "66638",
@@ -3588,7 +3798,7 @@
     "1인 1매",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:57.391538+09:00"
+   "found": "2026-11-29T18:22:41.347036+09:00"
   },
   "ticketlink:66663": {
    "id": "66663",
@@ -3615,7 +3825,7 @@
    ],
    "venue": "티켓링크 라이브 아레나",
    "limit": 2,
-   "views": 1718,
+   "views": 1728,
    "likes": null,
    "genre": "콘서트",
    "exclusive": false,
@@ -3626,7 +3836,7 @@
     "1인 2매",
     "콘서트"
    ],
-   "found": "2026-11-29T18:15:18.866669+09:00"
+   "found": "2026-11-29T18:23:05.153706+09:00"
   },
   "ticketlink:66665": {
    "id": "66665",
@@ -3658,7 +3868,7 @@
     "뮤지컬",
     "소규모 공연장"
    ],
-   "found": "2026-11-29T18:15:20.563189+09:00"
+   "found": "2026-11-29T18:23:06.924972+09:00"
   },
   "interpark:26016979": {
    "id": "26016979",
@@ -3666,7 +3876,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26016979",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "광양축구전용구장",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3675,7 +3885,7 @@
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:13:02.018391+09:00"
+   "found": "2026-11-29T18:20:16.718317+09:00"
   },
   "interpark:26017002": {
    "id": "26017002",
@@ -3688,7 +3898,7 @@
      "2026-12-01T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3699,7 +3909,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:13:02.719039+09:00"
+   "found": "2026-11-29T18:20:17.419054+09:00"
   },
   "interpark:26017003": {
    "id": "26017003",
@@ -3707,7 +3917,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017003",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3718,7 +3928,7 @@
    "reasons": [
     "제외 키워드"
    ],
-   "found": "2026-11-29T18:13:03.419638+09:00"
+   "found": "2026-11-29T18:20:18.119811+09:00"
   },
   "interpark:26017010": {
    "id": "26017010",
@@ -3731,7 +3941,7 @@
      "2026-12-08T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3740,7 +3950,7 @@
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:13:04.120311+09:00"
+   "found": "2026-11-29T18:20:18.820556+09:00"
   },
   "interpark:26017011": {
    "id": "26017011",
@@ -3753,7 +3963,7 @@
      "2026-12-08T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3762,7 +3972,7 @@
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:13:04.820928+09:00"
+   "found": "2026-11-29T18:20:19.521391+09:00"
   },
   "interpark:26017042": {
    "id": "26017042",
@@ -3775,7 +3985,7 @@
      "2026-12-08T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3786,7 +3996,7 @@
    "reasons": [
     "콘서트"
    ],
-   "found": "2026-11-29T18:13:05.521522+09:00"
+   "found": "2026-11-29T18:20:20.222164+09:00"
   },
   "interpark:26017045": {
    "id": "26017045",
@@ -3794,7 +4004,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017045",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 2,
    "views": null,
    "likes": null,
@@ -3806,7 +4016,7 @@
     "1인 2매",
     "콘서트"
    ],
-   "found": "2026-11-29T18:13:06.222164+09:00"
+   "found": "2026-11-29T18:20:20.922987+09:00"
   },
   "interpark:26017049": {
    "id": "26017049",
@@ -3814,7 +4024,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017049",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 4,
    "views": null,
    "likes": null,
@@ -3823,7 +4033,7 @@
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:13:06.922834+09:00"
+   "found": "2026-11-29T18:20:21.623870+09:00"
   },
   "interpark:26017060": {
    "id": "26017060",
@@ -3836,7 +4046,7 @@
      "2026-12-01T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3845,7 +4055,7 @@
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:13:07.623469+09:00"
+   "found": "2026-11-29T18:20:22.324662+09:00"
   },
   "interpark:26017061": {
    "id": "26017061",
@@ -3858,7 +4068,7 @@
      "2026-12-07T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 2,
    "views": null,
    "likes": null,
@@ -3869,7 +4079,7 @@
    "reasons": [
     "1인 2매"
    ],
-   "found": "2026-11-29T18:13:08.324155+09:00"
+   "found": "2026-11-29T18:20:23.025608+09:00"
   },
   "interpark:26017062": {
    "id": "26017062",
@@ -3882,7 +4092,7 @@
      "2026-12-03T20:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3893,7 +4103,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:13:09.024874+09:00"
+   "found": "2026-11-29T18:20:23.726502+09:00"
   },
   "interpark:26017065": {
    "id": "26017065",
@@ -3906,7 +4116,7 @@
      "2026-12-01T19:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "일반 예매",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3915,7 +4125,7 @@
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:13:09.725559+09:00"
+   "found": "2026-11-29T18:20:24.427332+09:00"
   },
   "interpark:26017077": {
    "id": "26017077",
@@ -3923,7 +4133,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017077",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3932,7 +4142,7 @@
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:13:10.426270+09:00"
+   "found": "2026-11-29T18:20:25.128176+09:00"
   },
   "interpark:26017078": {
    "id": "26017078",
@@ -3940,7 +4150,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017078",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 2,
    "views": null,
    "likes": null,
@@ -3952,7 +4162,7 @@
     "1인 2매",
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:13:11.127113+09:00"
+   "found": "2026-11-29T18:20:25.829091+09:00"
   },
   "interpark:26017079": {
    "id": "26017079",
@@ -3960,7 +4170,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017079",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3971,7 +4181,7 @@
    "reasons": [
     "제외 키워드"
    ],
-   "found": "2026-11-29T18:13:11.827876+09:00"
+   "found": "2026-11-29T18:20:26.529894+09:00"
   },
   "interpark:26017080": {
    "id": "26017080",
@@ -3984,7 +4194,7 @@
      "2026-12-02T11:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -3993,7 +4203,7 @@
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:13:12.528979+09:00"
+   "found": "2026-11-29T18:20:27.231150+09:00"
   },
   "interpark:26017085": {
    "id": "26017085",
@@ -4001,7 +4211,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017085",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -4012,7 +4222,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:13:13.229486+09:00"
+   "found": "2026-11-29T18:20:27.931737+09:00"
   },
   "interpark:26017095": {
    "id": "26017095",
@@ -4025,7 +4235,7 @@
      "2026-12-01T14:00:00+09:00"
     ]
    ],
-   "venue": "백암아트홀 (2호선 삼성역 8번 출구)",
+   "venue": "백암아트홀",
    "limit": null,
    "views": null,
    "likes": null,
@@ -4036,7 +4246,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:13:13.930053+09:00"
+   "found": "2026-11-29T18:20:28.632479+09:00"
   },
   "interpark:26017099": {
    "id": "26017099",
@@ -4074,7 +4284,7 @@
     "1인 1매",
     "콘서트"
    ],
-   "found": "2026-11-29T18:13:14.631010+09:00"
+   "found": "2026-11-29T18:20:29.333825+09:00"
   },
   "interpark:26017103": {
    "id": "26017103",
@@ -4087,7 +4297,7 @@
      "2026-12-03T00:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -4096,7 +4306,7 @@
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:13:15.331558+09:00"
+   "found": "2026-11-29T18:20:30.034461+09:00"
   },
   "interpark:26017104": {
    "id": "26017104",
@@ -4109,7 +4319,7 @@
      "2026-12-01T16:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 1,
    "views": null,
    "likes": null,
@@ -4120,7 +4330,7 @@
    "reasons": [
     "1인 1매"
    ],
-   "found": "2026-11-29T18:13:16.032402+09:00"
+   "found": "2026-11-29T18:20:30.735442+09:00"
   },
   "interpark:26017105": {
    "id": "26017105",
@@ -4133,7 +4343,7 @@
      "2026-12-03T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "성남아트센터 오페라하우스",
    "limit": 1,
    "views": null,
    "likes": null,
@@ -4145,7 +4355,7 @@
     "1인 1매",
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:13:16.733069+09:00"
+   "found": "2026-11-29T18:20:31.436253+09:00"
   },
   "interpark:26017106": {
    "id": "26017106",
@@ -4153,7 +4363,7 @@
    "url": "https://nol.yanolja.com/ticket/products/26017106",
    "source": "interpark",
    "times": [],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -4162,7 +4372,7 @@
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:13:17.433573+09:00"
+   "found": "2026-11-29T18:20:32.136889+09:00"
   },
   "interpark:26017107": {
    "id": "26017107",
@@ -4175,7 +4385,7 @@
      "2026-12-11T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 2,
    "views": null,
    "likes": null,
@@ -4186,7 +4396,7 @@
    "reasons": [
     "1인 2매"
    ],
-   "found": "2026-11-29T18:13:18.134368+09:00"
+   "found": "2026-11-29T18:20:32.837868+09:00"
   },
   "interpark:26017112": {
    "id": "26017112",
@@ -4199,7 +4409,7 @@
      "2026-12-02T10:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 2,
    "views": null,
    "likes": null,
@@ -4211,7 +4421,7 @@
     "1인 2매",
     "콘서트"
    ],
-   "found": "2026-11-29T18:13:18.835025+09:00"
+   "found": "2026-11-29T18:20:33.538618+09:00"
   },
   "interpark:26017113": {
    "id": "26017113",
@@ -4224,7 +4434,7 @@
      "2026-12-16T18:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": null,
    "views": null,
    "likes": null,
@@ -4235,7 +4445,7 @@
    "reasons": [
     "팬미팅"
    ],
-   "found": "2026-11-29T18:13:19.535523+09:00"
+   "found": "2026-11-29T18:20:34.239233+09:00"
   },
   "interpark:26017116": {
    "id": "26017116",
@@ -4248,7 +4458,7 @@
      "2026-12-10T14:00:00+09:00"
     ]
    ],
-   "venue": "",
+   "venue": "리뷰",
    "limit": 1,
    "views": null,
    "likes": null,
@@ -4259,7 +4469,497 @@
    "reasons": [
     "1인 1매"
    ],
-   "found": "2026-11-29T18:13:20.236238+09:00"
+   "found": "2026-11-29T18:20:34.940072+09:00"
+  },
+  "melon:13407": {
+   "id": "13407",
+   "title": "마마무(MAMAMOO) 2026 WORLD TOUR [4WARD] FINALE in SEOUL 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-11-30T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-04T20:00:00+09:00"
+    ]
+   ],
+   "venue": "티켓링크 라이브 아레나",
+   "limit": 2,
+   "views": 2650,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 7,
+   "reasons": [
+    "선예매",
+    "1인 2매",
+    "콘서트"
+   ],
+   "found": "2026-11-29T18:22:03.240320+09:00"
+  },
+  "melon:13379": {
+   "id": "13379",
+   "title": "HYUKOH [33] TOUR - SEOUL 추가회차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13379",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-01T20:00:00+09:00"
+    ]
+   ],
+   "venue": "올림픽공원 올림픽홀",
+   "limit": null,
+   "views": 3865,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "대형 공연장"
+   ],
+   "found": "2026-11-29T18:22:04.152843+09:00"
+  },
+  "melon:13395": {
+   "id": "13395",
+   "title": "숲세권 라이브 : 제아의 노래와 이야기 〈Lisianthius〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13395",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-01T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": 1107,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-29T18:22:05.049474+09:00"
+  },
+  "melon:13319": {
+   "id": "13319",
+   "title": "TAEYEON CONCERT - F.L.Y. in Seoul 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13319",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-01T10:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-01T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-02T10:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-02T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-03T20:00:00+09:00"
+    ]
+   ],
+   "venue": "KSPO DOME",
+   "limit": 2,
+   "views": 8132,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 8,
+   "reasons": [
+    "선예매",
+    "1인 2매",
+    "콘서트",
+    "대형 공연장"
+   ],
+   "found": "2026-11-29T18:22:05.966766+09:00"
+  },
+  "melon:13396": {
+   "id": "13396",
+   "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN SEOUL 추가 회차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13396",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-02T10:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-02T14:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-02T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-03T10:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-03T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-04T10:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-04T20:00:00+09:00"
+    ]
+   ],
+   "venue": "고척스카이돔",
+   "limit": 2,
+   "views": 3077,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 8,
+   "reasons": [
+    "선예매",
+    "1인 2매",
+    "콘서트",
+    "대형 공연장"
+   ],
+   "found": "2026-11-29T18:22:06.887289+09:00"
+  },
+  "melon:13411": {
+   "id": "13411",
+   "title": "2027 어노잉박스 첫 단독공연 〈어노잉박쇼 vol.1 : First Impact〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13411",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-02T20:00:00+09:00"
+    ]
+   ],
+   "venue": "서강대학교 메리홀 대극장",
+   "limit": null,
+   "views": 1675,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-29T18:22:07.808196+09:00"
+  },
+  "melon:13384": {
+   "id": "13384",
+   "title": "먼데이프로젝트 시즌9 [YEGNY 단독 콘서트 ‘Merry YEGNY!’] 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13384",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-02T20:00:00+09:00"
+    ]
+   ],
+   "venue": "살롱문보우",
+   "limit": null,
+   "views": 1148,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-29T18:22:08.706677+09:00"
+  },
+  "melon:13353": {
+   "id": "13353",
+   "title": "ALIEN STAGE EXHIBITION -表裏- 표면과 이면 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13353",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T18:00:00+09:00"
+    ]
+   ],
+   "venue": "Space Galleria 서울 홍대",
+   "limit": null,
+   "views": 833,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-11-29T18:22:09.605840+09:00"
+  },
+  "melon:13399": {
+   "id": "13399",
+   "title": "재규어 중사 첫 단독 콘서트 'Bad Boy Ballad' : 롤링 32주년 기념공연 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13399",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T20:00:00+09:00"
+    ]
+   ],
+   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
+   "limit": null,
+   "views": 1167,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-29T18:22:10.497513+09:00"
+  },
+  "melon:13410": {
+   "id": "13410",
+   "title": "기쿠하시 연말 단독 콘서트 ‘너의 블루’ 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13410",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T20:00:00+09:00"
+    ]
+   ],
+   "venue": "벨르(구 벨로주 홍대)",
+   "limit": null,
+   "views": 1503,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-29T18:22:11.411133+09:00"
+  },
+  "melon:13349": {
+   "id": "13349",
+   "title": "2026 ByeonWooSeok Asia Fanmeeting Tour 〈The Secret Library〉 Encore in Seoul 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13349",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-01T12:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-07T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-08T10:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-08T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-09T10:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": 1,
+   "views": 282162,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 9,
+   "reasons": [
+    "선예매",
+    "1인 1매",
+    "팬미팅",
+    "조회 282,162"
+   ],
+   "found": "2026-11-29T18:22:12.332660+09:00"
+  },
+  "melon:13340": {
+   "id": "13340",
+   "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13340",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-10T14:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-16T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-17T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-18T20:00:00+09:00"
+    ]
+   ],
+   "venue": "올림픽공원 KSPO DOME",
+   "limit": 1,
+   "views": 16185,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 10,
+   "reasons": [
+    "선예매",
+    "1인 1매",
+    "콘서트",
+    "대형 공연장",
+    "조회 16,185"
+   ],
+   "found": "2026-11-29T18:22:13.279797+09:00"
+  },
+  "melon:13413": {
+   "id": "13413",
+   "title": "FIRSTCLASS : BOARDING 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13413",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T19:00:00+09:00"
+    ]
+   ],
+   "venue": "연남스페이스",
+   "limit": null,
+   "views": 1244,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-11-29T18:22:14.184007+09:00"
+  },
+  "melon:13412": {
+   "id": "13412",
+   "title": "페인터즈 2월 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13412",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-27T14:00:00+09:00"
+    ]
+   ],
+   "venue": "광화문 전용관(경향아트힐)",
+   "limit": null,
+   "views": 1007,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-11-29T18:22:15.072610+09:00"
+  },
+  "melon:12915": {
+   "id": "12915",
+   "title": "변하은 앨범 발매 기념 단독 공연 ‘초원의 집’ 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=12915",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2029-09-28T20:00:00+09:00"
+    ]
+   ],
+   "venue": "살롱문보우",
+   "limit": null,
+   "views": 1175,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-29T18:22:15.986003+09:00"
+  },
+  "melon:11100": {
+   "id": "11100",
+   "title": "이지호 정규 1집 〈Jazz Community〉 쇼케이스 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=11100",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2052-10-21T19:00:00+09:00"
+    ]
+   ],
+   "venue": "서보미술문화공간 서울 (서울 마포구 월드컵북로12안길 3)",
+   "limit": null,
+   "views": 3795,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-29T18:22:16.892230+09:00"
+  },
+  "melon:12495": {
+   "id": "12495",
+   "title": "Sustainable Wave Festival 서스테이너블 웨이브 페스티벌 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=12495",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2062-07-03T10:00:00+09:00"
+    ]
+   ],
+   "venue": "인천문학경기장 주경기장",
+   "limit": null,
+   "views": 3548,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-29T18:22:17.794159+09:00"
   },
   "ticketlink:66611": {
    "id": "66611",
@@ -4269,14 +4969,14 @@
    "times": [],
    "venue": "우리금융아트홀",
    "limit": null,
-   "views": 698,
+   "views": 700,
    "likes": null,
    "genre": "기타",
    "exclusive": false,
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:14:36.751771+09:00"
+   "found": "2026-11-29T18:22:18.678786+09:00"
   },
   "ticketlink:66613": {
    "id": "66613",
@@ -4295,7 +4995,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:37.595620+09:00"
+   "found": "2026-11-29T18:22:19.562522+09:00"
   },
   "ticketlink:66614": {
    "id": "66614",
@@ -4312,7 +5012,7 @@
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:14:38.441196+09:00"
+   "found": "2026-11-29T18:22:20.449428+09:00"
   },
   "ticketlink:66615": {
    "id": "66615",
@@ -4322,7 +5022,7 @@
    "times": [],
    "venue": "평택아트센터 대공연장",
    "limit": null,
-   "views": 1583,
+   "views": 1587,
    "likes": null,
    "genre": "콘서트",
    "exclusive": false,
@@ -4331,7 +5031,7 @@
    "reasons": [
     "콘서트"
    ],
-   "found": "2026-11-29T18:14:39.295101+09:00"
+   "found": "2026-11-29T18:22:21.337246+09:00"
   },
   "ticketlink:66616": {
    "id": "66616",
@@ -4350,7 +5050,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:40.137703+09:00"
+   "found": "2026-11-29T18:22:22.218969+09:00"
   },
   "ticketlink:66617": {
    "id": "66617",
@@ -4360,7 +5060,7 @@
    "times": [],
    "venue": "SKENE WAY",
    "limit": null,
-   "views": 1421,
+   "views": 1423,
    "likes": null,
    "genre": "팬미팅",
    "exclusive": false,
@@ -4369,7 +5069,7 @@
    "reasons": [
     "팬미팅"
    ],
-   "found": "2026-11-29T18:14:40.982224+09:00"
+   "found": "2026-11-29T18:22:23.103092+09:00"
   },
   "ticketlink:66618": {
    "id": "66618",
@@ -4389,7 +5089,7 @@
     "콘서트",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:41.835067+09:00"
+   "found": "2026-11-29T18:22:23.992149+09:00"
   },
   "ticketlink:66619": {
    "id": "66619",
@@ -4409,7 +5109,7 @@
     "콘서트",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:42.676187+09:00"
+   "found": "2026-11-29T18:22:24.877263+09:00"
   },
   "ticketlink:66621": {
    "id": "66621",
@@ -4429,7 +5129,7 @@
     "콘서트",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:43.520947+09:00"
+   "found": "2026-11-29T18:22:26.098989+09:00"
   },
   "ticketlink:66622": {
    "id": "66622",
@@ -4449,7 +5149,7 @@
     "팬미팅",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:44.690943+09:00"
+   "found": "2026-11-29T18:22:26.984943+09:00"
   },
   "ticketlink:66623": {
    "id": "66623",
@@ -4469,7 +5169,7 @@
     "팬미팅",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:45.548889+09:00"
+   "found": "2026-11-29T18:22:27.871628+09:00"
   },
   "ticketlink:66624": {
    "id": "66624",
@@ -4488,7 +5188,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:46.390719+09:00"
+   "found": "2026-11-29T18:22:29.082010+09:00"
   },
   "ticketlink:66625": {
    "id": "66625",
@@ -4507,7 +5207,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:47.235656+09:00"
+   "found": "2026-11-29T18:22:30.319806+09:00"
   },
   "ticketlink:66626": {
    "id": "66626",
@@ -4526,7 +5226,7 @@
    "reasons": [
     "제외 키워드"
    ],
-   "found": "2026-11-29T18:14:48.076147+09:00"
+   "found": "2026-11-29T18:22:31.207823+09:00"
   },
   "ticketlink:66627": {
    "id": "66627",
@@ -4545,7 +5245,7 @@
    "reasons": [
     "제외 키워드"
    ],
-   "found": "2026-11-29T18:14:48.923654+09:00"
+   "found": "2026-11-29T18:22:32.091934+09:00"
   },
   "ticketlink:66628": {
    "id": "66628",
@@ -4564,7 +5264,7 @@
    "reasons": [
     "제외 키워드"
    ],
-   "found": "2026-11-29T18:14:49.767589+09:00"
+   "found": "2026-11-29T18:22:32.979878+09:00"
   },
   "ticketlink:66629": {
    "id": "66629",
@@ -4574,7 +5274,7 @@
    "times": [],
    "venue": "경희대학교 평화의전당",
    "limit": 4,
-   "views": 1246,
+   "views": 1251,
    "likes": null,
    "genre": "콘서트",
    "exclusive": false,
@@ -4583,7 +5283,7 @@
    "reasons": [
     "콘서트"
    ],
-   "found": "2026-11-29T18:14:50.613522+09:00"
+   "found": "2026-11-29T18:22:34.192300+09:00"
   },
   "ticketlink:66630": {
    "id": "66630",
@@ -4602,7 +5302,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:14:51.460728+09:00"
+   "found": "2026-11-29T18:22:35.083852+09:00"
   },
   "ticketlink:66631": {
    "id": "66631",
@@ -4622,7 +5322,7 @@
     "콘서트",
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:52.305392+09:00"
+   "found": "2026-11-29T18:22:35.998670+09:00"
   },
   "ticketlink:66632": {
    "id": "66632",
@@ -4641,7 +5341,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:53.148314+09:00"
+   "found": "2026-11-29T18:22:36.883773+09:00"
   },
   "ticketlink:66639": {
    "id": "66639",
@@ -4660,7 +5360,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:14:58.250412+09:00"
+   "found": "2026-11-29T18:22:42.234491+09:00"
   },
   "ticketlink:66640": {
    "id": "66640",
@@ -4670,7 +5370,7 @@
    "times": [],
    "venue": "경기아트센터 대극장",
    "limit": null,
-   "views": 700,
+   "views": 706,
    "likes": null,
    "genre": "뮤지컬",
    "exclusive": false,
@@ -4679,7 +5379,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:14:59.096612+09:00"
+   "found": "2026-11-29T18:22:43.120905+09:00"
   },
   "ticketlink:66641": {
    "id": "66641",
@@ -4689,7 +5389,7 @@
    "times": [],
    "venue": "광주시문화예술의전당 맹사성홀",
    "limit": null,
-   "views": 822,
+   "views": 825,
    "likes": null,
    "genre": "뮤지컬",
    "exclusive": false,
@@ -4698,7 +5398,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:14:59.939193+09:00"
+   "found": "2026-11-29T18:22:44.008632+09:00"
   },
   "ticketlink:66642": {
    "id": "66642",
@@ -4717,7 +5417,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:15:00.791149+09:00"
+   "found": "2026-11-29T18:22:44.899803+09:00"
   },
   "ticketlink:66643": {
    "id": "66643",
@@ -4727,14 +5427,14 @@
    "times": [],
    "venue": "한국소리문화의전당 연지홀",
    "limit": 4,
-   "views": 490,
+   "views": 492,
    "likes": null,
    "genre": "기타",
    "exclusive": false,
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:15:01.966021+09:00"
+   "found": "2026-11-29T18:22:45.780062+09:00"
   },
   "ticketlink:66644": {
    "id": "66644",
@@ -4753,7 +5453,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:15:02.813071+09:00"
+   "found": "2026-11-29T18:22:46.664613+09:00"
   },
   "ticketlink:66645": {
    "id": "66645",
@@ -4772,7 +5472,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:03.653196+09:00"
+   "found": "2026-11-29T18:22:47.548110+09:00"
   },
   "ticketlink:66646": {
    "id": "66646",
@@ -4791,7 +5491,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:04.499314+09:00"
+   "found": "2026-11-29T18:22:48.432806+09:00"
   },
   "ticketlink:66647": {
    "id": "66647",
@@ -4810,7 +5510,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:05.344386+09:00"
+   "found": "2026-11-29T18:22:49.320489+09:00"
   },
   "ticketlink:66648": {
    "id": "66648",
@@ -4829,7 +5529,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:06.194187+09:00"
+   "found": "2026-11-29T18:22:50.210970+09:00"
   },
   "ticketlink:66649": {
    "id": "66649",
@@ -4849,7 +5549,7 @@
     "콘서트",
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:07.039556+09:00"
+   "found": "2026-11-29T18:22:51.096628+09:00"
   },
   "ticketlink:66650": {
    "id": "66650",
@@ -4869,7 +5569,7 @@
     "콘서트",
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:07.881737+09:00"
+   "found": "2026-11-29T18:22:51.982573+09:00"
   },
   "ticketlink:66651": {
    "id": "66651",
@@ -4888,7 +5588,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:08.730200+09:00"
+   "found": "2026-11-29T18:22:53.192672+09:00"
   },
   "ticketlink:66652": {
    "id": "66652",
@@ -4907,7 +5607,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:15:09.576477+09:00"
+   "found": "2026-11-29T18:22:54.415177+09:00"
   },
   "ticketlink:66653": {
    "id": "66653",
@@ -4926,7 +5626,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:15:10.424086+09:00"
+   "found": "2026-11-29T18:22:55.301361+09:00"
   },
   "ticketlink:66654": {
    "id": "66654",
@@ -4945,7 +5645,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:11.264273+09:00"
+   "found": "2026-11-29T18:22:56.510796+09:00"
   },
   "ticketlink:66655": {
    "id": "66655",
@@ -4965,7 +5665,7 @@
     "콘서트",
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:12.110766+09:00"
+   "found": "2026-11-29T18:22:57.397465+09:00"
   },
   "ticketlink:66656": {
    "id": "66656",
@@ -4980,7 +5680,7 @@
    ],
    "venue": "디큐브 링크아트센터",
    "limit": 1,
-   "views": 2050,
+   "views": 2056,
    "likes": null,
    "genre": "뮤지컬",
    "exclusive": false,
@@ -4990,7 +5690,7 @@
     "1인 1매",
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:15:12.955917+09:00"
+   "found": "2026-11-29T18:22:58.613038+09:00"
   },
   "ticketlink:66657": {
    "id": "66657",
@@ -5009,7 +5709,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:13.799015+09:00"
+   "found": "2026-11-29T18:22:59.830360+09:00"
   },
   "ticketlink:66658": {
    "id": "66658",
@@ -5028,7 +5728,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:15:14.641629+09:00"
+   "found": "2026-11-29T18:23:00.716893+09:00"
   },
   "ticketlink:66659": {
    "id": "66659",
@@ -5048,7 +5748,7 @@
     "뮤지컬",
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:15.485556+09:00"
+   "found": "2026-11-29T18:23:01.604129+09:00"
   },
   "ticketlink:66660": {
    "id": "66660",
@@ -5067,7 +5767,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:15:16.331280+09:00"
+   "found": "2026-11-29T18:23:02.491545+09:00"
   },
   "ticketlink:66661": {
    "id": "66661",
@@ -5087,7 +5787,7 @@
     "뮤지컬",
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:17.180652+09:00"
+   "found": "2026-11-29T18:23:03.379168+09:00"
   },
   "ticketlink:66662": {
    "id": "66662",
@@ -5097,14 +5797,14 @@
    "times": [],
    "venue": "서울시 종로구 자하문로 307, B3",
    "limit": null,
-   "views": 420,
+   "views": 423,
    "likes": null,
    "genre": "기타",
    "exclusive": false,
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:15:18.022062+09:00"
+   "found": "2026-11-29T18:23:04.263447+09:00"
   },
   "ticketlink:66664": {
    "id": "66664",
@@ -5123,7 +5823,7 @@
    "reasons": [
     "뮤지컬"
    ],
-   "found": "2026-11-29T18:15:19.710373+09:00"
+   "found": "2026-11-29T18:23:06.039041+09:00"
   },
   "ticketlink:66666": {
    "id": "66666",
@@ -5142,7 +5842,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:21.404870+09:00"
+   "found": "2026-11-29T18:23:07.807634+09:00"
   },
   "ticketlink:66667": {
    "id": "66667",
@@ -5162,7 +5862,7 @@
     "콘서트",
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:22.249303+09:00"
+   "found": "2026-11-29T18:23:08.694703+09:00"
   },
   "ticketlink:66668": {
    "id": "66668",
@@ -5181,7 +5881,7 @@
    "reasons": [
     "단독판매"
    ],
-   "found": "2026-11-29T18:15:23.093051+09:00"
+   "found": "2026-11-29T18:23:09.907851+09:00"
   },
   "ticketlink:66669": {
    "id": "66669",
@@ -5191,14 +5891,14 @@
    "times": [],
    "venue": "안양아트센터 관악홀",
    "limit": null,
-   "views": 314,
+   "views": 319,
    "likes": null,
    "genre": "기타",
    "exclusive": false,
    "rank": null,
    "score": 0,
    "reasons": [],
-   "found": "2026-11-29T18:15:23.940699+09:00"
+   "found": "2026-11-29T18:23:10.793694+09:00"
   },
   "ticketlink:66670": {
    "id": "66670",
@@ -5208,7 +5908,7 @@
    "times": [],
    "venue": "안양아트센터 관악홀",
    "limit": null,
-   "views": 286,
+   "views": 292,
    "likes": null,
    "genre": "콘서트",
    "exclusive": false,
@@ -5217,7 +5917,7 @@
    "reasons": [
     "콘서트"
    ],
-   "found": "2026-11-29T18:15:24.786558+09:00"
+   "found": "2026-11-29T18:23:11.688852+09:00"
   }
  },
  "rescan_v2": true
