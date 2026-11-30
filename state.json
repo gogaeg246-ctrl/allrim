@@ -253,7 +253,10 @@
   "yes24:18885",
   "yes24:18877",
   "ticketlink:66673",
-  "ticketlink:66675"
+  "ticketlink:66675",
+  "interpark:26017299",
+  "interpark:26017301",
+  "interpark:26017302"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -856,9 +859,9 @@
   }
  },
  "last_summary": "2026-11-30",
- "updated": "2026-11-30T12:53:09.412964+09:00",
+ "updated": "2026-11-30T13:59:17.197383+09:00",
  "threshold": 6,
- "nol_last_id": 26017297,
+ "nol_last_id": 26017302,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -6496,6 +6499,76 @@
     "단독판매"
    ],
    "found": "2026-11-30T12:53:09.412916+09:00"
+  },
+  "interpark:26017299": {
+   "id": "26017299",
+   "title": "피아노 앙상블 프리송 창단 연주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017299",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-11-30T13:59:15.796225+09:00"
+  },
+  "interpark:26017301": {
+   "id": "26017301",
+   "title": "홍경민 매달리스트 콘서트 Season 4 - 1월콘서트 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017301",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T12:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-30T13:59:16.496780+09:00"
+  },
+  "interpark:26017302": {
+   "id": "26017302",
+   "title": "꾸러기음악회〈신나는 겨울-울산〉 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017302",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-11-30T13:59:17.197333+09:00"
   }
  },
  "rescan_v2": true
