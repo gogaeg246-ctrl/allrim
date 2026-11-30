@@ -281,7 +281,16 @@
   "interpark:26017324",
   "ticketlink:66684",
   "interpark:26017325",
-  "interpark:26017326"
+  "interpark:26017326",
+  "melon:13421",
+  "melon:13420",
+  "melon:13423",
+  "melon:2122",
+  "melon:1626",
+  "melon:2201",
+  "melon:2827",
+  "melon:3013",
+  "melon:4154"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -881,10 +890,31 @@
     "조회 16,185"
    ],
    "found": "2026-11-29T18:22:13.279797+09:00"
+  },
+  "melon:2201": {
+   "id": "2201",
+   "title": "[오픈일변경] 2018－19 BUZZ Live CONCERT ‘Thank You’ 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=2201",
+   "source": "melon",
+   "times": [],
+   "venue": "",
+   "limit": 1,
+   "views": 19325,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 6,
+   "reasons": [
+    "1인 1매",
+    "콘서트",
+    "조회 19,325"
+   ],
+   "found": "2026-12-01T04:55:09.515143+09:00"
   }
  },
  "last_summary": "2026-11-30",
- "updated": "2026-12-01T03:49:24.549798+09:00",
+ "updated": "2026-12-01T04:55:14.519670+09:00",
  "threshold": 6,
  "nol_last_id": 26017326,
  "all": {
@@ -7138,6 +7168,193 @@
     "제외 키워드"
    ],
    "found": "2026-11-30T21:50:29.013739+09:00"
+  },
+  "melon:13421": {
+   "id": "13421",
+   "title": "웬즈데이 정규 1집 ‘최초의 사랑’ 프리뷰 쇼케이스 : Blooming Archive 2026 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13421",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-01T18:00:00+09:00"
+    ]
+   ],
+   "venue": "KT&G 상상마당 춘천 아트센터 B동 로비",
+   "limit": null,
+   "views": 458,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-01T04:55:05.096367+09:00"
+  },
+  "melon:13420": {
+   "id": "13420",
+   "title": "2026 김결의 크리스마스 우편함 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13420",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-01T19:00:00+09:00"
+    ]
+   ],
+   "venue": "지스페이스홀",
+   "limit": null,
+   "views": 473,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T04:55:05.987629+09:00"
+  },
+  "melon:13423": {
+   "id": "13423",
+   "title": "TUNE UP STAGE : ME TO ME 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13423",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T19:00:00+09:00"
+    ]
+   ],
+   "venue": "CJ 광흥창",
+   "limit": null,
+   "views": 278,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T04:55:06.872265+09:00"
+  },
+  "melon:2122": {
+   "id": "2122",
+   "title": "2018 어반자카파 전국투어 ‘겨울’ 전국투어 일정 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=2122",
+   "source": "melon",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": 11695,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 4,
+   "reasons": [
+    "콘서트",
+    "조회 11,695"
+   ],
+   "found": "2026-12-01T04:55:07.755876+09:00"
+  },
+  "melon:1626": {
+   "id": "1626",
+   "title": "2018 이선희 콘서트 〈Climax〉 전국투어 공연 일정 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=1626",
+   "source": "melon",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": 17173,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 4,
+   "reasons": [
+    "콘서트",
+    "조회 17,173"
+   ],
+   "found": "2026-12-01T04:55:08.620380+09:00"
+  },
+  "melon:2201": {
+   "id": "2201",
+   "title": "[오픈일변경] 2018－19 BUZZ Live CONCERT ‘Thank You’ 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=2201",
+   "source": "melon",
+   "times": [],
+   "venue": "",
+   "limit": 1,
+   "views": 19325,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 6,
+   "reasons": [
+    "1인 1매",
+    "콘서트",
+    "조회 19,325"
+   ],
+   "found": "2026-12-01T04:55:09.515143+09:00"
+  },
+  "melon:2827": {
+   "id": "2827",
+   "title": "슈퍼루키：좋은콘서트＃2 전국투어 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=2827",
+   "source": "melon",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": 11236,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 4,
+   "reasons": [
+    "콘서트",
+    "조회 11,236"
+   ],
+   "found": "2026-12-01T04:55:10.383398+09:00"
+  },
+  "melon:3013": {
+   "id": "3013",
+   "title": "［오픈변경］뮤직왕딩고 LIVE 얼리버드 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=3013",
+   "source": "melon",
+   "times": [],
+   "venue": "올림픽공원 SK올림픽핸드볼경기장",
+   "limit": null,
+   "views": 6646,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-01T04:55:11.269951+09:00"
+  },
+  "melon:4154": {
+   "id": "4154",
+   "title": "［광주］번개맨 뮤지컬 〈검은 번개맨의 정체는？〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=4154",
+   "source": "melon",
+   "times": [],
+   "venue": "광주문화예술회관 대극장",
+   "limit": null,
+   "views": 1720,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-01T04:55:12.134561+09:00"
   }
  },
  "rescan_v2": true
