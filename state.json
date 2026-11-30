@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66675,
+ "ticketlink_last_id": 66676,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -256,7 +256,12 @@
   "ticketlink:66675",
   "interpark:26017299",
   "interpark:26017301",
-  "interpark:26017302"
+  "interpark:26017302",
+  "melon:13416",
+  "melon:13418",
+  "melon:13417",
+  "melon:13419",
+  "ticketlink:66676"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -859,9 +864,9 @@
   }
  },
  "last_summary": "2026-11-30",
- "updated": "2026-11-30T13:59:17.197383+09:00",
+ "updated": "2026-11-30T15:01:16.277300+09:00",
  "threshold": 6,
- "nol_last_id": 26017302,
+ "nol_last_id": 26017303,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -6569,6 +6574,121 @@
     "제외 키워드"
    ],
    "found": "2026-11-30T13:59:17.197333+09:00"
+  },
+  "melon:13416": {
+   "id": "13416",
+   "title": "YVES TOUR 2026 THE HOMECOMING 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13416",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-11-30T18:00:00+09:00"
+    ]
+   ],
+   "venue": "현대카드 UNDERSTAGE",
+   "limit": null,
+   "views": 268,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-30T15:01:12.621454+09:00"
+  },
+  "melon:13418": {
+   "id": "13418",
+   "title": "수요초대석 52 듣는, 음악 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13418",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-01T14:00:00+09:00"
+    ]
+   ],
+   "venue": "푸르지오아트홀",
+   "limit": 1,
+   "views": 65,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 1매"
+   ],
+   "found": "2026-11-30T15:01:13.535723+09:00"
+  },
+  "melon:13417": {
+   "id": "13417",
+   "title": "eldon 단독 공연 〈THE COMIC BOOK〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13417",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-02T20:00:00+09:00"
+    ]
+   ],
+   "venue": "채널 1969",
+   "limit": null,
+   "views": 212,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-30T15:01:14.459547+09:00"
+  },
+  "melon:13419": {
+   "id": "13419",
+   "title": "숲세권 라이브 : 우예린 단독 공연 〈snowdrop〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13419",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": 63,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-11-30T15:01:15.385472+09:00"
+  },
+  "ticketlink:66676": {
+   "id": "66676",
+   "title": "2026 뮤지컬 - THE FINAL 3차 티켓 오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66676",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-11-30T15:01:16.277251+09:00"
   }
  },
  "rescan_v2": true
