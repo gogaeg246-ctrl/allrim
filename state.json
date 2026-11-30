@@ -279,7 +279,9 @@
   "ticketlink:66682",
   "ticketlink:66683",
   "interpark:26017324",
-  "ticketlink:66684"
+  "ticketlink:66684",
+  "interpark:26017325",
+  "interpark:26017326"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -882,9 +884,9 @@
   }
  },
  "last_summary": "2026-11-30",
- "updated": "2026-11-30T20:53:47.019563+09:00",
+ "updated": "2026-11-30T21:50:29.013787+09:00",
  "threshold": 6,
- "nol_last_id": 26017324,
+ "nol_last_id": 26017326,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -7088,6 +7090,54 @@
     "뮤지컬"
    ],
    "found": "2026-11-30T19:59:06.385435+09:00"
+  },
+  "interpark:26017325": {
+   "id": "26017325",
+   "title": "매직컬 스크루지 크리스마스 캐롤 - 안산 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017325",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-11-30T21:50:28.313131+09:00"
+  },
+  "interpark:26017326": {
+   "id": "26017326",
+   "title": "베베핀 뮤지컬 〈두근두근 새친구〉 - 인천 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017326",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-11-30T21:50:29.013739+09:00"
   }
  },
  "rescan_v2": true
