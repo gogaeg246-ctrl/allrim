@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66695,
+ "ticketlink_last_id": 66696,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -338,7 +338,8 @@
   "melon:13433",
   "melon:13426",
   "melon:13427",
-  "melon:13432"
+  "melon:13432",
+  "ticketlink:66696"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -992,7 +993,7 @@
   }
  },
  "last_summary": "2026-12-01",
- "updated": "2026-12-01T19:30:38.212561+09:00",
+ "updated": "2026-12-01T21:41:42.726029+09:00",
  "threshold": 6,
  "nol_last_id": 26017383,
  "all": {
@@ -8481,6 +8482,26 @@
     "콘서트"
    ],
    "found": "2026-12-01T19:30:36.025766+09:00"
+  },
+  "ticketlink:66696": {
+   "id": "66696",
+   "title": "[단독판매] 가족뮤지컬 완도 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66696",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": true,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "뮤지컬",
+    "단독판매"
+   ],
+   "found": "2026-12-01T21:41:42.725985+09:00"
   }
  },
  "rescan_v2": true
