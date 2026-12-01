@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66688,
+ "ticketlink_last_id": 66689,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -301,7 +301,18 @@
   "interpark:26017336",
   "ticketlink:66686",
   "ticketlink:66687",
-  "ticketlink:66688"
+  "ticketlink:66688",
+  "interpark:26017340",
+  "interpark:26017341",
+  "interpark:26017342",
+  "interpark:26017343",
+  "interpark:26017344",
+  "interpark:26017347",
+  "interpark:26017349",
+  "ticketlink:66689",
+  "yes24:18908",
+  "yes24:18902",
+  "yes24:18901"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -925,9 +936,9 @@
   }
  },
  "last_summary": "2026-12-01",
- "updated": "2026-12-01T12:03:18.180947+09:00",
+ "updated": "2026-12-01T14:33:32.149410+09:00",
  "threshold": 6,
- "nol_last_id": 26017339,
+ "nol_last_id": 26017349,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -7601,6 +7612,248 @@
     "단독판매"
    ],
    "found": "2026-12-01T12:03:18.180901+09:00"
+  },
+  "interpark:26017340": {
+   "id": "26017340",
+   "title": "박혜련 가야금 독주회 Vol.18 무용 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017340",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T14:33:24.957820+09:00"
+  },
+  "interpark:26017341": {
+   "id": "26017341",
+   "title": "정세담: 페르카메나리우스의 노래 - 연계 퍼포먼스 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017341",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T09:00:00+09:00"
+    ]
+   ],
+   "venue": "연희정음",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T14:33:25.658224+09:00"
+  },
+  "interpark:26017342": {
+   "id": "26017342",
+   "title": "［하림 The미식 장인라면 PBA-LPBA 챔피언십 2026］ 스포츠 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017342",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T12:00:00+09:00"
+    ]
+   ],
+   "venue": "고양 킨텍스 PBA 전용경기장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "대형 공연장"
+   ],
+   "found": "2026-12-01T14:33:26.358686+09:00"
+  },
+  "interpark:26017343": {
+   "id": "26017343",
+   "title": "［하림 The미식 장인라면 PBA-LPBA 챔피언십 2026 라운지티켓］ 스포츠 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017343",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T00:00:00+09:00"
+    ]
+   ],
+   "venue": "고양 킨텍스 PBA 전용경기장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "대형 공연장"
+   ],
+   "found": "2026-12-01T14:33:27.059147+09:00"
+  },
+  "interpark:26017344": {
+   "id": "26017344",
+   "title": "아홉손가락 나 그리고 음악 - 홍은혜 피아노 독주회 - 공주 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017344",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T14:33:27.759622+09:00"
+  },
+  "interpark:26017347": {
+   "id": "26017347",
+   "title": "World ART FESTA 2027 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017347",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T09:00:00+09:00"
+    ]
+   ],
+   "venue": "코엑스 C홀",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-01T14:33:28.460083+09:00"
+  },
+  "interpark:26017349": {
+   "id": "26017349",
+   "title": "이수아 바이올린 독주회 - 전주 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017349",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T14:33:29.160577+09:00"
+  },
+  "ticketlink:66689": {
+   "id": "66689",
+   "title": "대구동성로연극 [쉬어매드니스] 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66689",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "송죽씨어터",
+   "limit": null,
+   "views": 27,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T14:33:30.048295+09:00"
+  },
+  "yes24:18908": {
+   "id": "18908",
+   "title": "Today 2026.12.01(화) 20:00 FUWA vol.1 티켓오픈 안내 단독",
+   "url": "https://ticket.yes24.com/Notice#id=18908&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-01T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T14:33:30.748651+09:00"
+  },
+  "yes24:18902": {
+   "id": "18902",
+   "title": "D-1 2026.12.02(수) 20:00 김용빈 전국투어 콘서트 ‘동행’ in 성남 티켓 오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18902&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-02T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-01T14:33:31.449011+09:00"
+  },
+  "yes24:18901": {
+   "id": "18901",
+   "title": "D-2 2026.12.03(목) 11:00 뮤지컬 [샤이닝] 2차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18901&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T11:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-01T14:33:32.149359+09:00"
   }
  },
  "rescan_v2": true
