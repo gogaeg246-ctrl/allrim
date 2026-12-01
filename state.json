@@ -339,7 +339,11 @@
   "melon:13426",
   "melon:13427",
   "melon:13432",
-  "ticketlink:66696"
+  "ticketlink:66696",
+  "melon:4869",
+  "melon:4945",
+  "melon:4978",
+  "melon:5323"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -993,7 +997,7 @@
   }
  },
  "last_summary": "2026-12-01",
- "updated": "2026-12-01T23:55:50.952286+09:00",
+ "updated": "2026-12-02T01:41:24.953026+09:00",
  "threshold": 6,
  "nol_last_id": 26017383,
  "all": {
@@ -8502,6 +8506,82 @@
     "단독판매"
    ],
    "found": "2026-12-01T21:41:42.725985+09:00"
+  },
+  "melon:4869": {
+   "id": "4869",
+   "title": "먼데이키즈 콘서트：Christmas Night 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=4869",
+   "source": "melon",
+   "times": [],
+   "venue": "KBS아레나",
+   "limit": null,
+   "views": 3910,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-02T01:41:22.311040+09:00"
+  },
+  "melon:4945": {
+   "id": "4945",
+   "title": "［공연연기］먼데이키즈 콘서트：Christmas Night 공연 연기 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=4945",
+   "source": "melon",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": 3469,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-02T01:41:23.193227+09:00"
+  },
+  "melon:4978": {
+   "id": "4978",
+   "title": "［오픈연기］뮤지컬 〈팬텀〉 1차 티켓오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=4978",
+   "source": "melon",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": 7441,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-02T01:41:24.069220+09:00"
+  },
+  "melon:5323": {
+   "id": "5323",
+   "title": "［오픈연기］［나눔팬미팅 with 기프트］티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=5323",
+   "source": "melon",
+   "times": [],
+   "venue": "(추후 별도 공지)",
+   "limit": null,
+   "views": 3902,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "팬미팅"
+   ],
+   "found": "2026-12-02T01:41:24.952980+09:00"
   }
  },
  "rescan_v2": true
