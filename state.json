@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66689,
+ "ticketlink_last_id": 66695,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -312,7 +312,19 @@
   "ticketlink:66689",
   "yes24:18908",
   "yes24:18902",
-  "yes24:18901"
+  "yes24:18901",
+  "interpark:26017350",
+  "interpark:26017351",
+  "interpark:26017352",
+  "interpark:26017353",
+  "interpark:26017358",
+  "interpark:26017359",
+  "ticketlink:66690",
+  "ticketlink:66691",
+  "ticketlink:66692",
+  "ticketlink:66693",
+  "ticketlink:66694",
+  "ticketlink:66695"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -936,9 +948,9 @@
   }
  },
  "last_summary": "2026-12-01",
- "updated": "2026-12-01T14:33:32.149410+09:00",
+ "updated": "2026-12-01T16:59:50.779187+09:00",
  "threshold": 6,
- "nol_last_id": 26017349,
+ "nol_last_id": 26017364,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -7854,6 +7866,249 @@
     "뮤지컬"
    ],
    "found": "2026-12-01T14:33:32.149359+09:00"
+  },
+  "interpark:26017350": {
+   "id": "26017350",
+   "title": "듀오 윈 제 1회 정기연주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017350",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T16:59:42.096786+09:00"
+  },
+  "interpark:26017351": {
+   "id": "26017351",
+   "title": "정은지 플루트 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017351",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T16:59:42.797402+09:00"
+  },
+  "interpark:26017352": {
+   "id": "26017352",
+   "title": "이예진 귀국 플루트 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017352",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T16:59:43.497928+09:00"
+  },
+  "interpark:26017353": {
+   "id": "26017353",
+   "title": "최수영 바이올린 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017353",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T16:59:44.198499+09:00"
+  },
+  "interpark:26017358": {
+   "id": "26017358",
+   "title": "Beyond the Universe 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017358",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T12:00:00+09:00"
+    ]
+   ],
+   "venue": "플랫폼엘 컨템포러리 아트센터 플랫폼 라이브",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T16:59:44.899031+09:00"
+  },
+  "interpark:26017359": {
+   "id": "26017359",
+   "title": "올해도 망했지만, 메리크리스마스 - 원주 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017359",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T16:59:45.599609+09:00"
+  },
+  "ticketlink:66690": {
+   "id": "66690",
+   "title": "꾸러기음악회 - 울산 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66690",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T16:59:46.463679+09:00"
+  },
+  "ticketlink:66691": {
+   "id": "66691",
+   "title": "베베핀 뮤지컬 - 인천 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66691",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-01T16:59:47.335461+09:00"
+  },
+  "ticketlink:66692": {
+   "id": "66692",
+   "title": "[단독판매] 2026 송년 특별기획 [레전드 변진섭] - 의성 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66692",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-01T16:59:48.195501+09:00"
+  },
+  "ticketlink:66693": {
+   "id": "66693",
+   "title": "[단독판매] 뮤지컬 마지막 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66693",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": true,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "뮤지컬",
+    "단독판매"
+   ],
+   "found": "2026-12-01T16:59:49.057296+09:00"
+  },
+  "ticketlink:66694": {
+   "id": "66694",
+   "title": "[단독판매] 대구색소폰콰이어 제 12회 정기연주회 - 대구 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66694",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-01T16:59:49.920718+09:00"
+  },
+  "ticketlink:66695": {
+   "id": "66695",
+   "title": "내 남친이 변했다 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66695",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "문래창작소극장",
+   "limit": null,
+   "views": 16,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T16:59:50.779139+09:00"
   }
  },
  "rescan_v2": true
