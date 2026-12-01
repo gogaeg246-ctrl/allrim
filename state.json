@@ -324,7 +324,21 @@
   "ticketlink:66692",
   "ticketlink:66693",
   "ticketlink:66694",
-  "ticketlink:66695"
+  "ticketlink:66695",
+  "interpark:26017365",
+  "interpark:26017366",
+  "interpark:26017372",
+  "interpark:26017373",
+  "melon:13425",
+  "melon:13429",
+  "melon:13424",
+  "melon:13431",
+  "melon:13430",
+  "melon:13428",
+  "melon:13433",
+  "melon:13426",
+  "melon:13427",
+  "melon:13432"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -945,12 +959,42 @@
     "조회 19,325"
    ],
    "found": "2026-12-01T04:55:09.515143+09:00"
+  },
+  "melon:13426": {
+   "id": "13426",
+   "title": "뮤지컬 〈모차르트!〉 1차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13426",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-08T14:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-09T11:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": 1,
+   "views": 549,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 6,
+   "reasons": [
+    "선예매",
+    "1인 1매",
+    "뮤지컬"
+   ],
+   "found": "2026-12-01T19:30:34.235354+09:00"
   }
  },
  "last_summary": "2026-12-01",
- "updated": "2026-12-01T16:59:50.779187+09:00",
+ "updated": "2026-12-01T19:30:38.212561+09:00",
  "threshold": 6,
- "nol_last_id": 26017364,
+ "nol_last_id": 26017383,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -8109,6 +8153,334 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-01T16:59:50.779139+09:00"
+  },
+  "interpark:26017365": {
+   "id": "26017365",
+   "title": "미래 극장 연습 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017365",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T19:30:24.123002+09:00"
+  },
+  "interpark:26017366": {
+   "id": "26017366",
+   "title": "줄리엣 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017366",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-01T19:30:24.823769+09:00"
+  },
+  "interpark:26017372": {
+   "id": "26017372",
+   "title": "어린이뮤지컬 백설공주(부천) 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017372",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-01T19:30:25.524296+09:00"
+  },
+  "interpark:26017373": {
+   "id": "26017373",
+   "title": "백한올 피아노 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017373",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T19:30:26.224909+09:00"
+  },
+  "melon:13425": {
+   "id": "13425",
+   "title": "연극〈멜로에차질〉-대전공연 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13425",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-01T11:00:00+09:00"
+    ]
+   ],
+   "venue": "런던스테이지",
+   "limit": null,
+   "views": 343,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T19:30:27.958222+09:00"
+  },
+  "melon:13429": {
+   "id": "13429",
+   "title": "TleFirstOne Korea Fansign Event 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13429",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-01T19:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": 4,
+   "views": 923,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T19:30:28.844254+09:00"
+  },
+  "melon:13424": {
+   "id": "13424",
+   "title": "The Mission: K 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13424",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T14:00:00+09:00"
+    ]
+   ],
+   "venue": "세종문화회관 대극장",
+   "limit": null,
+   "views": 237,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T19:30:29.737919+09:00"
+  },
+  "melon:13431": {
+   "id": "13431",
+   "title": "ALEPH Listening Session: [대상 a] 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13431",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T18:00:00+09:00"
+    ]
+   ],
+   "venue": "구름아래소극장",
+   "limit": null,
+   "views": 77,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T19:30:30.637521+09:00"
+  },
+  "melon:13430": {
+   "id": "13430",
+   "title": "12tone : Sound & Scent 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13430",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": 207,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T19:30:31.530920+09:00"
+  },
+  "melon:13428": {
+   "id": "13428",
+   "title": "2026 PARK DOHA Christmas Fancon : Santa Made Me Text You 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13428",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T20:00:00+09:00"
+    ]
+   ],
+   "venue": "온맘씨어터",
+   "limit": null,
+   "views": 481,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "팬미팅"
+   ],
+   "found": "2026-12-01T19:30:32.433048+09:00"
+  },
+  "melon:13433": {
+   "id": "13433",
+   "title": "2027 무명전설 전국투어 콘서트 - 서울앵콜 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13433",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T14:00:00+09:00"
+    ]
+   ],
+   "venue": "고려대학교 화정체육관",
+   "limit": null,
+   "views": 164,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-01T19:30:33.338013+09:00"
+  },
+  "melon:13426": {
+   "id": "13426",
+   "title": "뮤지컬 〈모차르트!〉 1차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13426",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-08T14:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-09T11:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": 1,
+   "views": 549,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 6,
+   "reasons": [
+    "선예매",
+    "1인 1매",
+    "뮤지컬"
+   ],
+   "found": "2026-12-01T19:30:34.235354+09:00"
+  },
+  "melon:13427": {
+   "id": "13427",
+   "title": "나타샤 단독 콘서트 ‘신년회’ : 롤링 32주년 기념공연 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13427",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T20:00:00+09:00"
+    ]
+   ],
+   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
+   "limit": null,
+   "views": 274,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-01T19:30:35.126019+09:00"
+  },
+  "melon:13432": {
+   "id": "13432",
+   "title": "TONE STUDIO LIVE 〈TheyNeverChange〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13432",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T20:00:00+09:00"
+    ]
+   ],
+   "venue": "톤스튜디오 서울",
+   "limit": null,
+   "views": 71,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-01T19:30:36.025766+09:00"
   }
  },
  "rescan_v2": true
