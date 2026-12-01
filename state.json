@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66684,
+ "ticketlink_last_id": 66688,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -295,7 +295,13 @@
   "interpark:26017328",
   "interpark:26017329",
   "interpark:26017330",
-  "interpark:26017332"
+  "interpark:26017332",
+  "interpark:26017333",
+  "interpark:26017334",
+  "interpark:26017336",
+  "ticketlink:66686",
+  "ticketlink:66687",
+  "ticketlink:66688"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -919,9 +925,9 @@
   }
  },
  "last_summary": "2026-12-01",
- "updated": "2026-12-01T09:55:47.974630+09:00",
+ "updated": "2026-12-01T12:03:18.180947+09:00",
  "threshold": 6,
- "nol_last_id": 26017332,
+ "nol_last_id": 26017339,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -7471,6 +7477,130 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-01T09:55:47.379426+09:00"
+  },
+  "interpark:26017333": {
+   "id": "26017333",
+   "title": "라이브 시트콤 뮤지컬 〈인싸가족〉 - 하남 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017333",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-01T12:03:14.208914+09:00"
+  },
+  "interpark:26017334": {
+   "id": "26017334",
+   "title": "TIMF앙상블 제작공연 〈정지의 방〉 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017334",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T10:00:00+09:00"
+    ]
+   ],
+   "venue": "LDK 한남",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-01T12:03:14.909469+09:00"
+  },
+  "interpark:26017336": {
+   "id": "26017336",
+   "title": "2027 빈 소년 합창단 신년음악회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017336",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-01T12:03:15.610274+09:00"
+  },
+  "ticketlink:66686": {
+   "id": "66686",
+   "title": "뮤지컬 2차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66686",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-01T12:03:16.469923+09:00"
+  },
+  "ticketlink:66687": {
+   "id": "66687",
+   "title": "[단독판매] 2026-2027 이영현 콘서트 \"나의 노래가 필요한 너에게\" - 울림 in 청주 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66687",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-01T12:03:17.324831+09:00"
+  },
+  "ticketlink:66688": {
+   "id": "66688",
+   "title": "[단독판매] 2026-2027 이영현 콘서트 \"나의 노래가 필요한 너에게\" - 울림 in 제주 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66688",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-01T12:03:18.180901+09:00"
   }
  },
  "rescan_v2": true
