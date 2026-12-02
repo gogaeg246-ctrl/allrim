@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66698,
+ "ticketlink_last_id": 66701,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -367,7 +367,12 @@
   "yes24:18904",
   "yes24:18906",
   "yes24:18907",
-  "yes24:18912"
+  "yes24:18912",
+  "interpark:26017407",
+  "interpark:26017408",
+  "interpark:26017410",
+  "ticketlink:66699",
+  "ticketlink:66701"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1021,9 +1026,9 @@
   }
  },
  "last_summary": "2026-12-02",
- "updated": "2026-12-02T11:48:03.387560+09:00",
+ "updated": "2026-12-02T13:52:35.221140+09:00",
  "threshold": 6,
- "nol_last_id": 26017406,
+ "nol_last_id": 26017410,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -9148,6 +9153,111 @@
     "콘서트"
    ],
    "found": "2026-12-02T11:48:03.387512+09:00"
+  },
+  "interpark:26017407": {
+   "id": "26017407",
+   "title": "소설가 차인표와 함께하는 〈우리동네 도서관〉 북 콘서트 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017407",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-02T13:52:31.993888+09:00"
+  },
+  "interpark:26017408": {
+   "id": "26017408",
+   "title": "［그루브재즈데이］ Christmas Jazz in GROOVE 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017408",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-02T13:52:32.694514+09:00"
+  },
+  "interpark:26017410": {
+   "id": "26017410",
+   "title": "2026 충남도청 문예회관 기획공연 - 호두까기인형(1회차) - 예산 무용 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017410",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-02T13:52:33.395044+09:00"
+  },
+  "ticketlink:66699": {
+   "id": "66699",
+   "title": "[단독판매] 2026 [H:ONE] CONCERT 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66699",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-02T13:52:34.305535+09:00"
+  },
+  "ticketlink:66701": {
+   "id": "66701",
+   "title": "[단독판매] 2026 뮤지컬 온라인 유료 중계​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66701",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": true,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "뮤지컬",
+    "단독판매"
+   ],
+   "found": "2026-12-02T13:52:35.221086+09:00"
   }
  },
  "rescan_v2": true
