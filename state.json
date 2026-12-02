@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66703,
+ "ticketlink_last_id": 66704,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -393,7 +393,11 @@
   "interpark:26017427",
   "interpark:26017430",
   "melon:13438",
-  "ticketlink:66703"
+  "ticketlink:66703",
+  "interpark:26017433",
+  "interpark:26017434",
+  "interpark:26017435",
+  "ticketlink:66704"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1047,9 +1051,9 @@
   }
  },
  "last_summary": "2026-12-02",
- "updated": "2026-12-03T06:46:58.908714+09:00",
+ "updated": "2026-12-03T08:42:45.015934+09:00",
  "threshold": 6,
- "nol_last_id": 26017430,
+ "nol_last_id": 26017435,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -9751,6 +9755,87 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-02T18:26:10.294033+09:00"
+  },
+  "interpark:26017433": {
+   "id": "26017433",
+   "title": "발레뮤지컬 〈호두까기 인형〉 무용 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017433",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-03T08:42:42.766917+09:00"
+  },
+  "interpark:26017434": {
+   "id": "26017434",
+   "title": "뮤지컬 〈장수탕 선녀님〉 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017434",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-03T08:42:43.467676+09:00"
+  },
+  "interpark:26017435": {
+   "id": "26017435",
+   "title": "［클래시카우(Classicow)］ 숲속친구들 : The Little Forest Friends 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017435",
+   "source": "interpark",
+   "times": [],
+   "venue": "부암아트센터 부암아트홀",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-03T08:42:44.168233+09:00"
+  },
+  "ticketlink:66704": {
+   "id": "66704",
+   "title": "[이천] 가족뮤지컬 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66704",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-03T08:42:45.015894+09:00"
   }
  },
  "rescan_v2": true
