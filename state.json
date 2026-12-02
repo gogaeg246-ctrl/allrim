@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66702,
+ "ticketlink_last_id": 66703,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -385,7 +385,15 @@
   "melon:13437",
   "melon:13436",
   "melon:13435",
-  "ticketlink:66702"
+  "ticketlink:66702",
+  "interpark:26017423",
+  "interpark:26017424",
+  "interpark:26017425",
+  "interpark:26017426",
+  "interpark:26017427",
+  "interpark:26017430",
+  "melon:13438",
+  "ticketlink:66703"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1039,9 +1047,9 @@
   }
  },
  "last_summary": "2026-12-02",
- "updated": "2026-12-02T15:59:38.808684+09:00",
+ "updated": "2026-12-02T18:26:10.294085+09:00",
  "threshold": 6,
- "nol_last_id": 26017422,
+ "nol_last_id": 26017430,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -9566,6 +9574,183 @@
     "뮤지컬"
    ],
    "found": "2026-12-02T15:59:38.808637+09:00"
+  },
+  "interpark:26017423": {
+   "id": "26017423",
+   "title": "Beyond Classical 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017423",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-02T18:26:04.197500+09:00"
+  },
+  "interpark:26017424": {
+   "id": "26017424",
+   "title": "박희연 귀국 피아노 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017424",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 1,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 1매"
+   ],
+   "found": "2026-12-02T18:26:04.898059+09:00"
+  },
+  "interpark:26017425": {
+   "id": "26017425",
+   "title": "플루트 이유빈 ＆ 피아노 홍유진 듀오 리사이틀 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017425",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-02T18:26:05.598696+09:00"
+  },
+  "interpark:26017426": {
+   "id": "26017426",
+   "title": "익스트림 피아노 스테이지 (EXPIS) - Intro Stage (이보라, 이고은) 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017426",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-02T18:26:06.299191+09:00"
+  },
+  "interpark:26017427": {
+   "id": "26017427",
+   "title": "원현정 피아노 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017427",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-02T18:26:06.999766+09:00"
+  },
+  "interpark:26017430": {
+   "id": "26017430",
+   "title": "정영안 첼로 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017430",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-04T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-02T18:26:07.700340+09:00"
+  },
+  "melon:13438": {
+   "id": "13438",
+   "title": "2027 COOMO SOLO CONCERT 〈 12월 32일 : HOTEL ODD 〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13438",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-03T19:00:00+09:00"
+    ]
+   ],
+   "venue": "온맘씨어터",
+   "limit": null,
+   "views": 22,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-02T18:26:09.412600+09:00"
+  },
+  "ticketlink:66703": {
+   "id": "66703",
+   "title": "연극 ​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66703",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-02T18:26:10.294033+09:00"
   }
  },
  "rescan_v2": true
