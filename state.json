@@ -443,7 +443,11 @@
   "yes24:18918",
   "yes24:18928",
   "yes24:18913",
-  "yes24:18925"
+  "yes24:18925",
+  "interpark:26017478",
+  "interpark:26017479",
+  "interpark:26017480",
+  "interpark:26017481"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1097,9 +1101,9 @@
   }
  },
  "last_summary": "2026-12-03",
- "updated": "2026-12-03T18:29:13.852664+09:00",
+ "updated": "2026-12-03T20:51:03.781782+09:00",
  "threshold": 6,
- "nol_last_id": 26017476,
+ "nol_last_id": 26017481,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -10899,6 +10903,98 @@
     "선예매"
    ],
    "found": "2026-12-03T18:29:13.852608+09:00"
+  },
+  "interpark:26017478": {
+   "id": "26017478",
+   "title": "［청소년극 단막극 연작］동물X사람X공룡 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017478",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-03T20:51:01.680013+09:00"
+  },
+  "interpark:26017479": {
+   "id": "26017479",
+   "title": "마술사제이티의과학실험실 - 대구 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017479",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T09:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-03T20:51:02.380586+09:00"
+  },
+  "interpark:26017480": {
+   "id": "26017480",
+   "title": "［국내초연］ 칼다라 오라토리오〈막달레나〉 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017480",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 1,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 1매"
+   ],
+   "found": "2026-12-03T20:51:03.081184+09:00"
+  },
+  "interpark:26017481": {
+   "id": "26017481",
+   "title": "연극 〈결혼하다〉 - 대전 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017481",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-03T20:51:03.781738+09:00"
   }
  },
  "rescan_v2": true
