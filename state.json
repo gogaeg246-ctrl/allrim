@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66709,
+ "ticketlink_last_id": 66715,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -404,7 +404,22 @@
   "ticketlink:66705",
   "ticketlink:66706",
   "ticketlink:66708",
-  "ticketlink:66709"
+  "ticketlink:66709",
+  "interpark:26017444",
+  "interpark:26017445",
+  "interpark:26017446",
+  "interpark:26017447",
+  "interpark:26017449",
+  "interpark:26017450",
+  "interpark:26017451",
+  "interpark:26017457",
+  "interpark:26017459",
+  "melon:13440",
+  "ticketlink:66710",
+  "ticketlink:66711",
+  "ticketlink:66712",
+  "ticketlink:66713",
+  "ticketlink:66714"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1058,9 +1073,9 @@
   }
  },
  "last_summary": "2026-12-03",
- "updated": "2026-12-03T10:45:47.565638+09:00",
+ "updated": "2026-12-03T13:23:46.876327+09:00",
  "threshold": 6,
- "nol_last_id": 26017439,
+ "nol_last_id": 26017459,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -9989,6 +10004,333 @@
     "단독판매"
    ],
    "found": "2026-12-03T10:45:46.272455+09:00"
+  },
+  "interpark:26017444": {
+   "id": "26017444",
+   "title": "잠자는 숲속의 미녀 - 영월 무용 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017444",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-03T13:23:35.116338+09:00"
+  },
+  "interpark:26017445": {
+   "id": "26017445",
+   "title": "이영교 피아노 리사이틀 - MusiCuration VI 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017445",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T09:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-03T13:23:35.816908+09:00"
+  },
+  "interpark:26017446": {
+   "id": "26017446",
+   "title": "상상이 현실이 되는 순간, 「환상극장」마술쇼 - 성남 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017446",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T09:00:00+09:00"
+    ]
+   ],
+   "venue": "성남아트리움 대극장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-03T13:23:36.517501+09:00"
+  },
+  "interpark:26017447": {
+   "id": "26017447",
+   "title": "허지윤 바이올린 독주회 - 천안 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017447",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-03T13:23:37.218087+09:00"
+  },
+  "interpark:26017449": {
+   "id": "26017449",
+   "title": "지브리와 사랑에 빠지다 : 지브리 영화음악 콘서트 2027 - 대구 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017449",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-03T13:23:37.918803+09:00"
+  },
+  "interpark:26017450": {
+   "id": "26017450",
+   "title": "크리스마스칸타타 2026 - 천안 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017450",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T20:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-03T13:23:38.619303+09:00"
+  },
+  "interpark:26017451": {
+   "id": "26017451",
+   "title": "황예지 ＆ 우용기 듀오 리사이틀 - 대전 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017451",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-03T13:23:39.319940+09:00"
+  },
+  "interpark:26017457": {
+   "id": "26017457",
+   "title": "인천시립교향악단 제457회 정기연주회 〈시닛케와 림스키코르사코프〉 - 인천 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017457",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-03T13:23:40.020548+09:00"
+  },
+  "interpark:26017459": {
+   "id": "26017459",
+   "title": "2026 충남도청 문예회관 기획공연 - 정글라이프 - 예산 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017459",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-03T13:23:40.721131+09:00"
+  },
+  "melon:13440": {
+   "id": "13440",
+   "title": "Hi-Fi Un!corn LIVE 2027 ‘TURN THE PAGE’ : 롤링32주년 기념공연 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13440",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T20:00:00+09:00"
+    ]
+   ],
+   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
+   "limit": null,
+   "views": 67,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-03T13:23:42.465227+09:00"
+  },
+  "ticketlink:66710": {
+   "id": "66710",
+   "title": "연극 4차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66710",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-03T13:23:43.349111+09:00"
+  },
+  "ticketlink:66711": {
+   "id": "66711",
+   "title": "프랑스 뮤지컬 3차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66711",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-03T13:23:44.230459+09:00"
+  },
+  "ticketlink:66712": {
+   "id": "66712",
+   "title": "[단독판매] 환상극장 - 안양 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66712",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-03T13:23:45.113337+09:00"
+  },
+  "ticketlink:66713": {
+   "id": "66713",
+   "title": "뮤지컬 워더링 하이츠(WUTHERING HEIGHTS) - 월드 프리미어​ 1차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66713",
+   "source": "ticketlink",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T11:00:00+09:00"
+    ]
+   ],
+   "venue": "예술의전당 CJ토월극장",
+   "limit": 1,
+   "views": 12,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "1인 1매",
+    "뮤지컬"
+   ],
+   "found": "2026-12-03T13:23:45.995663+09:00"
+  },
+  "ticketlink:66714": {
+   "id": "66714",
+   "title": "[단독판매] 연극 2차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66714",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-03T13:23:46.876281+09:00"
   }
  },
  "rescan_v2": true
