@@ -463,7 +463,8 @@
   "ticketlink:66720",
   "ticketlink:66721",
   "yes24:18923",
-  "yes24:18920"
+  "yes24:18920",
+  "interpark:26017499"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1117,9 +1118,9 @@
   }
  },
  "last_summary": "2026-12-04",
- "updated": "2026-12-04T11:48:28.242353+09:00",
+ "updated": "2026-12-04T13:05:11.335285+09:00",
  "threshold": 6,
- "nol_last_id": 26017497,
+ "nol_last_id": 26017499,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -11361,6 +11362,28 @@
     "콘서트"
    ],
    "found": "2026-12-04T11:48:28.242312+09:00"
+  },
+  "interpark:26017499": {
+   "id": "26017499",
+   "title": "대구동성로연극 〈오!나의 귀신님〉 - 대구 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017499",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T13:05:11.335237+09:00"
   }
  },
  "rescan_v2": true
