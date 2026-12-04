@@ -464,7 +464,14 @@
   "ticketlink:66721",
   "yes24:18923",
   "yes24:18920",
-  "interpark:26017499"
+  "interpark:26017499",
+  "interpark:26017500",
+  "interpark:26017501",
+  "interpark:26017504",
+  "interpark:26017506",
+  "melon:13445",
+  "melon:13446",
+  "melon:13447"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1118,9 +1125,9 @@
   }
  },
  "last_summary": "2026-12-04",
- "updated": "2026-12-04T13:05:11.335285+09:00",
+ "updated": "2026-12-04T14:36:30.339665+09:00",
  "threshold": 6,
- "nol_last_id": 26017499,
+ "nol_last_id": 26017506,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -11384,6 +11391,172 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-04T13:05:11.335237+09:00"
+  },
+  "interpark:26017500": {
+   "id": "26017500",
+   "title": "［안동］ 가족뮤지컬 〈로보카폴리 - 브룸스타운의 에너지를 지켜라!〉 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017500",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T10:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-04T14:36:24.681539+09:00"
+  },
+  "interpark:26017501": {
+   "id": "26017501",
+   "title": "우피치미술관 특별전 공식 도슨트 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017501",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-04T14:36:25.382343+09:00"
+  },
+  "interpark:26017504": {
+   "id": "26017504",
+   "title": "상상이 현실이 되는 순간, 「환상극장」마술쇼 - 서울 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017504",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-04T14:36:26.083209+09:00"
+  },
+  "interpark:26017506": {
+   "id": "26017506",
+   "title": "마술사제이티의과학실험실-부산 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017506",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T09:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-04T14:36:26.783904+09:00"
+  },
+  "melon:13445": {
+   "id": "13445",
+   "title": "A Voice of One Shouting 추가회차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13445",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T20:00:00+09:00"
+    ]
+   ],
+   "venue": "서울여대 대강당",
+   "limit": null,
+   "views": 90,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T14:36:28.483279+09:00"
+  },
+  "melon:13446": {
+   "id": "13446",
+   "title": "숲세권 라이브 : 임영민 단독 공연 〈Holly〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13446",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": 31,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-04T14:36:29.404562+09:00"
+  },
+  "melon:13447": {
+   "id": "13447",
+   "title": "뮤지컬 〈두 도시 이야기〉 4차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T14:00:00+09:00"
+    ]
+   ],
+   "venue": "광림아트센터 BBCH홀",
+   "limit": 4,
+   "views": 34,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-04T14:36:30.339622+09:00"
   }
  },
  "rescan_v2": true
