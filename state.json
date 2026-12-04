@@ -492,7 +492,9 @@
   "interpark:26017523",
   "interpark:26017524",
   "interpark:26017525",
-  "interpark:26017526"
+  "interpark:26017526",
+  "melon:13448",
+  "melon:13449"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1146,7 +1148,7 @@
   }
  },
  "last_summary": "2026-12-04",
- "updated": "2026-12-04T18:41:21.127957+09:00",
+ "updated": "2026-12-04T19:45:41.299880+09:00",
  "threshold": 6,
  "nol_last_id": 26017526,
  "all": {
@@ -12035,6 +12037,50 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-04T18:41:21.127906+09:00"
+  },
+  "melon:13448": {
+   "id": "13448",
+   "title": "세대공감 · 연말 대통합 스페셜 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13448",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T18:00:00+09:00"
+    ]
+   ],
+   "venue": "우무지(서울시 마포구 독막로 8길 7, 지하 1층)",
+   "limit": 4,
+   "views": 59,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T19:45:40.382323+09:00"
+  },
+  "melon:13449": {
+   "id": "13449",
+   "title": "스탠딩에그 & 브로콜리너마저 그리고 오케스트라 춘천 공연 / 오케스트라너머 시리즈 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13449",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T16:00:00+09:00"
+    ]
+   ],
+   "venue": "춘천 강원대 백령아트센터",
+   "limit": null,
+   "views": 49,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T19:45:41.299834+09:00"
   }
  },
  "rescan_v2": true
