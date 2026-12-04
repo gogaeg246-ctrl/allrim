@@ -447,7 +447,9 @@
   "interpark:26017478",
   "interpark:26017479",
   "interpark:26017480",
-  "interpark:26017481"
+  "interpark:26017481",
+  "interpark:26017482",
+  "interpark:26017483"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1100,10 +1102,10 @@
    "found": "2026-12-01T19:30:34.235354+09:00"
   }
  },
- "last_summary": "2026-12-03",
- "updated": "2026-12-04T07:16:05.564992+09:00",
+ "last_summary": "2026-12-04",
+ "updated": "2026-12-04T09:11:59.942290+09:00",
  "threshold": 6,
- "nol_last_id": 26017481,
+ "nol_last_id": 26017483,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -10995,6 +10997,54 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-03T20:51:03.781738+09:00"
+  },
+  "interpark:26017482": {
+   "id": "26017482",
+   "title": "2027 CHA WOOMIN FANMEETING ［WRITTEN BY:TAKE 3］ 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017482",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T18:00:00+09:00"
+    ]
+   ],
+   "venue": "큐브컨벤션센터",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "팬미팅"
+   ],
+   "found": "2026-12-04T09:11:58.590613+09:00"
+  },
+  "interpark:26017483": {
+   "id": "26017483",
+   "title": "동망 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017483",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T09:00:00+09:00"
+    ]
+   ],
+   "venue": "더씨어터",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-04T09:11:59.291221+09:00"
   }
  },
  "rescan_v2": true
