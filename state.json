@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66719,
+ "ticketlink_last_id": 66721,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -449,7 +449,21 @@
   "interpark:26017480",
   "interpark:26017481",
   "interpark:26017482",
-  "interpark:26017483"
+  "interpark:26017483",
+  "interpark:26017485",
+  "interpark:26017486",
+  "interpark:26017489",
+  "interpark:26017490",
+  "interpark:26017491",
+  "interpark:26017493",
+  "interpark:26017494",
+  "interpark:26017495",
+  "interpark:26017496",
+  "melon:4843",
+  "ticketlink:66720",
+  "ticketlink:66721",
+  "yes24:18923",
+  "yes24:18920"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1103,9 +1117,9 @@
   }
  },
  "last_summary": "2026-12-04",
- "updated": "2026-12-04T09:11:59.942290+09:00",
+ "updated": "2026-12-04T11:48:28.242353+09:00",
  "threshold": 6,
- "nol_last_id": 26017483,
+ "nol_last_id": 26017497,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -11045,6 +11059,308 @@
     "뮤지컬"
    ],
    "found": "2026-12-04T09:11:59.291221+09:00"
+  },
+  "interpark:26017485": {
+   "id": "26017485",
+   "title": "후 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017485",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T11:48:17.619979+09:00"
+  },
+  "interpark:26017486": {
+   "id": "26017486",
+   "title": "연극 슬기로운신혼생활 - 창원 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017486",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T11:48:18.320789+09:00"
+  },
+  "interpark:26017489": {
+   "id": "26017489",
+   "title": "쿠키맨 - 인천 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017489",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-04T11:48:19.021576+09:00"
+  },
+  "interpark:26017490": {
+   "id": "26017490",
+   "title": "쿠키맨 - 광명 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017490",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-04T11:48:19.722455+09:00"
+  },
+  "interpark:26017491": {
+   "id": "26017491",
+   "title": "까를로의 피노키오 여행 - 고양 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017491",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-04T11:48:20.423077+09:00"
+  },
+  "interpark:26017493": {
+   "id": "26017493",
+   "title": "전자신문과 함께하는 크리스마스 디너콘서트 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017493",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리버사이드호텔",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T11:48:21.123850+09:00"
+  },
+  "interpark:26017494": {
+   "id": "26017494",
+   "title": "2026 스페셜 하모니 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017494",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T11:48:21.824495+09:00"
+  },
+  "interpark:26017495": {
+   "id": "26017495",
+   "title": "발렌타인데이 무비 OST 콘서트 with 첼로댁 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017495",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T11:48:22.525134+09:00"
+  },
+  "interpark:26017496": {
+   "id": "26017496",
+   "title": "［파이널콜］내 남사친이 변했다 - 비지정석 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017496",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-07T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T11:48:23.225756+09:00"
+  },
+  "melon:4843": {
+   "id": "4843",
+   "title": "［오픈연기안내］뮤지컬 〈젠틀맨스 가이드：사랑과 살인편〉 3차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=4843",
+   "source": "melon",
+   "times": [],
+   "venue": "홍익대 대학로 아트센터 대극장",
+   "limit": null,
+   "views": 2357,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-04T11:48:25.039519+09:00"
+  },
+  "ticketlink:66720": {
+   "id": "66720",
+   "title": "[단독판매] 2026 STL 시즌2 결승​​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66720",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-04T11:48:25.937267+09:00"
+  },
+  "ticketlink:66721": {
+   "id": "66721",
+   "title": "이상한 변호사 우영우​​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66721",
+   "source": "ticketlink",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T14:00:00+09:00"
+    ]
+   ],
+   "venue": "티켓링크 1975 씨어터",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T11:48:26.841586+09:00"
+  },
+  "yes24:18923": {
+   "id": "18923",
+   "title": "D-4 2026.12.08(화) 14:00 프랑스 뮤지컬 [로미오와 줄리엣] 3차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18923&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-04T11:48:27.541941+09:00"
+  },
+  "yes24:18920": {
+   "id": "18920",
+   "title": "D-4 2026.12.08(화) 20:00 김용빈 전국투어 콘서트 ‘동행’ in 대전 티켓 오픈 안내 단독",
+   "url": "https://ticket.yes24.com/Notice#id=18920&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-04T11:48:28.242312+09:00"
   }
  },
  "rescan_v2": true
