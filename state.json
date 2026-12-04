@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66721,
+ "ticketlink_last_id": 66724,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -471,7 +471,13 @@
   "interpark:26017506",
   "melon:13445",
   "melon:13446",
-  "melon:13447"
+  "melon:13447",
+  "interpark:26017507",
+  "interpark:26017508",
+  "interpark:26017509",
+  "ticketlink:66722",
+  "ticketlink:66723",
+  "ticketlink:66724"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1125,9 +1131,9 @@
   }
  },
  "last_summary": "2026-12-04",
- "updated": "2026-12-04T14:36:30.339665+09:00",
+ "updated": "2026-12-04T15:51:54.350467+09:00",
  "threshold": 6,
- "nol_last_id": 26017506,
+ "nol_last_id": 26017510,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -11557,6 +11563,129 @@
     "뮤지컬"
    ],
    "found": "2026-12-04T14:36:30.339622+09:00"
+  },
+  "interpark:26017507": {
+   "id": "26017507",
+   "title": "2026 김현섭 작곡발표회 현섭하다 IV 무용 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017507",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T12:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T15:51:50.405907+09:00"
+  },
+  "interpark:26017508": {
+   "id": "26017508",
+   "title": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 고양 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017508",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T19:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": 8,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-04T15:51:51.106591+09:00"
+  },
+  "interpark:26017509": {
+   "id": "26017509",
+   "title": "12월의 작은 기적 ‘모두의 놀이터’ 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017509",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T12:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-04T15:51:51.807114+09:00"
+  },
+  "ticketlink:66722": {
+   "id": "66722",
+   "title": "연극 2차 티켓 오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66722",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T15:51:52.652940+09:00"
+  },
+  "ticketlink:66723": {
+   "id": "66723",
+   "title": "뮤지컬 2차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66723",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-04T15:51:53.503483+09:00"
+  },
+  "ticketlink:66724": {
+   "id": "66724",
+   "title": "환상극장 - 성남 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66724",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "성남아트리움 대극장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-04T15:51:54.350420+09:00"
   }
  },
  "rescan_v2": true
