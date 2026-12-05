@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66726,
+ "ticketlink_last_id": 66727,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -497,7 +497,8 @@
   "melon:13449",
   "melon:13450",
   "melon:13451",
-  "ticketlink:66726"
+  "ticketlink:66726",
+  "ticketlink:66727"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1151,7 +1152,7 @@
   }
  },
  "last_summary": "2026-12-05",
- "updated": "2026-12-05T15:48:16.134003+09:00",
+ "updated": "2026-12-05T17:06:42.700082+09:00",
  "threshold": 6,
  "nol_last_id": 26017527,
  "all": {
@@ -12156,6 +12157,25 @@
     "뮤지컬"
    ],
    "found": "2026-12-05T11:22:15.262603+09:00"
+  },
+  "ticketlink:66727": {
+   "id": "66727",
+   "title": "[울산] 가족뮤지컬 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66727",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-05T17:06:42.700043+09:00"
   }
  },
  "rescan_v2": true
