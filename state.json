@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66725,
+ "ticketlink_last_id": 66726,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -496,7 +496,8 @@
   "melon:13448",
   "melon:13449",
   "melon:13450",
-  "melon:13451"
+  "melon:13451",
+  "ticketlink:66726"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1150,7 +1151,7 @@
   }
  },
  "last_summary": "2026-12-05",
- "updated": "2026-12-05T09:50:09.551197+09:00",
+ "updated": "2026-12-05T11:22:15.262623+09:00",
  "threshold": 6,
  "nol_last_id": 26017526,
  "all": {
@@ -12131,6 +12132,30 @@
     "콘서트"
    ],
    "found": "2026-12-04T21:57:46.177720+09:00"
+  },
+  "ticketlink:66726": {
+   "id": "66726",
+   "title": "한국수력원자력 프리미어 뮤지컬 내한공연 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66726",
+   "source": "ticketlink",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T10:00:00+09:00"
+    ]
+   ],
+   "venue": "경주예술의전당 화랑홀",
+   "limit": 4,
+   "views": 20,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-05T11:22:15.262603+09:00"
   }
  },
  "rescan_v2": true
