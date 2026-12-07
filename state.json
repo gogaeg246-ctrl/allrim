@@ -527,7 +527,8 @@
   "ticketlink:66730",
   "ticketlink:66731",
   "ticketlink:66732",
-  "ticketlink:66733"
+  "ticketlink:66733",
+  "melon:13453"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1181,7 +1182,7 @@
   }
  },
  "last_summary": "2026-12-07",
- "updated": "2026-12-07T11:48:40.850811+09:00",
+ "updated": "2026-12-07T12:52:34.637684+09:00",
  "threshold": 6,
  "nol_last_id": 26017552,
  "all": {
@@ -2247,30 +2248,6 @@
     "제외 키워드"
    ],
    "found": "2026-11-29T17:57:28.553522+09:00"
-  },
-  "interpark:26017196": {
-   "id": "26017196",
-   "title": "Hey : Day 2027 COUNTDOWN PARTY 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017196",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-11-30T12:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-11-29T17:57:29.254491+09:00"
   },
   "interpark:26017198": {
    "id": "26017198",
@@ -12831,6 +12808,28 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-07T11:48:40.850766+09:00"
+  },
+  "melon:13453": {
+   "id": "13453",
+   "title": "2026 ROCK THE WEDDING : 연말파티 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13453",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T20:00:00+09:00"
+    ]
+   ],
+   "venue": "듈스튜디오",
+   "limit": null,
+   "views": 53,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T12:52:34.637638+09:00"
   }
  },
  "rescan_v2": true
