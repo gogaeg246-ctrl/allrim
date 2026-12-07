@@ -528,7 +528,10 @@
   "ticketlink:66731",
   "ticketlink:66732",
   "ticketlink:66733",
-  "melon:13453"
+  "melon:13453",
+  "interpark:26017553",
+  "interpark:26017554",
+  "melon:13454"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1182,9 +1185,9 @@
   }
  },
  "last_summary": "2026-12-07",
- "updated": "2026-12-07T12:52:34.637684+09:00",
+ "updated": "2026-12-07T14:00:19.862901+09:00",
  "threshold": 6,
- "nol_last_id": 26017552,
+ "nol_last_id": 26017554,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -1289,28 +1292,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T17:56:56.312680+09:00"
-  },
-  "interpark:26017133": {
-   "id": "26017133",
-   "title": "연극 〈맛동산은 안다〉 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017133",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-11-30T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:56:57.013813+09:00"
   },
   "interpark:26017134": {
    "id": "26017134",
@@ -2248,28 +2229,6 @@
     "제외 키워드"
    ],
    "found": "2026-11-29T17:57:28.553522+09:00"
-  },
-  "interpark:26017198": {
-   "id": "26017198",
-   "title": "［슈가데이#9］ 연극 〈인트라 무로스(INTRA MUROS)〉 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017198",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-11-30T13:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:29.955275+09:00"
   },
   "interpark:26017199": {
    "id": "26017199",
@@ -6690,28 +6649,6 @@
     "콘서트"
    ],
    "found": "2026-11-30T11:50:33.086254+09:00"
-  },
-  "yes24:18885": {
-   "id": "18885",
-   "title": "Today 2026.11.30(월) 14:00 연극 〈슛 더 크로우〉 2차 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18885&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-11-30T14:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-30T11:50:33.786602+09:00"
   },
   "yes24:18877": {
    "id": "18877",
@@ -12830,6 +12767,69 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-07T12:52:34.637638+09:00"
+  },
+  "interpark:26017553": {
+   "id": "26017553",
+   "title": "30기 음악영재아카데미 ［2026 영재콘서트］ - 대전 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017553",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T09:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T14:00:17.421870+09:00"
+  },
+  "interpark:26017554": {
+   "id": "26017554",
+   "title": "국립극단테스트 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017554",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T14:00:18.122334+09:00"
+  },
+  "melon:13454": {
+   "id": "13454",
+   "title": "숲세권 라이브 : 김연지 팬미팅 〈은목서〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13454",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T20:00:00+09:00"
+    ]
+   ],
+   "venue": "숲세권 라이브 카인드스퀘어점 (종로구 사직로 8 지하 1층)",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "팬미팅"
+   ],
+   "found": "2026-12-07T14:00:19.862854+09:00"
   }
  },
  "rescan_v2": true
