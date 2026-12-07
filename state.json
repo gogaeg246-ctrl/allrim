@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66734,
+ "ticketlink_last_id": 66735,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -534,7 +534,12 @@
   "melon:13454",
   "interpark:26017556",
   "interpark:26017558",
-  "ticketlink:66734"
+  "ticketlink:66734",
+  "interpark:26017559",
+  "interpark:26017560",
+  "interpark:26017561",
+  "interpark:26017562",
+  "ticketlink:66735"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1188,9 +1193,9 @@
   }
  },
  "last_summary": "2026-12-07",
- "updated": "2026-12-07T15:03:16.853184+09:00",
+ "updated": "2026-12-07T17:08:41.123501+09:00",
  "threshold": 6,
- "nol_last_id": 26017558,
+ "nol_last_id": 26017562,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -12894,6 +12899,117 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-07T15:03:16.853144+09:00"
+  },
+  "interpark:26017559": {
+   "id": "26017559",
+   "title": "오리지널 과학마술콘서트 시즌1 (전주) 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017559",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 10,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-07T17:08:38.155549+09:00"
+  },
+  "interpark:26017560": {
+   "id": "26017560",
+   "title": "명연주시리즈 : 이 무지치 ＆ 김연아 - 대구 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017560",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T17:08:38.856447+09:00"
+  },
+  "interpark:26017561": {
+   "id": "26017561",
+   "title": "다정한 쉼표, 어른의 그림책 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017561",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T09:00:00+09:00"
+    ]
+   ],
+   "venue": "JCC재능문화센터 1전시장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-07T17:08:39.557038+09:00"
+  },
+  "interpark:26017562": {
+   "id": "26017562",
+   "title": "바이올리니스트 태선이의 French Series Ⅰ 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017562",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T17:08:40.257604+09:00"
+  },
+  "ticketlink:66735": {
+   "id": "66735",
+   "title": "뮤지컬 2차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66735",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-07T17:08:41.123456+09:00"
   }
  },
  "rescan_v2": true
