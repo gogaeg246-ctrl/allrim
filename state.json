@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66729,
+ "ticketlink_last_id": 66733,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -522,7 +522,12 @@
   "ticketlink:66729",
   "yes24:18935",
   "yes24:18914",
-  "yes24:18940"
+  "yes24:18940",
+  "interpark:26017552",
+  "ticketlink:66730",
+  "ticketlink:66731",
+  "ticketlink:66732",
+  "ticketlink:66733"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1176,9 +1181,9 @@
   }
  },
  "last_summary": "2026-12-07",
- "updated": "2026-12-07T10:50:19.189740+09:00",
+ "updated": "2026-12-07T11:48:40.850811+09:00",
  "threshold": 6,
- "nol_last_id": 26017548,
+ "nol_last_id": 26017552,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -12729,6 +12734,103 @@
     "콘서트"
    ],
    "found": "2026-12-07T10:50:19.189694+09:00"
+  },
+  "interpark:26017552": {
+   "id": "26017552",
+   "title": "용산문화재단 출범기념 뮤지컬 〈크리스마스 캐롤〉 비지정 특가 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017552",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-07T11:48:37.411890+09:00"
+  },
+  "ticketlink:66730": {
+   "id": "66730",
+   "title": "[단독판매] 뮤지컬 쇼케이스 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66730",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": true,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "뮤지컬",
+    "단독판매"
+   ],
+   "found": "2026-12-07T11:48:38.271870+09:00"
+  },
+  "ticketlink:66731": {
+   "id": "66731",
+   "title": "뮤지컬 1차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66731",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-07T11:48:39.136419+09:00"
+  },
+  "ticketlink:66732": {
+   "id": "66732",
+   "title": "2027 롯콘 마티네 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66732",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T11:48:39.994636+09:00"
+  },
+  "ticketlink:66733": {
+   "id": "66733",
+   "title": "2027 오르간 오딧세이 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66733",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "롯데콘서트홀",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T11:48:40.850766+09:00"
   }
  },
  "rescan_v2": true
