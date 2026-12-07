@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66735,
+ "ticketlink_last_id": 66736,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -539,7 +539,14 @@
   "interpark:26017560",
   "interpark:26017561",
   "interpark:26017562",
-  "ticketlink:66735"
+  "ticketlink:66735",
+  "interpark:26017563",
+  "interpark:26017565",
+  "interpark:26017566",
+  "interpark:26017567",
+  "interpark:26017568",
+  "interpark:26017570",
+  "ticketlink:66736"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1193,9 +1200,9 @@
   }
  },
  "last_summary": "2026-12-07",
- "updated": "2026-12-07T17:08:41.123501+09:00",
+ "updated": "2026-12-07T18:49:34.604372+09:00",
  "threshold": 6,
- "nol_last_id": 26017562,
+ "nol_last_id": 26017570,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -3463,30 +3470,6 @@
    "reasons": [],
    "found": "2026-11-29T17:58:08.505112+09:00"
   },
-  "melon:13383": {
-   "id": "13383",
-   "title": "이고도 정규 1집 발매 기념 단독 공연 〈외곽의 사람〉 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13383",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-11-30T18:00:00+09:00"
-    ]
-   ],
-   "venue": "KT&G 상상마당 라이브홀",
-   "limit": null,
-   "views": 1990,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-11-29T17:58:10.312295+09:00"
-  },
   "melon:13301": {
    "id": "13301",
    "title": "YOASOBI 11-CITY ASIA-OCEANIA TOUR 2026-2027 “초행성” in Goyang 티켓 오픈 안내",
@@ -3515,28 +3498,6 @@
     "콘서트"
    ],
    "found": "2026-11-29T17:58:11.221740+09:00"
-  },
-  "melon:13397": {
-   "id": "13397",
-   "title": "TUNE UP MEETS FRESH FINDS VOL. 4 [튠업 밋츠 프레시 파인즈] 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13397",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-11-30T18:00:00+09:00"
-    ]
-   ],
-   "venue": "CJ아지트",
-   "limit": null,
-   "views": 1831,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:58:12.138860+09:00"
   },
   "melon:13400": {
    "id": "13400",
@@ -6791,30 +6752,6 @@
     "제외 키워드"
    ],
    "found": "2026-11-30T13:59:17.197333+09:00"
-  },
-  "melon:13416": {
-   "id": "13416",
-   "title": "YVES TOUR 2026 THE HOMECOMING 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13416",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-11-30T18:00:00+09:00"
-    ]
-   ],
-   "venue": "현대카드 UNDERSTAGE",
-   "limit": null,
-   "views": 268,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-11-30T15:01:12.621454+09:00"
   },
   "melon:13418": {
    "id": "13418",
@@ -13010,6 +12947,165 @@
     "뮤지컬"
    ],
    "found": "2026-12-07T17:08:41.123456+09:00"
+  },
+  "interpark:26017563": {
+   "id": "26017563",
+   "title": "베이비카이트(Babykite) 단독 공연 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017563",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T18:00:00+09:00"
+    ]
+   ],
+   "venue": "MZW 무작위",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-07T18:49:30.191993+09:00"
+  },
+  "interpark:26017565": {
+   "id": "26017565",
+   "title": "장범준 겨울 공연 〈나의 정원〉 - 세종 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017565",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T20:00:00+09:00"
+    ]
+   ],
+   "venue": "세종문화예술회관",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-07T18:49:30.892510+09:00"
+  },
+  "interpark:26017566": {
+   "id": "26017566",
+   "title": "선데이콘서트 ［ 정찬연 피아노 독주회］ - 인천 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017566",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T18:49:31.593097+09:00"
+  },
+  "interpark:26017567": {
+   "id": "26017567",
+   "title": "유포미포유 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017567",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-07T18:49:32.293813+09:00"
+  },
+  "interpark:26017568": {
+   "id": "26017568",
+   "title": "2027 구로아트밸리 예술극장 신년음악회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017568",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T16:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T18:49:32.994383+09:00"
+  },
+  "interpark:26017570": {
+   "id": "26017570",
+   "title": "키자니아 GO - 현대백화점 중동점 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017570",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T09:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-07T18:49:33.694967+09:00"
+  },
+  "ticketlink:66736": {
+   "id": "66736",
+   "title": "2027년 어린이 마술콘서트 - 원주​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66736",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "치악예술관",
+   "limit": null,
+   "views": 34,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-07T18:49:34.604324+09:00"
   }
  },
  "rescan_v2": true
