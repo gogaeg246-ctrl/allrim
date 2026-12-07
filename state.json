@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66733,
+ "ticketlink_last_id": 66734,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -531,7 +531,10 @@
   "melon:13453",
   "interpark:26017553",
   "interpark:26017554",
-  "melon:13454"
+  "melon:13454",
+  "interpark:26017556",
+  "interpark:26017558",
+  "ticketlink:66734"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1185,9 +1188,9 @@
   }
  },
  "last_summary": "2026-12-07",
- "updated": "2026-12-07T14:00:19.862901+09:00",
+ "updated": "2026-12-07T15:03:16.853184+09:00",
  "threshold": 6,
- "nol_last_id": 26017554,
+ "nol_last_id": 26017558,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -12830,6 +12833,67 @@
     "팬미팅"
    ],
    "found": "2026-12-07T14:00:19.862854+09:00"
+  },
+  "interpark:26017556": {
+   "id": "26017556",
+   "title": "김정훈 바이올린 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017556",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T15:03:15.254914+09:00"
+  },
+  "interpark:26017558": {
+   "id": "26017558",
+   "title": "장혜원 ＆ 제이슨 배 피아노 듀오연주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017558",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T11:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T15:03:15.955657+09:00"
+  },
+  "ticketlink:66734": {
+   "id": "66734",
+   "title": "12월의 작은 기적 '모두의 놀이터' 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66734",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "라움아트센터 2층 마제스틱 볼룸",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-07T15:03:16.853144+09:00"
   }
  },
  "rescan_v2": true
