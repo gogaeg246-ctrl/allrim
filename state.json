@@ -565,7 +565,12 @@
   "interpark:26017589",
   "interpark:26017590",
   "ticketlink:66737",
-  "ticketlink:66738"
+  "ticketlink:66738",
+  "yes24:18947",
+  "yes24:18941",
+  "yes24:18922",
+  "yes24:18937",
+  "yes24:18929"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1189,9 +1194,9 @@
   }
  },
  "last_summary": "2026-12-08",
- "updated": "2026-12-08T11:47:29.458594+09:00",
+ "updated": "2026-12-08T12:49:47.654730+09:00",
  "threshold": 6,
- "nol_last_id": 26017590,
+ "nol_last_id": 26017592,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -2049,28 +2054,6 @@
    "reasons": [],
    "found": "2026-11-29T17:57:25.750308+09:00"
   },
-  "interpark:26017189": {
-   "id": "26017189",
-   "title": "욕망이라는 이름의 전차 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017189",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-01T12:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:26.451209+09:00"
-  },
   "interpark:26017190": {
    "id": "26017190",
    "title": "［2026 R＆J씨어터 낭독극 페스티벌］ 큐먼, 생일축하해 연극 일정 및 예매",
@@ -2164,30 +2147,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T17:57:31.356833+09:00"
-  },
-  "interpark:26017202": {
-   "id": "26017202",
-   "title": "행복은 페스타 - 대전 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017202",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-01T12:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-11-29T17:57:32.058020+09:00"
   },
   "interpark:26017204": {
    "id": "26017204",
@@ -12912,6 +12871,124 @@
     "뮤지컬"
    ],
    "found": "2026-12-08T11:47:29.458565+09:00"
+  },
+  "yes24:18947": {
+   "id": "18947",
+   "title": "Today 2026.12.08(화) 11:00 앵콜! 연극 〈꽃의 비밀〉 2차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18947&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-08T11:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-08T12:49:44.853240+09:00"
+  },
+  "yes24:18941": {
+   "id": "18941",
+   "title": "D-1 2026.12.09(수) 14:00 [대구] 안성훈 & 진해성 콘서트 〈투맨쇼〉 티켓 오픈 안내 단독",
+   "url": "https://ticket.yes24.com/Notice#id=18941&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-08T12:49:45.553614+09:00"
+  },
+  "yes24:18922": {
+   "id": "18922",
+   "title": "D-2 2026.12.10(목) 11:00 뮤지컬 [얼음나무 숲] 2차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18922&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T11:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-08T12:49:46.253973+09:00"
+  },
+  "yes24:18937": {
+   "id": "18937",
+   "title": "D-2 2026.12.10(목) 14:00 뮤지컬 [이상한 변호사 우영우] 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18937&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-08T12:49:46.954321+09:00"
+  },
+  "yes24:18929": {
+   "id": "18929",
+   "title": "D-2 2026.12.10(목) 20:00 2027 KIM WOOSEOK FANMEETING : Nice to WOO You 티켓 오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18929&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "팬미팅"
+   ],
+   "found": "2026-12-08T12:49:47.654686+09:00"
   }
  },
  "rescan_v2": true
