@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66738,
+ "ticketlink_last_id": 66740,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -575,7 +575,10 @@
   "melon:13459",
   "melon:13460",
   "interpark:26017593",
-  "interpark:26017594"
+  "interpark:26017594",
+  "interpark:26017597",
+  "interpark:26017600",
+  "ticketlink:66740"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1199,9 +1202,9 @@
   }
  },
  "last_summary": "2026-12-08",
- "updated": "2026-12-08T14:48:32.309879+09:00",
+ "updated": "2026-12-08T15:53:00.144064+09:00",
  "threshold": 6,
- "nol_last_id": 26017595,
+ "nol_last_id": 26017600,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -12927,6 +12930,71 @@
     "뮤지컬"
    ],
    "found": "2026-12-08T14:48:32.309833+09:00"
+  },
+  "interpark:26017597": {
+   "id": "26017597",
+   "title": "시네마 뮤직 콘서트 BOX OFFICE LIVE : 영화가 들리는 순간 2027 - 수원 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017597",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-08T15:52:58.575486+09:00"
+  },
+  "interpark:26017600": {
+   "id": "26017600",
+   "title": "마음챙김 : 나에게 돌아오는 시간 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017600",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-08T15:52:59.276244+09:00"
+  },
+  "ticketlink:66740": {
+   "id": "66740",
+   "title": "[단독판매] 2026 꽃신 기획공연 '이부산의 연(然)' 대구공연 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66740",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-08T15:53:00.144019+09:00"
   }
  },
  "rescan_v2": true
