@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66740,
+ "ticketlink_last_id": 66741,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -578,7 +578,15 @@
   "interpark:26017594",
   "interpark:26017597",
   "interpark:26017600",
-  "ticketlink:66740"
+  "ticketlink:66740",
+  "interpark:26017601",
+  "interpark:26017604",
+  "interpark:26017605",
+  "interpark:26017606",
+  "interpark:26017608",
+  "interpark:26017610",
+  "interpark:26017611",
+  "ticketlink:66741"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1202,9 +1210,9 @@
   }
  },
  "last_summary": "2026-12-08",
- "updated": "2026-12-08T15:53:00.144064+09:00",
+ "updated": "2026-12-08T17:18:56.624458+09:00",
  "threshold": 6,
- "nol_last_id": 26017600,
+ "nol_last_id": 26017611,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -2325,30 +2333,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T17:57:41.869545+09:00"
-  },
-  "interpark:26017219": {
-   "id": "26017219",
-   "title": "상자루 11주년 콘서트 해도 그만 안 해도 그만 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017219",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-01T17:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-11-29T17:57:43.271120+09:00"
   },
   "interpark:26017220": {
    "id": "26017220",
@@ -3758,30 +3742,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T18:20:30.034461+09:00"
-  },
-  "interpark:26017104": {
-   "id": "26017104",
-   "title": "네, 부암동입니다. 무용 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017104",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-01T16:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 1,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 1매"
-   ],
-   "found": "2026-11-29T18:20:30.735442+09:00"
   },
   "interpark:26017105": {
    "id": "26017105",
@@ -12995,6 +12955,181 @@
     "단독판매"
    ],
    "found": "2026-12-08T15:53:00.144019+09:00"
+  },
+  "interpark:26017601": {
+   "id": "26017601",
+   "title": "박정로 귀국 피아노 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017601",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-08T17:18:51.546206+09:00"
+  },
+  "interpark:26017604": {
+   "id": "26017604",
+   "title": "뮤지컬 타키포오 ［몬스터 전쟁의 서막 ; 더 좀비］ - 수원 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017604",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-14T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-08T17:18:52.246895+09:00"
+  },
+  "interpark:26017605": {
+   "id": "26017605",
+   "title": "다비드 자맹: 자유로이, 해방되어 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017605",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2027-03-28T00:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 1,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-08T17:18:52.947509+09:00"
+  },
+  "interpark:26017606": {
+   "id": "26017606",
+   "title": "인제 송년 트롯 페스타 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017606",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-14T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-08T17:18:53.648334+09:00"
+  },
+  "interpark:26017608": {
+   "id": "26017608",
+   "title": "An Evening of A Cappella with the Princeton Katzenjammers 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017608",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-08T17:18:54.349051+09:00"
+  },
+  "interpark:26017610": {
+   "id": "26017610",
+   "title": "첼리스트 제임스 김 리사이틀 〈첼로의 노래〉 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017610",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-08T17:18:55.049698+09:00"
+  },
+  "interpark:26017611": {
+   "id": "26017611",
+   "title": "지육 エダニク 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017611",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-08T17:18:55.750400+09:00"
+  },
+  "ticketlink:66741": {
+   "id": "66741",
+   "title": "[단독판매] 2026 KIM JAE WON WORLD TOUR FANMEETING 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66741",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "팬미팅",
+    "단독판매"
+   ],
+   "found": "2026-12-08T17:18:56.624412+09:00"
   }
  },
  "rescan_v2": true
