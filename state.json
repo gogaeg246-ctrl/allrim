@@ -586,7 +586,11 @@
   "interpark:26017608",
   "interpark:26017610",
   "interpark:26017611",
-  "ticketlink:66741"
+  "ticketlink:66741",
+  "interpark:26017612",
+  "interpark:26017613",
+  "melon:13462",
+  "melon:13463"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1210,9 +1214,9 @@
   }
  },
  "last_summary": "2026-12-08",
- "updated": "2026-12-08T17:18:56.624458+09:00",
+ "updated": "2026-12-08T18:40:16.922210+09:00",
  "threshold": 6,
- "nol_last_id": 26017611,
+ "nol_last_id": 26017613,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -2517,28 +2521,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T17:57:50.980532+09:00"
-  },
-  "interpark:26017235": {
-   "id": "26017235",
-   "title": "오발탄 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017235",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-01T18:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:52.382182+09:00"
   },
   "interpark:26017236": {
    "id": "26017236",
@@ -6426,30 +6408,6 @@
     "제외 키워드"
    ],
    "found": "2026-11-30T21:50:29.013739+09:00"
-  },
-  "melon:13421": {
-   "id": "13421",
-   "title": "웬즈데이 정규 1집 ‘최초의 사랑’ 프리뷰 쇼케이스 : Blooming Archive 2026 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13421",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-01T18:00:00+09:00"
-    ]
-   ],
-   "venue": "KT&G 상상마당 춘천 아트센터 B동 로비",
-   "limit": null,
-   "views": 458,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-01T04:55:05.096367+09:00"
   },
   "melon:13420": {
    "id": "13420",
@@ -13130,6 +13088,98 @@
     "단독판매"
    ],
    "found": "2026-12-08T17:18:56.624412+09:00"
+  },
+  "interpark:26017612": {
+   "id": "26017612",
+   "title": "연극 ‘태우다 마침내’ 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017612",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-14T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-08T18:40:13.658870+09:00"
+  },
+  "interpark:26017613": {
+   "id": "26017613",
+   "title": "청소년과 함께하는 〈2026 김숙진 송년음악회〉 - 하남 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017613",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-08T18:40:14.359743+09:00"
+  },
+  "melon:13462": {
+   "id": "13462",
+   "title": "2027 그_냥 단독콘서트 시_지 : 때맞춰 이르다 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13462",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-09T19:00:00+09:00"
+    ]
+   ],
+   "venue": "Vel.R 벨르",
+   "limit": null,
+   "views": 36,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-08T18:40:16.038428+09:00"
+  },
+  "melon:13463": {
+   "id": "13463",
+   "title": "NIKKE ORCHESTRAL CONCERT 「Echoes of Eternity」 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13463",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T20:00:00+09:00"
+    ]
+   ],
+   "venue": "고양아람누리 아람극장",
+   "limit": null,
+   "views": 62,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-08T18:40:16.922148+09:00"
   }
  },
  "rescan_v2": true
