@@ -570,7 +570,10 @@
   "yes24:18941",
   "yes24:18922",
   "yes24:18937",
-  "yes24:18929"
+  "yes24:18929",
+  "melon:13461",
+  "melon:13459",
+  "melon:13460"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1194,7 +1197,7 @@
   }
  },
  "last_summary": "2026-12-08",
- "updated": "2026-12-08T12:49:47.654730+09:00",
+ "updated": "2026-12-08T13:53:18.816356+09:00",
  "threshold": 6,
  "nol_last_id": 26017592,
  "all": {
@@ -12989,6 +12992,78 @@
     "팬미팅"
    ],
    "found": "2026-12-08T12:49:47.654686+09:00"
+  },
+  "melon:13461": {
+   "id": "13461",
+   "title": "로맨틱펀치 단독공연 118번째 로맨틱파티-서울 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13461",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T20:00:00+09:00"
+    ]
+   ],
+   "venue": "사운드시티 라이브홀",
+   "limit": null,
+   "views": 33,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-08T13:53:17.076028+09:00"
+  },
+  "melon:13459": {
+   "id": "13459",
+   "title": "뮤지컬 〈레베카〉 4차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13459",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T11:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": 128,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-08T13:53:17.945989+09:00"
+  },
+  "melon:13460": {
+   "id": "13460",
+   "title": "Whiteusedsocks 단독 콘서트 ‘as we are’ : 롤링 32주년 기념공연 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13460",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T20:00:00+09:00"
+    ]
+   ],
+   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
+   "limit": null,
+   "views": 56,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-08T13:53:18.816306+09:00"
   }
  },
  "rescan_v2": true
