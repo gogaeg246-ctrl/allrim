@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66742,
+ "ticketlink_last_id": 66743,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -598,7 +598,12 @@
   "ticketlink:66742",
   "yes24:18960",
   "yes24:18927",
-  "yes24:18949"
+  "yes24:18949",
+  "interpark:26017622",
+  "interpark:26017623",
+  "interpark:26017624",
+  "interpark:26017628",
+  "ticketlink:66743"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1222,9 +1227,9 @@
   }
  },
  "last_summary": "2026-12-09",
- "updated": "2026-12-09T09:49:28.016981+09:00",
+ "updated": "2026-12-09T11:13:41.802939+09:00",
  "threshold": 6,
- "nol_last_id": 26017621,
+ "nol_last_id": 26017628,
  "all": {
   "interpark:26017118": {
    "id": "26017118",
@@ -1464,28 +1469,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T17:57:01.921290+09:00"
-  },
-  "interpark:26017142": {
-   "id": "26017142",
-   "title": "소프라노 박하나 독창회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017142",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:02.622173+09:00"
   },
   "interpark:26017144": {
    "id": "26017144",
@@ -1918,28 +1901,6 @@
    ],
    "found": "2026-11-29T17:57:20.142833+09:00"
   },
-  "interpark:26017181": {
-   "id": "26017181",
-   "title": "CMS Round-Table의 친절한 클래식 “String Variations” 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017181",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:21.545092+09:00"
-  },
   "interpark:26017182": {
    "id": "26017182",
    "title": "NEW 보이체크 연극 일정 및 예매",
@@ -2215,28 +2176,6 @@
    ],
    "found": "2026-11-29T17:57:36.963585+09:00"
   },
-  "interpark:26017211": {
-   "id": "26017211",
-   "title": "불안정한 지반, 조건의 땅에서 - 인천 무용 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017211",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:38.365336+09:00"
-  },
   "interpark:26017212": {
    "id": "26017212",
    "title": "ForceBook (포스북) 내한 팬미팅 ［팬 베네핏］ 콘서트 일정 및 예매",
@@ -2324,28 +2263,6 @@
    ],
    "found": "2026-11-29T17:57:43.972195+09:00"
   },
-  "interpark:26017223": {
-   "id": "26017223",
-   "title": "원멘쇼 멕베스 - 대구 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017223",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:46.074650+09:00"
-  },
   "interpark:26017225": {
    "id": "26017225",
    "title": "죽음에 대한 자기결정권 연극 일정 및 예매",
@@ -2367,52 +2284,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T17:57:46.775527+09:00"
-  },
-  "interpark:26017230": {
-   "id": "26017230",
-   "title": "WELLSPRING 원천 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017230",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-11-29T17:57:49.579002+09:00"
-  },
-  "interpark:26017232": {
-   "id": "26017232",
-   "title": "테너 김동현 독창회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017232",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:50.980532+09:00"
   },
   "interpark:26017236": {
    "id": "26017236",
@@ -2608,28 +2479,6 @@
    "reasons": [],
    "found": "2026-11-29T17:58:00.792433+09:00"
   },
-  "interpark:26017254": {
-   "id": "26017254",
-   "title": "나비가디오 제3회 정기연주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017254",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:58:01.493194+09:00"
-  },
   "interpark:26017255": {
    "id": "26017255",
    "title": "2027 광석이 다시 만나기 콘서트 일정 및 예매",
@@ -2697,72 +2546,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T17:58:03.596571+09:00"
-  },
-  "interpark:26017260": {
-   "id": "26017260",
-   "title": "소프라노 강은총 귀국 독창회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017260",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:58:04.300100+09:00"
-  },
-  "interpark:26017261": {
-   "id": "26017261",
-   "title": "이재영 귀국 피아노 독주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017261",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:58:05.000959+09:00"
-  },
-  "interpark:26017262": {
-   "id": "26017262",
-   "title": "솔리스 페스티벌 앙상블 정기연주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017262",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:58:05.701798+09:00"
   },
   "interpark:26017263": {
    "id": "26017263",
@@ -3426,28 +3209,6 @@
    ],
    "found": "2026-11-29T18:20:26.529894+09:00"
   },
-  "interpark:26017080": {
-   "id": "26017080",
-   "title": "소리나무숲합창단 창단연주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017080",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T18:20:27.231150+09:00"
-  },
   "interpark:26017085": {
    "id": "26017085",
    "title": "뮤지컬 〈노트르담 드 파리〉 한국어버전 20주년 뮤지컬 일정 및 예매",
@@ -3592,31 +3353,6 @@
     "1인 2매"
    ],
    "found": "2026-11-29T18:20:32.837868+09:00"
-  },
-  "interpark:26017112": {
-   "id": "26017112",
-   "title": "송년음악회 ‘세대를 잇는 선율, 함께 빛난는 송년’ - 함양 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017112",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 2,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 4,
-   "reasons": [
-    "1인 2매",
-    "콘서트"
-   ],
-   "found": "2026-11-29T18:20:33.538618+09:00"
   },
   "interpark:26017113": {
    "id": "26017113",
@@ -5128,28 +4864,6 @@
    "reasons": [],
    "found": "2026-11-30T10:52:24.997936+09:00"
   },
-  "interpark:26017280": {
-   "id": "26017280",
-   "title": "황순원의 ‘별’, 그리움이 빛이 되다. - 대전 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017280",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-30T10:52:27.799928+09:00"
-  },
   "interpark:26017281": {
    "id": "26017281",
    "title": "대구동성로 ＇쉬어매드니스＇ - 대구 연극 일정 및 예매",
@@ -5708,28 +5422,6 @@
     "단독판매"
    ],
    "found": "2026-11-30T17:08:03.268840+09:00"
-  },
-  "interpark:26017317": {
-   "id": "26017317",
-   "title": "타임 (대전) 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017317",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-30T18:51:40.501876+09:00"
   },
   "interpark:26017323": {
    "id": "26017323",
@@ -12836,6 +12528,106 @@
     "콘서트"
    ],
    "found": "2026-12-09T09:49:26.698264+09:00"
+  },
+  "interpark:26017622": {
+   "id": "26017622",
+   "title": "몬트리올 심포니 오케스트라 ＆ 브루스 리우 - 부산 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017622",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-09T11:13:38.835269+09:00"
+  },
+  "interpark:26017623": {
+   "id": "26017623",
+   "title": "박지현 귀국 바이올린 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017623",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-09T11:13:39.535996+09:00"
+  },
+  "interpark:26017624": {
+   "id": "26017624",
+   "title": "손혜미 피아노 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017624",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-09T11:13:40.236934+09:00"
+  },
+  "interpark:26017628": {
+   "id": "26017628",
+   "title": "［TEST］2026 운타라의 생일맞이 팬미팅 스포츠 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017628",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-16T20:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "팬미팅"
+   ],
+   "found": "2026-12-09T11:13:40.937546+09:00"
+  },
+  "ticketlink:66743": {
+   "id": "66743",
+   "title": "[단독판매] KINO 1st Fanmeeting 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66743",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "팬미팅",
+    "단독판매"
+   ],
+   "found": "2026-12-09T11:13:41.802895+09:00"
   }
  },
  "rescan_v2": true
