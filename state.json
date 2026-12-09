@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66748,
+ "ticketlink_last_id": 66751,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -628,7 +628,17 @@
   "interpark:26017651",
   "melon:13466",
   "melon:13465",
-  "ticketlink:66748"
+  "ticketlink:66748",
+  "interpark:26017653",
+  "interpark:26017654",
+  "interpark:26017655",
+  "interpark:26017656",
+  "interpark:26017657",
+  "interpark:26017659",
+  "interpark:26017660",
+  "ticketlink:66749",
+  "ticketlink:66750",
+  "ticketlink:66751"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1252,9 +1262,9 @@
   }
  },
  "last_summary": "2026-12-09",
- "updated": "2026-12-09T16:04:32.158686+09:00",
+ "updated": "2026-12-09T18:28:28.433776+09:00",
  "threshold": 6,
- "nol_last_id": 26017651,
+ "nol_last_id": 26017660,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -2003,32 +2013,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T17:57:31.356833+09:00"
-  },
-  "interpark:26017204": {
-   "id": "26017204",
-   "title": "COUNTDOWN FANTASY 2026-2027 - 우선입장권 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017204",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-02T18:00:00+09:00"
-    ]
-   ],
-   "venue": "킨텍스 제2전시장 6,7,8,9홀",
-   "limit": 1,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 5,
-   "reasons": [
-    "1인 1매",
-    "콘서트",
-    "대형 공연장"
-   ],
-   "found": "2026-11-29T17:57:33.459401+09:00"
   },
   "interpark:26017205": {
    "id": "26017205",
@@ -12878,6 +12862,226 @@
     "단독판매"
    ],
    "found": "2026-12-09T16:04:32.158641+09:00"
+  },
+  "interpark:26017653": {
+   "id": "26017653",
+   "title": "2027학년도 정시 실전 프리뷰 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017653",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-09T18:28:21.570099+09:00"
+  },
+  "interpark:26017654": {
+   "id": "26017654",
+   "title": "2026 송년음악회 ＇겨울의 여운＇ 민우혁x유리아x조형균 - 안양 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017654",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-14T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 4,
+   "reasons": [
+    "1인 2매",
+    "콘서트"
+   ],
+   "found": "2026-12-09T18:28:22.270884+09:00"
+  },
+  "interpark:26017655": {
+   "id": "26017655",
+   "title": "2027 변진섭 전국투어 콘서트 변천사 시즌 2.7 : 타임머신-천안 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017655",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-14T09:00:00+09:00"
+    ]
+   ],
+   "venue": "천안시청 봉서홀",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-09T18:28:22.971461+09:00"
+  },
+  "interpark:26017656": {
+   "id": "26017656",
+   "title": "우석훈코미디단편선 - 고양 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017656",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-14T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-09T18:28:23.672059+09:00"
+  },
+  "interpark:26017657": {
+   "id": "26017657",
+   "title": "이철 작품 발표회 ‘in-between’ 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017657",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-09T18:28:24.372711+09:00"
+  },
+  "interpark:26017659": {
+   "id": "26017659",
+   "title": "K-Flute Quartet 창단연주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017659",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-09T18:28:25.073267+09:00"
+  },
+  "interpark:26017660": {
+   "id": "26017660",
+   "title": "이정화 피아노 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017660",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-09T18:28:25.774256+09:00"
+  },
+  "ticketlink:66749": {
+   "id": "66749",
+   "title": "2027 변진섭 전국투어 콘서트 : 변천사 시즌 2.7 : 타임머신 - 안산 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66749",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "안산문화예술의전당 해돋이극장",
+   "limit": null,
+   "views": 83,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-09T18:28:26.657891+09:00"
+  },
+  "ticketlink:66750": {
+   "id": "66750",
+   "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 ＇김장훈, 다시 날다' - 안산 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66750",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "안산문화예술의전당 해돋이극장",
+   "limit": null,
+   "views": 111,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-09T18:28:27.539601+09:00"
+  },
+  "ticketlink:66751": {
+   "id": "66751",
+   "title": "[단독판매] 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66751",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-09T18:28:28.433721+09:00"
   }
  },
  "rescan_v2": true
