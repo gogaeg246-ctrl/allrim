@@ -638,7 +638,9 @@
   "interpark:26017660",
   "ticketlink:66749",
   "ticketlink:66750",
-  "ticketlink:66751"
+  "ticketlink:66751",
+  "melon:13468",
+  "melon:13467"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1262,7 +1264,7 @@
   }
  },
  "last_summary": "2026-12-09",
- "updated": "2026-12-10T03:46:39.790021+09:00",
+ "updated": "2026-12-10T05:00:17.808484+09:00",
  "threshold": 6,
  "nol_last_id": 26017660,
  "all": {
@@ -12867,6 +12869,52 @@
     "단독판매"
    ],
    "found": "2026-12-09T18:28:28.433721+09:00"
+  },
+  "melon:13468": {
+   "id": "13468",
+   "title": "HYESUNGKOOK : MERRY MOMENT 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13468",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-10T19:00:00+09:00"
+    ]
+   ],
+   "venue": "ILLUSTAR STAGE",
+   "limit": null,
+   "views": 355,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-10T05:00:16.887472+09:00"
+  },
+  "melon:13467": {
+   "id": "13467",
+   "title": "신년불양(新年火羊): 2027 전자양 단독콘서트 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13467",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-16T20:00:00+09:00"
+    ]
+   ],
+   "venue": "KT&G 상상마당 라이브홀 (홍대)",
+   "limit": null,
+   "views": 235,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-10T05:00:17.808442+09:00"
   }
  },
  "rescan_v2": true
