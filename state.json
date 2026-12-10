@@ -659,7 +659,9 @@
   "yes24:18958",
   "yes24:18950",
   "yes24:18926",
-  "yes24:18878"
+  "yes24:18878",
+  "interpark:26017679",
+  "melon:13471"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1283,9 +1285,9 @@
   }
  },
  "last_summary": "2026-12-10",
- "updated": "2026-12-10T11:48:49.933652+09:00",
+ "updated": "2026-12-10T13:33:46.286396+09:00",
  "threshold": 6,
- "nol_last_id": 26017678,
+ "nol_last_id": 26017679,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -13033,6 +13035,54 @@
     "콘서트"
    ],
    "found": "2026-12-10T11:48:49.933603+09:00"
+  },
+  "interpark:26017679": {
+   "id": "26017679",
+   "title": "버블제이의 스노우버블쇼 - 인천 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017679",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-14T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-10T13:33:44.523196+09:00"
+  },
+  "melon:13471": {
+   "id": "13471",
+   "title": "테이크원 -녹색이념X상업예술 콘서트 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13471",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-11T18:00:00+09:00"
+    ]
+   ],
+   "venue": "무신사 게러지홀",
+   "limit": null,
+   "views": 33,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-10T13:33:46.286348+09:00"
   }
  },
  "rescan_v2": true
