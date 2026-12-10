@@ -718,39 +718,6 @@
    ],
    "found": "2026-11-29T18:22:37.770636+09:00"
   },
-  "ticketlink:66635": {
-   "id": "66635",
-   "title": "[단독판매] 2026 JEONG EUNJI ENCORE CONCERT 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66635",
-   "source": "ticketlink",
-   "times": [
-    [
-     "선예매",
-     "2026-11-30T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-03T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": 1,
-   "views": 6956,
-   "genre": "콘서트",
-   "exclusive": true,
-   "score": 8,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "콘서트",
-    "단독판매"
-   ],
-   "found": "2026-11-29T18:22:38.661153+09:00"
-  },
   "ticketlink:66636": {
    "id": "66636",
    "title": "[단독판매] 2026 IDID FAN PARTY 티켓오픈 안내",
@@ -1025,49 +992,6 @@
    ],
    "found": "2026-11-29T18:22:03.240320+09:00"
   },
-  "melon:13319": {
-   "id": "13319",
-   "title": "TAEYEON CONCERT - F.L.Y. in Seoul 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13319",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-12-01T10:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-01T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-02T10:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-02T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "KSPO DOME",
-   "limit": 2,
-   "views": 8132,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 8,
-   "reasons": [
-    "선예매",
-    "1인 2매",
-    "콘서트",
-    "대형 공연장"
-   ],
-   "found": "2026-11-29T18:22:05.966766+09:00"
-  },
   "melon:13396": {
    "id": "13396",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN SEOUL 추가 회차 티켓 오픈 안내",
@@ -1255,7 +1179,7 @@
   }
  },
  "last_summary": "2026-12-10",
- "updated": "2026-12-10T19:42:33.102236+09:00",
+ "updated": "2026-12-10T21:25:10.952146+09:00",
  "threshold": 6,
  "nol_last_id": 26017709,
  "all": {
@@ -2246,39 +2170,6 @@
    ],
    "found": "2026-11-29T18:22:37.770636+09:00"
   },
-  "ticketlink:66635": {
-   "id": "66635",
-   "title": "[단독판매] 2026 JEONG EUNJI ENCORE CONCERT 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66635",
-   "source": "ticketlink",
-   "times": [
-    [
-     "선예매",
-     "2026-11-30T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-03T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": 1,
-   "views": 6956,
-   "genre": "콘서트",
-   "exclusive": true,
-   "score": 8,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "콘서트",
-    "단독판매"
-   ],
-   "found": "2026-11-29T18:22:38.661153+09:00"
-  },
   "ticketlink:66636": {
    "id": "66636",
    "title": "[단독판매] 2026 IDID FAN PARTY 티켓오픈 안내",
@@ -2650,30 +2541,6 @@
    ],
    "found": "2026-11-29T18:20:23.025608+09:00"
   },
-  "interpark:26017062": {
-   "id": "26017062",
-   "title": "어느겨울의광장 뮤지컬 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017062",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-11-29T18:20:23.726502+09:00"
-  },
   "interpark:26017077": {
    "id": "26017077",
    "title": "아르비보 심포니 오케스트라 창단연주회 클래식 일정 및 예매",
@@ -2906,49 +2773,6 @@
    ],
    "found": "2026-11-29T18:22:03.240320+09:00"
   },
-  "melon:13319": {
-   "id": "13319",
-   "title": "TAEYEON CONCERT - F.L.Y. in Seoul 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13319",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-12-01T10:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-01T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-02T10:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-02T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "KSPO DOME",
-   "limit": 2,
-   "views": 8132,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 8,
-   "reasons": [
-    "선예매",
-    "1인 2매",
-    "콘서트",
-    "대형 공연장"
-   ],
-   "found": "2026-11-29T18:22:05.966766+09:00"
-  },
   "melon:13396": {
    "id": "13396",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN SEOUL 추가 회차 티켓 오픈 안내",
@@ -2999,54 +2823,6 @@
     "대형 공연장"
    ],
    "found": "2026-11-29T18:22:06.887289+09:00"
-  },
-  "melon:13399": {
-   "id": "13399",
-   "title": "재규어 중사 첫 단독 콘서트 'Bad Boy Ballad' : 롤링 32주년 기념공연 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13399",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
-   "limit": null,
-   "views": 1167,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-11-29T18:22:10.497513+09:00"
-  },
-  "melon:13410": {
-   "id": "13410",
-   "title": "기쿠하시 연말 단독 콘서트 ‘너의 블루’ 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13410",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "벨르(구 벨로주 홍대)",
-   "limit": null,
-   "views": 1503,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-11-29T18:22:11.411133+09:00"
   },
   "melon:13349": {
    "id": "13349",
@@ -4180,28 +3956,6 @@
    ],
    "found": "2026-11-29T18:23:11.688852+09:00"
   },
-  "interpark:26017272": {
-   "id": "26017272",
-   "title": "［연극］ 미스 줄리 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017272",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-30T09:10:19.957246+09:00"
-  },
   "ticketlink:66671": {
    "id": "66671",
    "title": "뮤지컬 헬로카봇 - 수원 티켓오픈 안내",
@@ -4436,30 +4190,6 @@
     "콘서트"
    ],
    "found": "2026-11-30T13:59:16.496780+09:00"
-  },
-  "melon:13419": {
-   "id": "13419",
-   "title": "숲세권 라이브 : 우예린 단독 공연 〈snowdrop〉 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13419",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": 63,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-11-30T15:01:15.385472+09:00"
   },
   "ticketlink:66676": {
    "id": "66676",
@@ -5470,52 +5200,6 @@
    "reasons": [],
    "found": "2026-12-01T19:30:26.224909+09:00"
   },
-  "melon:13430": {
-   "id": "13430",
-   "title": "12tone : Sound & Scent 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13430",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": 207,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-01T19:30:31.530920+09:00"
-  },
-  "melon:13428": {
-   "id": "13428",
-   "title": "2026 PARK DOHA Christmas Fancon : Santa Made Me Text You 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13428",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "온맘씨어터",
-   "limit": null,
-   "views": 481,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-12-01T19:30:32.433048+09:00"
-  },
   "melon:13433": {
    "id": "13433",
    "title": "2027 무명전설 전국투어 콘서트 - 서울앵콜 티켓 오픈 안내",
@@ -6161,30 +5845,6 @@
     "콘서트"
    ],
    "found": "2026-12-02T11:48:00.585883+09:00"
-  },
-  "yes24:18906": {
-   "id": "18906",
-   "title": "D-1 2026.12.03(목) 20:00 [대구] 2026-27 장민호 전국투어 콘서트 ‘호시절：호(好)캉스’ 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18906&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-03T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-02T11:48:01.986713+09:00"
   },
   "yes24:18907": {
    "id": "18907",
