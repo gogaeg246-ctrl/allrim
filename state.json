@@ -701,7 +701,11 @@
   "interpark:26017732",
   "interpark:26017733",
   "interpark:26017734",
-  "interpark:26017735"
+  "interpark:26017735",
+  "interpark:26017736",
+  "melon:13480",
+  "melon:13478",
+  "melon:13479"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1165,9 +1169,9 @@
   }
  },
  "last_summary": "2026-12-11",
- "updated": "2026-12-11T11:37:34.933196+09:00",
+ "updated": "2026-12-11T13:25:29.661595+09:00",
  "threshold": 6,
- "nol_last_id": 26017735,
+ "nol_last_id": 26017736,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -4610,30 +4614,6 @@
    "reasons": [],
    "found": "2026-12-01T14:33:24.957820+09:00"
   },
-  "interpark:26017342": {
-   "id": "26017342",
-   "title": "［하림 The미식 장인라면 PBA-LPBA 챔피언십 2026］ 스포츠 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017342",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T12:00:00+09:00"
-    ]
-   ],
-   "venue": "고양 킨텍스 PBA 전용경기장",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "대형 공연장"
-   ],
-   "found": "2026-12-01T14:33:26.358686+09:00"
-  },
   "interpark:26017343": {
    "id": "26017343",
    "title": "［하림 The미식 장인라면 PBA-LPBA 챔피언십 2026 라운지티켓］ 스포츠 일정 및 예매",
@@ -4696,28 +4676,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-01T16:59:44.198499+09:00"
-  },
-  "interpark:26017358": {
-   "id": "26017358",
-   "title": "Beyond the Universe 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017358",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T12:00:00+09:00"
-    ]
-   ],
-   "venue": "플랫폼엘 컨템포러리 아트센터 플랫폼 라이브",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-01T16:59:44.899031+09:00"
   },
   "ticketlink:66690": {
    "id": "66690",
@@ -5257,28 +5215,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-02T11:47:51.121569+09:00"
-  },
-  "interpark:26017394": {
-   "id": "26017394",
-   "title": "밑바닥에서 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017394",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T12:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-02T11:47:53.223301+09:00"
   },
   "interpark:26017395": {
    "id": "26017395",
@@ -12830,6 +12766,105 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-11T11:37:34.933170+09:00"
+  },
+  "interpark:26017736": {
+   "id": "26017736",
+   "title": "2026 채수정의 지구씻김굿: 정화의 시작 무용 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017736",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-11T13:25:26.415395+09:00"
+  },
+  "melon:13480": {
+   "id": "13480",
+   "title": "광주 힙합 페스티벌 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13480",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-14T17:00:00+09:00"
+    ]
+   ],
+   "venue": "조선대학교",
+   "limit": null,
+   "views": 23,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-11T13:25:27.932585+09:00"
+  },
+  "melon:13478": {
+   "id": "13478",
+   "title": "빵빵이의 일상 〈옥지의 퇴마록 : 지옥편〉 몰입형 체험전 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13478",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T12:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": 50,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-11T13:25:28.794800+09:00"
+  },
+  "melon:13479": {
+   "id": "13479",
+   "title": "ARTBEAT 1ST FAN CONCERT 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13479",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-17T17:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-24T00:00:00+09:00"
+    ]
+   ],
+   "venue": "송해아트홀",
+   "limit": null,
+   "views": 33,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 5,
+   "reasons": [
+    "선예매",
+    "콘서트"
+   ],
+   "found": "2026-12-11T13:25:29.661554+09:00"
   }
  },
  "rescan_v2": true
