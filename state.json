@@ -682,7 +682,12 @@
   "interpark:26017708",
   "melon:13476",
   "melon:13475",
-  "interpark:26017710"
+  "interpark:26017710",
+  "interpark:26017713",
+  "interpark:26017714",
+  "interpark:26017715",
+  "interpark:26017717",
+  "interpark:26017718"
  ],
  "hot": {
   "ticketlink:66633": {
@@ -1179,10 +1184,10 @@
    "found": "2026-12-01T19:30:34.235354+09:00"
   }
  },
- "last_summary": "2026-12-10",
- "updated": "2026-12-11T08:43:06.774295+09:00",
+ "last_summary": "2026-12-11",
+ "updated": "2026-12-11T09:54:34.706804+09:00",
  "threshold": 6,
- "nol_last_id": 26017710,
+ "nol_last_id": 26017718,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -1844,30 +1849,6 @@
    ],
    "found": "2026-11-29T17:57:28.553522+09:00"
   },
-  "interpark:26017199": {
-   "id": "26017199",
-   "title": "［미드위크뮤지엄］ 겨울밤, 파리를 품은 미술관에서 쓰는 편지 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017199",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-11-29T17:57:30.656017+09:00"
-  },
   "interpark:26017200": {
    "id": "26017200",
    "title": "사단법인 지영희 시나위 보존회 정기공연 무용 일정 및 예매",
@@ -2028,30 +2009,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T17:57:53.083149+09:00"
-  },
-  "interpark:26017238": {
-   "id": "26017238",
-   "title": "［미드위크뮤지엄］ 나의 첫 도슨트, Dear 나의 풍경 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017238",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-11-29T17:57:54.484759+09:00"
   },
   "interpark:26017240": {
    "id": "26017240",
@@ -3976,28 +3933,6 @@
    ],
    "found": "2026-11-30T09:10:20.806574+09:00"
   },
-  "interpark:26017273": {
-   "id": "26017273",
-   "title": "게슈탈트; 이대로는 이상해 - 광주 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017273",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-30T10:52:24.997936+09:00"
-  },
   "interpark:26017289": {
    "id": "26017289",
    "title": "빈방 있습니까 아동/가족 일정 및 예매",
@@ -4146,28 +4081,6 @@
    ],
    "found": "2026-11-30T12:53:09.412916+09:00"
   },
-  "interpark:26017299": {
-   "id": "26017299",
-   "title": "피아노 앙상블 프리송 창단 연주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017299",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-30T13:59:15.796225+09:00"
-  },
   "interpark:26017301": {
    "id": "26017301",
    "title": "홍경민 매달리스트 콘서트 Season 4 - 1월콘서트 콘서트 일정 및 예매",
@@ -4210,30 +4123,6 @@
     "뮤지컬"
    ],
    "found": "2026-11-30T15:01:16.277251+09:00"
-  },
-  "interpark:26017305": {
-   "id": "26017305",
-   "title": "The Grand of Harmony with 대니 구 - 진주 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017305",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 1,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 1매"
-   ],
-   "found": "2026-11-30T17:08:00.321409+09:00"
   },
   "ticketlink:66677": {
    "id": "66677",
@@ -4871,28 +4760,6 @@
    ],
    "found": "2026-12-01T14:33:27.059147+09:00"
   },
-  "interpark:26017344": {
-   "id": "26017344",
-   "title": "아홉손가락 나 그리고 음악 - 홍은혜 피아노 독주회 - 공주 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017344",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-01T14:33:27.759622+09:00"
-  },
   "ticketlink:66689": {
    "id": "66689",
    "title": "대구동성로연극 [쉬어매드니스] 티켓오픈 안내",
@@ -5445,28 +5312,6 @@
    ],
    "found": "2026-12-02T11:47:47.618748+09:00"
   },
-  "interpark:26017387": {
-   "id": "26017387",
-   "title": "Filpa Project: 공연장은 연구실이 아니다 - 대구 무용 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017387",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-02T11:47:48.319295+09:00"
-  },
   "interpark:26017388": {
    "id": "26017388",
    "title": "2026서울아트쇼 전시/행사 일정 및 예매",
@@ -5559,54 +5404,6 @@
    "reasons": [],
    "found": "2026-12-02T11:47:51.121569+09:00"
   },
-  "interpark:26017392": {
-   "id": "26017392",
-   "title": "2027 어린이 참여공연 아빠와 난 초등1학년 - 서울 구로 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017392",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-02T11:47:51.822123+09:00"
-  },
-  "interpark:26017393": {
-   "id": "26017393",
-   "title": "2027 어린이 참여공연 아빠와 난 초등1학년 - 용인 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017393",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-02T11:47:52.522645+09:00"
-  },
   "interpark:26017394": {
    "id": "26017394",
    "title": "밑바닥에서 연극 일정 및 예매",
@@ -5650,52 +5447,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-02T11:47:53.923982+09:00"
-  },
-  "interpark:26017396": {
-   "id": "26017396",
-   "title": "2027 어린이 참여공연 아빠와 난 초등1학년 - 울산 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017396",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-02T11:47:54.624516+09:00"
-  },
-  "interpark:26017398": {
-   "id": "26017398",
-   "title": "공포스릴러연극 〈시그널〉 - 청주 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017398",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-02T11:47:55.325079+09:00"
   },
   "interpark:26017399": {
    "id": "26017399",
@@ -6091,30 +5842,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-02T15:59:31.062683+09:00"
-  },
-  "interpark:26017417": {
-   "id": "26017417",
-   "title": "성곡미술관 2026 오픈콜 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017417",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-02T15:59:31.763203+09:00"
   },
   "interpark:26017418": {
    "id": "26017418",
@@ -12842,6 +12569,120 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-10T23:25:24.117201+09:00"
+  },
+  "interpark:26017713": {
+   "id": "26017713",
+   "title": "첼리스트 심준호의 슈베르트 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017713",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-11T09:54:30.725159+09:00"
+  },
+  "interpark:26017714": {
+   "id": "26017714",
+   "title": "인천시립교향악단 제456회 정기연주회 〈드보르자크와 드뷔시〉 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017714",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-11T09:54:31.425830+09:00"
+  },
+  "interpark:26017715": {
+   "id": "26017715",
+   "title": "ES생활문화 만원대의행복 〈슈퍼윙스) - 충남 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017715",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-11T09:54:32.126346+09:00"
+  },
+  "interpark:26017717": {
+   "id": "26017717",
+   "title": "스노우 버블 매직쇼 - 광주 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017717",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-16T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-11T09:54:32.826898+09:00"
+  },
+  "interpark:26017718": {
+   "id": "26017718",
+   "title": "단편극장 〈관리의 죽음〉 - 원주 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017718",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-11T09:54:33.527426+09:00"
   }
  },
  "rescan_v2": true
