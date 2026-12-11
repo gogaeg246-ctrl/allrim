@@ -730,7 +730,11 @@
   "yes24:18973",
   "yes24:18976",
   "yes24:18977",
-  "yes24:18952"
+  "yes24:18952",
+  "melon:13493",
+  "melon:13490",
+  "melon:13492",
+  "melon:13491"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1113,7 +1117,7 @@
   }
  },
  "last_summary": "2026-12-11",
- "updated": "2026-12-11T22:05:43.669152+09:00",
+ "updated": "2026-12-12T00:05:09.178433+09:00",
  "threshold": 6,
  "nol_last_id": 26017754,
  "all": {
@@ -12927,6 +12931,111 @@
     "콘서트"
    ],
    "found": "2026-12-11T19:08:03.165668+09:00"
+  },
+  "melon:13493": {
+   "id": "13493",
+   "title": "유희도 연말팬미팅 〈How Have You Been〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13493",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-14T20:00:00+09:00"
+    ]
+   ],
+   "venue": "얼라이브홀",
+   "limit": null,
+   "views": 112,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "팬미팅"
+   ],
+   "found": "2026-12-12T00:05:06.386475+09:00"
+  },
+  "melon:13490": {
+   "id": "13490",
+   "title": "TeeTeePor 1st Korea Fanmeeting 〈My Beautiful, On A Shining Day〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13490",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-15T19:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-16T19:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": 2,
+   "views": 208,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 4,
+   "reasons": [
+    "1인 2매",
+    "팬미팅"
+   ],
+   "found": "2026-12-12T00:05:07.314496+09:00"
+  },
+  "melon:13492": {
+   "id": "13492",
+   "title": "홀로라이브 콘서트 “Our New Symphony” in Seoul 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13492",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T18:00:00+09:00"
+    ]
+   ],
+   "venue": "여의도 KBS홀",
+   "limit": null,
+   "views": 188,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-12T00:05:08.243637+09:00"
+  },
+  "melon:13491": {
+   "id": "13491",
+   "title": "DUANG GO ROUND FANSIGN EVENT IN KOREA 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13491",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T19:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-22T19:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": 1,
+   "views": 309,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 1매"
+   ],
+   "found": "2026-12-12T00:05:09.178393+09:00"
   }
  },
  "rescan_v2": true
