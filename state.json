@@ -715,7 +715,17 @@
   "interpark:26017743",
   "interpark:26017744",
   "interpark:26017745",
-  "interpark:26017746"
+  "interpark:26017746",
+  "interpark:26017748",
+  "interpark:26017749",
+  "interpark:26017750",
+  "interpark:26017751",
+  "interpark:26017752",
+  "interpark:26017753",
+  "interpark:26017754",
+  "melon:13483",
+  "melon:13482",
+  "melon:13481"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1179,9 +1189,9 @@
   }
  },
  "last_summary": "2026-12-11",
- "updated": "2026-12-11T15:03:44.487864+09:00",
+ "updated": "2026-12-11T17:22:01.162082+09:00",
  "threshold": 6,
- "nol_last_id": 26017747,
+ "nol_last_id": 26017754,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -1995,30 +2005,6 @@
     "뮤지컬"
    ],
    "found": "2026-11-29T17:58:00.091522+09:00"
-  },
-  "interpark:26017255": {
-   "id": "26017255",
-   "title": "2027 광석이 다시 만나기 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017255",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T17:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-11-29T17:58:02.193908+09:00"
   },
   "ticketlink:66636": {
    "id": "66636",
@@ -12833,6 +12819,250 @@
     "1인 1매"
    ],
    "found": "2026-12-11T15:03:44.487821+09:00"
+  },
+  "interpark:26017748": {
+   "id": "26017748",
+   "title": "［파이널콜］내 남친이 변했다 - 비지정석 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017748",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-11T17:21:53.487972+09:00"
+  },
+  "interpark:26017749": {
+   "id": "26017749",
+   "title": "2027 주현미 전국투어 콘서트 〈내 인생의 노래〉 - 평택 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017749",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-16T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-11T17:21:54.188521+09:00"
+  },
+  "interpark:26017750": {
+   "id": "26017750",
+   "title": "［파이널콜］내 남사친이 변했다 - 비지정석 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017750",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-11T17:21:54.889077+09:00"
+  },
+  "interpark:26017751": {
+   "id": "26017751",
+   "title": "OPUS BRASS ENSEMBLE 정기연주회 Op2 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017751",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-16T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-11T17:21:55.589645+09:00"
+  },
+  "interpark:26017752": {
+   "id": "26017752",
+   "title": "인천시립교향악단 제453회 정기연주회 〈인천시향과 올해의 예술가〉 - 인천 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017752",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-11T17:21:56.290199+09:00"
+  },
+  "interpark:26017753": {
+   "id": "26017753",
+   "title": "공백지 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017753",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T19:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-11T17:21:56.990873+09:00"
+  },
+  "interpark:26017754": {
+   "id": "26017754",
+   "title": "인천시립교향악단 제451회 정기연주회 〈2027 새해음악회〉 - 인천 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017754",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-11T17:21:57.691476+09:00"
+  },
+  "melon:13483": {
+   "id": "13483",
+   "title": "TAEYEON CONCERT - F.L.Y. in Seoul 추가 좌석 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13483",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-14T20:00:00+09:00"
+    ],
+    [
+     "선예매",
+     "2026-12-15T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-17T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": 401,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 5,
+   "reasons": [
+    "선예매",
+    "콘서트"
+   ],
+   "found": "2026-12-11T17:21:59.392763+09:00"
+  },
+  "melon:13482": {
+   "id": "13482",
+   "title": "숲세권 라이브 : 서기 팬미팅 〈서기의 겸울숲, 온기〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13482",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-16T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": 101,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "팬미팅"
+   ],
+   "found": "2026-12-11T17:22:00.280771+09:00"
+  },
+  "melon:13481": {
+   "id": "13481",
+   "title": "KWANGMIN 2027 Solo Concert [We on the moon] 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13481",
+   "source": "melon",
+   "times": [
+    [
+     "선예매",
+     "2026-12-16T20:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-17T20:00:00+09:00"
+    ]
+   ],
+   "venue": "플렉스라운지",
+   "limit": null,
+   "views": 120,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 5,
+   "reasons": [
+    "선예매",
+    "콘서트"
+   ],
+   "found": "2026-12-11T17:22:01.162038+09:00"
   }
  },
  "rescan_v2": true
