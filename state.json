@@ -977,87 +977,6 @@
    ],
    "found": "2026-11-29T18:20:29.333825+09:00"
   },
-  "melon:13407": {
-   "id": "13407",
-   "title": "마마무(MAMAMOO) 2026 WORLD TOUR [4WARD] FINALE in SEOUL 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-11-30T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-04T20:00:00+09:00"
-    ]
-   ],
-   "venue": "티켓링크 라이브 아레나",
-   "limit": 2,
-   "views": 2650,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 7,
-   "reasons": [
-    "선예매",
-    "1인 2매",
-    "콘서트"
-   ],
-   "found": "2026-11-29T18:22:03.240320+09:00"
-  },
-  "melon:13396": {
-   "id": "13396",
-   "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN SEOUL 추가 회차 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13396",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-12-02T10:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-02T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-02T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-03T10:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-03T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-04T10:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-04T20:00:00+09:00"
-    ]
-   ],
-   "venue": "고척스카이돔",
-   "limit": 2,
-   "views": 3077,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 8,
-   "reasons": [
-    "선예매",
-    "1인 2매",
-    "콘서트",
-    "대형 공연장"
-   ],
-   "found": "2026-11-29T18:22:06.887289+09:00"
-  },
   "melon:13349": {
    "id": "13349",
    "title": "2026 ByeonWooSeok Asia Fanmeeting Tour 〈The Secret Library〉 Encore in Seoul 티켓 오픈 안내",
@@ -1194,7 +1113,7 @@
   }
  },
  "last_summary": "2026-12-11",
- "updated": "2026-12-11T19:08:03.165712+09:00",
+ "updated": "2026-12-11T20:54:18.618944+09:00",
  "threshold": 6,
  "nol_last_id": 26017754,
  "all": {
@@ -2583,87 +2502,6 @@
     "1인 1매"
    ],
    "found": "2026-11-29T18:20:34.940072+09:00"
-  },
-  "melon:13407": {
-   "id": "13407",
-   "title": "마마무(MAMAMOO) 2026 WORLD TOUR [4WARD] FINALE in SEOUL 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13407",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-11-30T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-04T20:00:00+09:00"
-    ]
-   ],
-   "venue": "티켓링크 라이브 아레나",
-   "limit": 2,
-   "views": 2650,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 7,
-   "reasons": [
-    "선예매",
-    "1인 2매",
-    "콘서트"
-   ],
-   "found": "2026-11-29T18:22:03.240320+09:00"
-  },
-  "melon:13396": {
-   "id": "13396",
-   "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN SEOUL 추가 회차 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13396",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-12-02T10:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-02T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-02T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-03T10:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-03T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-04T10:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-04T20:00:00+09:00"
-    ]
-   ],
-   "venue": "고척스카이돔",
-   "limit": 2,
-   "views": 3077,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 8,
-   "reasons": [
-    "선예매",
-    "1인 2매",
-    "콘서트",
-    "대형 공연장"
-   ],
-   "found": "2026-11-29T18:22:06.887289+09:00"
   },
   "melon:13349": {
    "id": "13349",
@@ -5183,30 +5021,6 @@
    ],
    "found": "2026-12-02T11:48:00.585883+09:00"
   },
-  "yes24:18912": {
-   "id": "18912",
-   "title": "D-2 2026.12.04(금) 20:00 [대전] 2027 손빈아 전국투어 콘서트 〈더 라이브〉 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18912&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-02T11:48:03.387512+09:00"
-  },
   "interpark:26017407": {
    "id": "26017407",
    "title": "소설가 차인표와 함께하는 〈우리동네 도서관〉 북 콘서트 콘서트 일정 및 예매",
@@ -5447,50 +5261,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-02T15:59:33.864941+09:00"
-  },
-  "melon:13437": {
-   "id": "13437",
-   "title": "다다다 〈크리스마스 파티〉 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13437",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T20:00:00+09:00"
-    ]
-   ],
-   "venue": "KT&G 상상마당 홍대 라이브홀",
-   "limit": null,
-   "views": 152,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-02T15:59:36.237270+09:00"
-  },
-  "melon:13436": {
-   "id": "13436",
-   "title": "2026 PARK DOHA 8th SINGLE : CLICK CLACK 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13436",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-04T20:00:00+09:00"
-    ]
-   ],
-   "venue": "SETi LIVE HALL",
-   "limit": null,
-   "views": 155,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-02T15:59:37.103482+09:00"
   },
   "melon:13435": {
    "id": "13435",
