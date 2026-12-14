@@ -771,7 +771,13 @@
   "interpark:26017792",
   "melon:13495",
   "melon:13497",
-  "melon:13496"
+  "melon:13496",
+  "interpark:26017796",
+  "interpark:26017797",
+  "interpark:26017799",
+  "interpark:26017800",
+  "melon:13498",
+  "melon:13499"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1116,9 +1122,9 @@
   }
  },
  "last_summary": "2026-12-14",
- "updated": "2026-12-14T15:53:26.705799+09:00",
+ "updated": "2026-12-14T18:24:32.705170+09:00",
  "threshold": 6,
- "nol_last_id": 26017793,
+ "nol_last_id": 26017800,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5691,30 +5697,6 @@
    ],
    "found": "2026-12-03T18:29:08.440541+09:00"
   },
-  "melon:13443": {
-   "id": "13443",
-   "title": "ROCKSTARS AND SMOKING BARRELS VOL.03 — 베이비카이트(Babykite) 단독 공연 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13443",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-07T18:00:00+09:00"
-    ]
-   ],
-   "venue": "MZW 무작위 (서울특별시 중구 퇴계로41길 39)",
-   "limit": 4,
-   "views": 27,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-03T18:29:10.163290+09:00"
-  },
   "ticketlink:66719": {
    "id": "66719",
    "title": "키즈 플레이 랜드(군산) 티켓오픈 안내",
@@ -6761,28 +6743,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-04T18:41:21.127906+09:00"
-  },
-  "melon:13448": {
-   "id": "13448",
-   "title": "세대공감 · 연말 대통합 스페셜 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13448",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-07T18:00:00+09:00"
-    ]
-   ],
-   "venue": "우무지(서울시 마포구 독막로 8길 7, 지하 1층)",
-   "limit": 4,
-   "views": 59,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T19:45:40.382323+09:00"
   },
   "melon:13449": {
    "id": "13449",
@@ -13061,6 +13021,144 @@
     "콘서트"
    ],
    "found": "2026-12-14T15:53:26.705754+09:00"
+  },
+  "interpark:26017796": {
+   "id": "26017796",
+   "title": "연극 〈백만보다 너 하나〉 - 청춘로맨틱코미디（대전） 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017796",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-16T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-14T18:24:27.950243+09:00"
+  },
+  "interpark:26017797": {
+   "id": "26017797",
+   "title": "막스 리히터 × 율리아 마르 〈슬립: 극장에서의 하룻밤〉 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017797",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-05T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-14T18:24:28.650771+09:00"
+  },
+  "interpark:26017799": {
+   "id": "26017799",
+   "title": "2027 Let It Go - 〈겨울이야기〉 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017799",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-14T18:24:29.351302+09:00"
+  },
+  "interpark:26017800": {
+   "id": "26017800",
+   "title": "선율 피아노 리사이틀 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017800",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-14T18:24:30.051965+09:00"
+  },
+  "melon:13498": {
+   "id": "13498",
+   "title": "Rolling Quartz × ChRocktikal 〈ONE LOUD NEW YEAR〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13498",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-16T18:00:00+09:00"
+    ]
+   ],
+   "venue": "KT&G 상상마당 라이브홀",
+   "limit": null,
+   "views": 55,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-14T18:24:31.801559+09:00"
+  },
+  "melon:13499": {
+   "id": "13499",
+   "title": "KOLLECTIVE, SEOUL 2027 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13499",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T20:00:00+09:00"
+    ]
+   ],
+   "venue": "올림픽공원 올림픽홀",
+   "limit": 4,
+   "views": 558,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "대형 공연장"
+   ],
+   "found": "2026-12-14T18:24:32.705126+09:00"
   }
  },
  "rescan_v2": true
