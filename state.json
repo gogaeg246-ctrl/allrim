@@ -761,7 +761,17 @@
   "interpark:26017775",
   "interpark:26017776",
   "interpark:26017777",
-  "interpark:26017778"
+  "interpark:26017778",
+  "interpark:26017779",
+  "interpark:26017780",
+  "interpark:26017782",
+  "interpark:26017785",
+  "interpark:26017786",
+  "interpark:26017788",
+  "interpark:26017792",
+  "melon:13495",
+  "melon:13497",
+  "melon:13496"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1106,9 +1116,9 @@
   }
  },
  "last_summary": "2026-12-14",
- "updated": "2026-12-14T13:38:38.213599+09:00",
+ "updated": "2026-12-14T15:53:26.705799+09:00",
  "threshold": 6,
- "nol_last_id": 26017778,
+ "nol_last_id": 26017793,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -4803,28 +4813,6 @@
    ],
    "found": "2026-12-02T15:59:30.362110+09:00"
   },
-  "interpark:26017419": {
-   "id": "26017419",
-   "title": "호두까기 인형 - 인제 무용 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017419",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-07T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-02T15:59:33.164419+09:00"
-  },
   "melon:13435": {
    "id": "13435",
    "title": "TONE STUDIO LIVE 〈우수현〉 티켓 오픈 안내",
@@ -5751,30 +5739,6 @@
    ],
    "found": "2026-12-03T18:29:11.050847+09:00"
   },
-  "yes24:18913": {
-   "id": "18913",
-   "title": "D-4 2026.12.07(월) 14:00 2027 우리들의 발라드2 전국투어 콘서트 - 서울 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18913&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-07T14:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-03T18:29:13.152150+09:00"
-  },
   "yes24:18925": {
    "id": "18925",
    "title": "D-4 2026.12.07(월) 20:00 2027 KAI B-day PARTY [곰일파티 2] 티켓오픈안내 단독 선예매",
@@ -5798,28 +5762,6 @@
     "선예매"
    ],
    "found": "2026-12-03T18:29:13.852608+09:00"
-  },
-  "interpark:26017478": {
-   "id": "26017478",
-   "title": "［청소년극 단막극 연작］동물X사람X공룡 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017478",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-07T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-03T20:51:01.680013+09:00"
   },
   "interpark:26017479": {
    "id": "26017479",
@@ -12887,6 +12829,238 @@
     "1인 2매"
    ],
    "found": "2026-12-14T13:38:38.213547+09:00"
+  },
+  "interpark:26017779": {
+   "id": "26017779",
+   "title": "뮤지컬 〈두 도시 이야기〉 - 인천 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017779",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-14T15:53:18.887697+09:00"
+  },
+  "interpark:26017780": {
+   "id": "26017780",
+   "title": "오퍼커션 앙상블 10주년 기념 연주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017780",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-16T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-14T15:53:19.588319+09:00"
+  },
+  "interpark:26017782": {
+   "id": "26017782",
+   "title": "뮤지컬 〈오셀로와 이아고〉 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017782",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T11:00:00+09:00"
+    ]
+   ],
+   "venue": "NOL 씨어터 대학로 우리투자증권홀",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-14T15:53:20.289137+09:00"
+  },
+  "interpark:26017785": {
+   "id": "26017785",
+   "title": "뮤지컬 〈이상한 나라의 앨리스 : 완다랜드〉 - 제천 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017785",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-14T15:53:20.989815+09:00"
+  },
+  "interpark:26017786": {
+   "id": "26017786",
+   "title": "〈All That Show〉 - 제천 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017786",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-14T15:53:21.690473+09:00"
+  },
+  "interpark:26017788": {
+   "id": "26017788",
+   "title": "코믹 SF 스릴러 〈그곳에 있었다〉 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017788",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-14T15:53:22.391073+09:00"
+  },
+  "interpark:26017792": {
+   "id": "26017792",
+   "title": "인천시립교향악단 제459회 정기연주회 〈라흐마니노프와 차이콥스키〉 - 인천 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017792",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-14T15:53:23.091778+09:00"
+  },
+  "melon:13495": {
+   "id": "13495",
+   "title": "대학로 코믹 연극 〈오백에 삼십〉 1월 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13495",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-14T10:00:00+09:00"
+    ]
+   ],
+   "venue": "JTN아트홀 3관 4층",
+   "limit": null,
+   "views": 171,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-14T15:53:24.877771+09:00"
+  },
+  "melon:13497": {
+   "id": "13497",
+   "title": "우마무스메 프리티 더비 7th EVENT WORLD TOUR “THE STAGE” in SEOUL 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13497",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T17:00:00+09:00"
+    ]
+   ],
+   "venue": "고려대학교 화정체육관",
+   "limit": null,
+   "views": 519,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-14T15:53:25.801093+09:00"
+  },
+  "melon:13496": {
+   "id": "13496",
+   "title": "HANBIN KIM 5th Solo Concert ‘Take Five’ : 롤링 32주년 기념공연 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13496",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T20:00:00+09:00"
+    ]
+   ],
+   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
+   "limit": null,
+   "views": 106,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-14T15:53:26.705754+09:00"
   }
  },
  "rescan_v2": true
