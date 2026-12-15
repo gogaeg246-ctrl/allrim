@@ -799,7 +799,15 @@
   "interpark:26017825",
   "interpark:26017827",
   "melon:13504",
-  "melon:13503"
+  "melon:13503",
+  "interpark:26017828",
+  "interpark:26017829",
+  "interpark:26017832",
+  "interpark:26017833",
+  "interpark:26017834",
+  "interpark:26017835",
+  "interpark:26017836",
+  "interpark:26017837"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1106,9 +1114,9 @@
   }
  },
  "last_summary": "2026-12-15",
- "updated": "2026-12-15T14:06:48.261246+09:00",
+ "updated": "2026-12-15T16:07:37.183763+09:00",
  "threshold": 6,
- "nol_last_id": 26017827,
+ "nol_last_id": 26017837,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -1816,28 +1824,6 @@
     "팬미팅"
    ],
    "found": "2026-11-29T17:57:39.066207+09:00"
-  },
-  "interpark:26017217": {
-   "id": "26017217",
-   "title": "오페라 표해 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017217",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T16:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:41.869545+09:00"
   },
   "interpark:26017220": {
    "id": "26017220",
@@ -4969,28 +4955,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-03T15:53:03.563103+09:00"
-  },
-  "interpark:26017465": {
-   "id": "26017465",
-   "title": "2027 국립정동극장 〈철물이굿〉 무용 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017465",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-03T15:53:04.263388+09:00"
   },
   "melon:13441": {
    "id": "13441",
@@ -12822,6 +12786,196 @@
     "콘서트"
    ],
    "found": "2026-12-15T14:06:48.261200+09:00"
+  },
+  "interpark:26017828": {
+   "id": "26017828",
+   "title": "언더스코어스 첫 내한공연 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017828",
+   "source": "interpark",
+   "times": [
+    [
+     "선예매",
+     "2026-12-18T10:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-21T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 5,
+   "reasons": [
+    "선예매",
+    "콘서트"
+   ],
+   "found": "2026-12-15T16:07:32.279858+09:00"
+  },
+  "interpark:26017829": {
+   "id": "26017829",
+   "title": "지브리와 사랑에 빠지다 : 지브리 영화음악 콘서트 2027 - 천안 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017829",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-15T16:07:32.980432+09:00"
+  },
+  "interpark:26017832": {
+   "id": "26017832",
+   "title": "2026 방민아 첫 단독 팬미팅 〈민아 방〉 추가석 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017832",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T18:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "팬미팅"
+   ],
+   "found": "2026-12-15T16:07:33.680930+09:00"
+  },
+  "interpark:26017833": {
+   "id": "26017833",
+   "title": "살아가기에 알맞은 서식지 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017833",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "대학로예술극장 대극장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-15T16:07:34.381403+09:00"
+  },
+  "interpark:26017834": {
+   "id": "26017834",
+   "title": "［파이널콜］반쪼가리 자작 - 비지정석 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017834",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-15T16:07:35.081901+09:00"
+  },
+  "interpark:26017835": {
+   "id": "26017835",
+   "title": "고영주 첼로 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017835",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-15T16:07:35.782479+09:00"
+  },
+  "interpark:26017836": {
+   "id": "26017836",
+   "title": "뮤지컬 〈도둑맞은 책〉 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017836",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T14:00:00+09:00"
+    ]
+   ],
+   "venue": "링크더스토리(구. 세우아트센터 1관)",
+   "limit": 1,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "1인 1매",
+    "뮤지컬"
+   ],
+   "found": "2026-12-15T16:07:36.483218+09:00"
+  },
+  "interpark:26017837": {
+   "id": "26017837",
+   "title": "베스트셀러 어린이뮤지컬 〈콧구멍을 후비면〉 - 광명 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017837",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-15T16:07:37.183714+09:00"
   }
  },
  "rescan_v2": true
