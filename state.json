@@ -1120,7 +1120,7 @@
   }
  },
  "last_summary": "2026-12-15",
- "updated": "2026-12-15T18:31:00.689842+09:00",
+ "updated": "2026-12-15T20:07:32.937772+09:00",
  "threshold": 6,
  "nol_last_id": 26017845,
  "all": {
@@ -4200,54 +4200,6 @@
    ],
    "found": "2026-12-01T19:30:34.235354+09:00"
   },
-  "melon:13427": {
-   "id": "13427",
-   "title": "나타샤 단독 콘서트 ‘신년회’ : 롤링 32주년 기념공연 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13427",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T20:00:00+09:00"
-    ]
-   ],
-   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
-   "limit": null,
-   "views": 274,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-01T19:30:35.126019+09:00"
-  },
-  "melon:13432": {
-   "id": "13432",
-   "title": "TONE STUDIO LIVE 〈TheyNeverChange〉 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13432",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T20:00:00+09:00"
-    ]
-   ],
-   "venue": "톤스튜디오 서울",
-   "limit": null,
-   "views": 71,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-01T19:30:36.025766+09:00"
-  },
   "ticketlink:66696": {
    "id": "66696",
    "title": "[단독판매] 가족뮤지컬 완도 티켓오픈 안내",
@@ -4705,30 +4657,6 @@
     "단독판매"
    ],
    "found": "2026-12-03T10:45:46.272455+09:00"
-  },
-  "interpark:26017450": {
-   "id": "26017450",
-   "title": "크리스마스칸타타 2026 - 천안 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017450",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T20:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-03T13:23:38.619303+09:00"
   },
   "interpark:26017451": {
    "id": "26017451",
@@ -5353,30 +5281,6 @@
    "reasons": [],
    "found": "2026-12-04T11:48:26.841586+09:00"
   },
-  "yes24:18920": {
-   "id": "18920",
-   "title": "D-4 2026.12.08(화) 20:00 김용빈 전국투어 콘서트 ‘동행’ in 대전 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18920&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-04T11:48:28.242312+09:00"
-  },
   "interpark:26017501": {
    "id": "26017501",
    "title": "우피치미술관 특별전 공식 도슨트 전시/행사 일정 및 예매",
@@ -5929,30 +5833,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-04T19:45:41.299834+09:00"
-  },
-  "melon:13450": {
-   "id": "13450",
-   "title": "윤딴딴 Live Day 26년 겨울 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13450",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T20:00:00+09:00"
-    ]
-   ],
-   "venue": "책방 곱셈",
-   "limit": null,
-   "views": 70,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-04T21:57:45.256144+09:00"
   },
   "melon:13451": {
    "id": "13451",
@@ -6643,28 +6523,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-07T11:48:40.850766+09:00"
-  },
-  "melon:13453": {
-   "id": "13453",
-   "title": "2026 ROCK THE WEDDING : 연말파티 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13453",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T20:00:00+09:00"
-    ]
-   ],
-   "venue": "듈스튜디오",
-   "limit": null,
-   "views": 53,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-07T12:52:34.637638+09:00"
   },
   "interpark:26017553": {
    "id": "26017553",
