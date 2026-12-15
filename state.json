@@ -784,7 +784,9 @@
   "melon:13501",
   "interpark:26017805",
   "interpark:26017808",
-  "interpark:26017810"
+  "interpark:26017810",
+  "yes24:18984",
+  "yes24:18983"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1091,7 +1093,7 @@
   }
  },
  "last_summary": "2026-12-15",
- "updated": "2026-12-15T10:05:41.031132+09:00",
+ "updated": "2026-12-15T12:08:32.204758+09:00",
  "threshold": 6,
  "nol_last_id": 26017810,
  "all": {
@@ -4275,28 +4277,6 @@
    "reasons": [],
    "found": "2026-12-01T16:59:50.779139+09:00"
   },
-  "interpark:26017373": {
-   "id": "26017373",
-   "title": "백한올 피아노 독주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017373",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-01T19:30:26.224909+09:00"
-  },
   "melon:13426": {
    "id": "13426",
    "title": "뮤지컬 〈모차르트!〉 1차 티켓 오픈 안내",
@@ -4538,28 +4518,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-02T11:47:53.923982+09:00"
-  },
-  "interpark:26017399": {
-   "id": "26017399",
-   "title": "2026 숲뿌리그 FINAL 스포츠 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017399",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-02T11:47:56.025587+09:00"
   },
   "ticketlink:66697": {
    "id": "66697",
@@ -5758,28 +5716,6 @@
    ],
    "found": "2026-12-04T14:36:30.339622+09:00"
   },
-  "interpark:26017507": {
-   "id": "26017507",
-   "title": "2026 김현섭 작곡발표회 현섭하다 IV 무용 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017507",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T12:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T15:51:50.405907+09:00"
-  },
   "interpark:26017508": {
    "id": "26017508",
    "title": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 고양 콘서트 일정 및 예매",
@@ -6808,31 +6744,6 @@
    ],
    "found": "2026-12-07T10:50:17.088470+09:00"
   },
-  "yes24:18935": {
-   "id": "18935",
-   "title": "D-1 2026.12.08(화) 11:00 뮤지컬 [앨런튜링] 2차 티켓오픈 안내 선예매",
-   "url": "https://ticket.yes24.com/Notice#id=18935&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "선예매",
-     "2026-12-08T11:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 4,
-   "reasons": [
-    "선예매",
-    "뮤지컬"
-   ],
-   "found": "2026-12-07T10:50:17.788863+09:00"
-  },
   "yes24:18914": {
    "id": "18914",
    "title": "D-2 2026.12.09(수) 11:00 연극 〈오픈 더 도어〉 3차 티켓오픈 안내",
@@ -7810,28 +7721,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-08T11:47:29.458565+09:00"
-  },
-  "yes24:18947": {
-   "id": "18947",
-   "title": "Today 2026.12.08(화) 11:00 앵콜! 연극 〈꽃의 비밀〉 2차 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18947&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T11:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-08T12:49:44.853240+09:00"
   },
   "yes24:18941": {
    "id": "18941",
@@ -12794,6 +12683,54 @@
     "뮤지컬"
    ],
    "found": "2026-12-15T10:05:39.700088+09:00"
+  },
+  "yes24:18984": {
+   "id": "18984",
+   "title": "D-1 2026.12.16(수) 14:00 [성남] 안성훈 & 진해성 콘서트 〈투맨쇼〉 티켓 오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18984&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-16T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-15T12:08:31.504315+09:00"
+  },
+  "yes24:18983": {
+   "id": "18983",
+   "title": "D-2 2026.12.17(목) 14:00 식스 더 뮤지컬(SIX THE MUSICAL) 3차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18983&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-15T12:08:32.204708+09:00"
   }
  },
  "rescan_v2": true
