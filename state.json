@@ -782,7 +782,9 @@
   "interpark:26017803",
   "interpark:26017804",
   "melon:13501",
-  "interpark:26017805"
+  "interpark:26017805",
+  "interpark:26017808",
+  "interpark:26017810"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -953,44 +955,6 @@
    ],
    "found": "2026-11-29T18:23:06.924972+09:00"
   },
-  "interpark:26017099": {
-   "id": "26017099",
-   "title": "iKON FAN CONCERT in SEOUL -FOUREVER HOMECOMING- 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017099",
-   "source": "interpark",
-   "times": [
-    [
-     "선예매",
-     "2026-12-01T12:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-02T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-07T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "세종대학교 대양홀",
-   "limit": 1,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 7,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "콘서트"
-   ],
-   "found": "2026-11-29T18:20:29.333825+09:00"
-  },
   "melon:13349": {
    "id": "13349",
    "title": "2026 ByeonWooSeok Asia Fanmeeting Tour 〈The Secret Library〉 Encore in Seoul 티켓 오픈 안내",
@@ -1126,10 +1090,10 @@
    "found": "2026-12-01T19:30:34.235354+09:00"
   }
  },
- "last_summary": "2026-12-14",
- "updated": "2026-12-15T08:57:38.238651+09:00",
+ "last_summary": "2026-12-15",
+ "updated": "2026-12-15T10:05:41.031132+09:00",
  "threshold": 6,
- "nol_last_id": 26017807,
+ "nol_last_id": 26017810,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -2327,44 +2291,6 @@
     "뮤지컬"
    ],
    "found": "2026-11-29T18:20:27.931737+09:00"
-  },
-  "interpark:26017099": {
-   "id": "26017099",
-   "title": "iKON FAN CONCERT in SEOUL -FOUREVER HOMECOMING- 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017099",
-   "source": "interpark",
-   "times": [
-    [
-     "선예매",
-     "2026-12-01T12:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-02T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-07T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "세종대학교 대양홀",
-   "limit": 1,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 7,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "콘서트"
-   ],
-   "found": "2026-11-29T18:20:29.333825+09:00"
   },
   "interpark:26017106": {
    "id": "26017106",
@@ -4058,30 +3984,6 @@
    "reasons": [],
    "found": "2026-12-01T09:55:44.576831+09:00"
   },
-  "interpark:26017329": {
-   "id": "26017329",
-   "title": "계룡시와 육군군악의장대대가 함꼐하는 2026 송년 힐링 콘서트 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017329",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-01T09:55:45.978090+09:00"
-  },
   "interpark:26017330": {
    "id": "26017330",
    "title": "태백문화예술회관 2026년 송년 콘서트 콘서트 일정 및 예매",
@@ -4659,28 +4561,6 @@
    "reasons": [],
    "found": "2026-12-02T11:47:56.025587+09:00"
   },
-  "interpark:26017403": {
-   "id": "26017403",
-   "title": "연극 〈번호표〉 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017403",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-02T11:47:57.426826+09:00"
-  },
   "ticketlink:66697": {
    "id": "66697",
    "title": "[단독판매] 2027 소통왕 말자쑈! - 서울 티켓오픈 안내",
@@ -4820,28 +4700,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-02T15:59:38.808637+09:00"
-  },
-  "interpark:26017426": {
-   "id": "26017426",
-   "title": "익스트림 피아노 스테이지 (EXPIS) - Intro Stage (이보라, 이고은) 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017426",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-02T18:26:06.299191+09:00"
   },
   "interpark:26017427": {
    "id": "26017427",
@@ -5040,52 +4898,6 @@
     "단독판매"
    ],
    "found": "2026-12-03T10:45:46.272455+09:00"
-  },
-  "interpark:26017446": {
-   "id": "26017446",
-   "title": "상상이 현실이 되는 순간, 「환상극장」마술쇼 - 성남 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017446",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "성남아트리움 대극장",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-03T13:23:36.517501+09:00"
-  },
-  "interpark:26017447": {
-   "id": "26017447",
-   "title": "허지윤 바이올린 독주회 - 천안 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017447",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-03T13:23:37.218087+09:00"
   },
   "interpark:26017449": {
    "id": "26017449",
@@ -5494,52 +5306,6 @@
    ],
    "found": "2026-12-03T18:29:04.236908+09:00"
   },
-  "interpark:26017471": {
-   "id": "26017471",
-   "title": "2027년 어린이서커스쇼 - 거제 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017471",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-03T18:29:04.937489+09:00"
-  },
-  "interpark:26017472": {
-   "id": "26017472",
-   "title": "고색창연, 강화: 시간을 걷다 - 인천 무용 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017472",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-03T18:29:05.638080+09:00"
-  },
   "interpark:26017473": {
    "id": "26017473",
    "title": "뮤지컬 최고다 호기심딱지 시즌4〈우리 몸은 우리가 지킨다!〉 - 순천 뮤지컬 일정 및 예매",
@@ -5585,28 +5351,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-03T18:29:07.039349+09:00"
-  },
-  "interpark:26017475": {
-   "id": "26017475",
-   "title": "FOUR HANDS RECITAL - 부산 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017475",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-03T18:29:07.739941+09:00"
   },
   "interpark:26017476": {
    "id": "26017476",
@@ -5656,30 +5400,6 @@
    ],
    "found": "2026-12-03T18:29:11.050847+09:00"
   },
-  "interpark:26017479": {
-   "id": "26017479",
-   "title": "마술사제이티의과학실험실 - 대구 뮤지컬 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017479",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-03T20:51:02.380586+09:00"
-  },
   "interpark:26017480": {
    "id": "26017480",
    "title": "［국내초연］ 칼다라 오라토리오〈막달레나〉 클래식 일정 및 예매",
@@ -5727,74 +5447,6 @@
     "팬미팅"
    ],
    "found": "2026-12-04T09:11:58.590613+09:00"
-  },
-  "interpark:26017483": {
-   "id": "26017483",
-   "title": "동망 뮤지컬 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017483",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "더씨어터",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-04T09:11:59.291221+09:00"
-  },
-  "interpark:26017485": {
-   "id": "26017485",
-   "title": "후 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017485",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T11:48:17.619979+09:00"
-  },
-  "interpark:26017486": {
-   "id": "26017486",
-   "title": "연극 슬기로운신혼생활 - 창원 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017486",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T11:48:18.320789+09:00"
   },
   "interpark:26017489": {
    "id": "26017489",
@@ -5867,28 +5519,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-04T11:48:20.423077+09:00"
-  },
-  "interpark:26017493": {
-   "id": "26017493",
-   "title": "전자신문과 함께하는 크리스마스 디너콘서트 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017493",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리버사이드호텔",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T11:48:21.123850+09:00"
   },
   "interpark:26017494": {
    "id": "26017494",
@@ -6032,30 +5662,6 @@
    ],
    "found": "2026-12-04T11:48:28.242312+09:00"
   },
-  "interpark:26017500": {
-   "id": "26017500",
-   "title": "［안동］ 가족뮤지컬 〈로보카폴리 - 브룸스타운의 에너지를 지켜라!〉 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017500",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T10:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-04T14:36:24.681539+09:00"
-  },
   "interpark:26017501": {
    "id": "26017501",
    "title": "우피치미술관 특별전 공식 도슨트 전시/행사 일정 및 예매",
@@ -6103,30 +5709,6 @@
     "콘서트"
    ],
    "found": "2026-12-04T14:36:26.083209+09:00"
-  },
-  "interpark:26017506": {
-   "id": "26017506",
-   "title": "마술사제이티의과학실험실-부산 뮤지컬 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017506",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T09:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-04T14:36:26.783904+09:00"
   },
   "melon:13446": {
    "id": "13446",
@@ -13164,6 +12746,54 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-15T00:22:50.832941+09:00"
+  },
+  "interpark:26017808": {
+   "id": "26017808",
+   "title": "클라리넷 김민조 독주회 - 목포 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017808",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-15T10:05:38.999444+09:00"
+  },
+  "interpark:26017810": {
+   "id": "26017810",
+   "title": "뮤지컬 〈두 도시 이야기〉 - 부산 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017810",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T17:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-15T10:05:39.700088+09:00"
   }
  },
  "rescan_v2": true
