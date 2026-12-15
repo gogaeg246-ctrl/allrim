@@ -807,7 +807,13 @@
   "interpark:26017834",
   "interpark:26017835",
   "interpark:26017836",
-  "interpark:26017837"
+  "interpark:26017837",
+  "interpark:26017838",
+  "interpark:26017839",
+  "interpark:26017840",
+  "interpark:26017843",
+  "interpark:26017844",
+  "interpark:26017845"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1114,9 +1120,9 @@
   }
  },
  "last_summary": "2026-12-15",
- "updated": "2026-12-15T16:07:37.183763+09:00",
+ "updated": "2026-12-15T18:31:00.689842+09:00",
  "threshold": 6,
- "nol_last_id": 26017837,
+ "nol_last_id": 26017845,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -12976,6 +12982,144 @@
     "제외 키워드"
    ],
    "found": "2026-12-15T16:07:37.183714+09:00"
+  },
+  "interpark:26017838": {
+   "id": "26017838",
+   "title": "춤추는 발레 FESTA 〈백조의호수〉＆〈호두까기인형〉 - 2027 수원 OPEN 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017838",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T12:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-15T18:30:57.186451+09:00"
+  },
+  "interpark:26017839": {
+   "id": "26017839",
+   "title": "짐 아비뇽 특별展 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017839",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-15T18:30:57.887160+09:00"
+  },
+  "interpark:26017840": {
+   "id": "26017840",
+   "title": "처음만나는클래식 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017840",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 1,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 1매"
+   ],
+   "found": "2026-12-15T18:30:58.587908+09:00"
+  },
+  "interpark:26017843": {
+   "id": "26017843",
+   "title": "인천시립교향악단 제452회 정기연주회 〈인천시향의 말러〉 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017843",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-15T18:30:59.288606+09:00"
+  },
+  "interpark:26017844": {
+   "id": "26017844",
+   "title": "［전관객참여형마술］ 45만 유튜브 진심을 전하는 마술사 〈마술학교〉 - 충남 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017844",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-15T18:30:59.989169+09:00"
+  },
+  "interpark:26017845": {
+   "id": "26017845",
+   "title": "낭만주의 거장 〈말러(부활) ＆ 라흐마니노프〉 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017845",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T16:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-15T18:31:00.689790+09:00"
   }
  },
  "rescan_v2": true
