@@ -839,7 +839,11 @@
   "ticketlink:66817",
   "ticketlink:66818",
   "ticketlink:66819",
-  "ticketlink:66820"
+  "ticketlink:66820",
+  "interpark:26017863",
+  "interpark:26017864",
+  "melon:13510",
+  "melon:13511"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1115,9 +1119,9 @@
   }
  },
  "last_summary": "2026-12-16",
- "updated": "2026-12-16T11:30:40.886338+09:00",
+ "updated": "2026-12-16T12:07:15.042731+09:00",
  "threshold": 6,
- "nol_last_id": 26017862,
+ "nol_last_id": 26017864,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5108,30 +5112,6 @@
     "콘서트"
    ],
    "found": "2026-12-04T15:51:51.106591+09:00"
-  },
-  "interpark:26017509": {
-   "id": "26017509",
-   "title": "12월의 작은 기적 ‘모두의 놀이터’ 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017509",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T12:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-04T15:51:51.807114+09:00"
   },
   "ticketlink:66722": {
    "id": "66722",
@@ -12920,6 +12900,101 @@
     "단독판매"
    ],
    "found": "2026-12-16T11:30:40.886319+09:00"
+  },
+  "interpark:26017863": {
+   "id": "26017863",
+   "title": "블루스퀘어 우리은행홀 자막안경 사전 예약 〈오페라의 유령〉 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017863",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-16T12:07:11.969031+09:00"
+  },
+  "interpark:26017864": {
+   "id": "26017864",
+   "title": "대전시립교향악단 디스커버리 시리즈 1 ‘당신의 신청곡을 들려드립니다’ - 대전 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017864",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-16T12:07:12.669564+09:00"
+  },
+  "melon:13510": {
+   "id": "13510",
+   "title": "제19회 서울재즈페스티벌 2027 블라인드 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13510",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T12:00:00+09:00"
+    ]
+   ],
+   "venue": "올림픽공원(88잔디마당, KSPO DOME, 티켓링크 라이브 아레나, 88호수수변무대)",
+   "limit": null,
+   "views": 21,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "대형 공연장"
+   ],
+   "found": "2026-12-16T12:07:14.182193+09:00"
+  },
+  "melon:13511": {
+   "id": "13511",
+   "title": "Bite Us! : 롤링32주년 기념공연 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13511",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T20:00:00+09:00"
+    ]
+   ],
+   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-16T12:07:15.042692+09:00"
   }
  },
  "rescan_v2": true
