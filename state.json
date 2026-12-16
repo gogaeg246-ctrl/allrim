@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66814,
+ "ticketlink_last_id": 66820,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -832,7 +832,14 @@
   "yes24:18982",
   "yes24:18981",
   "yes24:18992",
-  "yes24:18993"
+  "yes24:18993",
+  "interpark:26017861",
+  "interpark:26017862",
+  "ticketlink:66816",
+  "ticketlink:66817",
+  "ticketlink:66818",
+  "ticketlink:66819",
+  "ticketlink:66820"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1064,36 +1071,6 @@
    ],
    "found": "2026-12-01T04:55:09.515143+09:00"
   },
-  "melon:13426": {
-   "id": "13426",
-   "title": "뮤지컬 〈모차르트!〉 1차 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13426",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-09T11:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": 1,
-   "views": 549,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 6,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "뮤지컬"
-   ],
-   "found": "2026-12-01T19:30:34.235354+09:00"
-  },
   "melon:13505": {
    "id": "13505",
    "title": "2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN SEOUL 티켓 오픈 안내",
@@ -1138,9 +1115,9 @@
   }
  },
  "last_summary": "2026-12-16",
- "updated": "2026-12-16T10:55:33.233954+09:00",
+ "updated": "2026-12-16T11:30:40.886338+09:00",
  "threshold": 6,
- "nol_last_id": 26017859,
+ "nol_last_id": 26017862,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -4121,36 +4098,6 @@
    "reasons": [],
    "found": "2026-12-01T16:59:50.779139+09:00"
   },
-  "melon:13426": {
-   "id": "13426",
-   "title": "뮤지컬 〈모차르트!〉 1차 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13426",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-09T11:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": 1,
-   "views": 549,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 6,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "뮤지컬"
-   ],
-   "found": "2026-12-01T19:30:34.235354+09:00"
-  },
   "ticketlink:66696": {
    "id": "66696",
    "title": "[단독판매] 가족뮤지컬 완도 티켓오픈 안내",
@@ -4630,30 +4577,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-03T13:23:40.020548+09:00"
-  },
-  "interpark:26017459": {
-   "id": "26017459",
-   "title": "2026 충남도청 문예회관 기획공연 - 정글라이프 - 예산 뮤지컬 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017459",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-03T13:23:40.721131+09:00"
   },
   "melon:13440": {
    "id": "13440",
@@ -5960,28 +5883,6 @@
    ],
    "found": "2026-12-07T10:50:17.088470+09:00"
   },
-  "yes24:18914": {
-   "id": "18914",
-   "title": "D-2 2026.12.09(수) 11:00 연극 〈오픈 더 도어〉 3차 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18914&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T11:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-07T10:50:18.489293+09:00"
-  },
   "yes24:18940": {
    "id": "18940",
    "title": "D-2 2026.12.09(수) 14:00 [부산] 2027 손태진 전국투어 콘서트 ‘Bon Voyage’ 티켓오픈 안내",
@@ -6141,28 +6042,6 @@
     "팬미팅"
    ],
    "found": "2026-12-07T14:00:19.862854+09:00"
-  },
-  "interpark:26017556": {
-   "id": "26017556",
-   "title": "김정훈 바이올린 독주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017556",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-07T15:03:15.254914+09:00"
   },
   "interpark:26017558": {
    "id": "26017558",
@@ -12906,6 +12785,141 @@
     "뮤지컬"
    ],
    "found": "2026-12-16T10:55:33.233908+09:00"
+  },
+  "interpark:26017861": {
+   "id": "26017861",
+   "title": "사라지는 것들 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017861",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-16T11:30:35.651732+09:00"
+  },
+  "interpark:26017862": {
+   "id": "26017862",
+   "title": "백야 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017862",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T11:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-16T11:30:36.352081+09:00"
+  },
+  "ticketlink:66816": {
+   "id": "66816",
+   "title": "바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! - 오산​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66816",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "오산문화예술회관 대공연장",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-16T11:30:37.258017+09:00"
+  },
+  "ticketlink:66817": {
+   "id": "66817",
+   "title": "바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! - 원주​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66817",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "치악예술관",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-16T11:30:38.162850+09:00"
+  },
+  "ticketlink:66818": {
+   "id": "66818",
+   "title": "[단독판매] 최백호 : 에필로그 (경주)​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66818",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-16T11:30:39.068757+09:00"
+  },
+  "ticketlink:66819": {
+   "id": "66819",
+   "title": "[단독판매] 최백호 : 에필로그 (거제)​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66819",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-16T11:30:39.980675+09:00"
+  },
+  "ticketlink:66820": {
+   "id": "66820",
+   "title": "[단독판매] 최백호 : 에필로그 (당진)​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66820",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-16T11:30:40.886319+09:00"
   }
  },
  "rescan_v2": true
