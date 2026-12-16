@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66812,
+ "ticketlink_last_id": 66814,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -824,7 +824,15 @@
   "interpark:26017852",
   "interpark:26017854",
   "melon:13508",
-  "ticketlink:66812"
+  "ticketlink:66812",
+  "interpark:26017855",
+  "interpark:26017859",
+  "ticketlink:66813",
+  "ticketlink:66814",
+  "yes24:18982",
+  "yes24:18981",
+  "yes24:18992",
+  "yes24:18993"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -995,49 +1003,6 @@
    ],
    "found": "2026-11-29T18:23:06.924972+09:00"
   },
-  "melon:13349": {
-   "id": "13349",
-   "title": "2026 ByeonWooSeok Asia Fanmeeting Tour 〈The Secret Library〉 Encore in Seoul 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13349",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-12-01T12:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-07T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T10:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-09T10:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": 1,
-   "views": 282162,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 9,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "팬미팅",
-    "조회 282,162"
-   ],
-   "found": "2026-11-29T18:22:12.332660+09:00"
-  },
   "melon:13340": {
    "id": "13340",
    "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE 티켓 오픈 안내",
@@ -1173,9 +1138,9 @@
   }
  },
  "last_summary": "2026-12-16",
- "updated": "2026-12-16T09:59:16.264488+09:00",
+ "updated": "2026-12-16T10:55:33.233954+09:00",
  "threshold": 6,
- "nol_last_id": 26017854,
+ "nol_last_id": 26017859,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -2372,49 +2337,6 @@
     "1인 1매"
    ],
    "found": "2026-11-29T18:20:34.940072+09:00"
-  },
-  "melon:13349": {
-   "id": "13349",
-   "title": "2026 ByeonWooSeok Asia Fanmeeting Tour 〈The Secret Library〉 Encore in Seoul 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13349",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-12-01T12:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-07T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T10:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-09T10:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": 1,
-   "views": 282162,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 9,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "팬미팅",
-    "조회 282,162"
-   ],
-   "found": "2026-11-29T18:22:12.332660+09:00"
   },
   "melon:13340": {
    "id": "13340",
@@ -5168,30 +5090,6 @@
    "reasons": [],
    "found": "2026-12-04T11:48:26.841586+09:00"
   },
-  "interpark:26017501": {
-   "id": "26017501",
-   "title": "우피치미술관 특별전 공식 도슨트 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017501",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-04T14:36:25.382343+09:00"
-  },
   "interpark:26017504": {
    "id": "26017504",
    "title": "상상이 현실이 되는 순간, 「환상극장」마술쇼 - 서울 콘서트 일정 및 예매",
@@ -5496,28 +5394,6 @@
     "콘서트"
    ],
    "found": "2026-12-04T18:41:14.821781+09:00"
-  },
-  "interpark:26017521": {
-   "id": "26017521",
-   "title": "김혜지 바이올린 독주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017521",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T18:41:17.624113+09:00"
   },
   "interpark:26017523": {
    "id": "26017523",
@@ -5923,28 +5799,6 @@
    "reasons": [],
    "found": "2026-12-07T10:50:11.260847+09:00"
   },
-  "interpark:26017541": {
-   "id": "26017541",
-   "title": "긴 제목의 연극 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017541",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-07T10:50:11.961704+09:00"
-  },
   "interpark:26017542": {
    "id": "26017542",
    "title": "만원의행복 (2027년 겨울특선 명작 가족뮤지컬) 미녀와야수 - 경남 진주 아동/가족 일정 및 예매",
@@ -6151,30 +6005,6 @@
     "콘서트"
    ],
    "found": "2026-12-07T10:50:19.189694+09:00"
-  },
-  "interpark:26017552": {
-   "id": "26017552",
-   "title": "용산문화재단 출범기념 뮤지컬 〈크리스마스 캐롤〉 비지정 특가 뮤지컬 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017552",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-07T11:48:37.411890+09:00"
   },
   "ticketlink:66730": {
    "id": "66730",
@@ -12893,6 +12723,189 @@
     "뮤지컬"
    ],
    "found": "2026-12-16T09:59:16.264442+09:00"
+  },
+  "interpark:26017855": {
+   "id": "26017855",
+   "title": "바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! - 원주 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017855",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T10:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-16T10:55:27.914586+09:00"
+  },
+  "interpark:26017859": {
+   "id": "26017859",
+   "title": "바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! - 오산 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017859",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T10:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-16T10:55:28.615177+09:00"
+  },
+  "ticketlink:66813": {
+   "id": "66813",
+   "title": "뮤지컬 - 인천 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66813",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-16T10:55:29.524918+09:00"
+  },
+  "ticketlink:66814": {
+   "id": "66814",
+   "title": "[단독판매] 이국주 스탠드업 코미디쇼 〈잔치국주〉 - 서울 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66814",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-16T10:55:30.432263+09:00"
+  },
+  "yes24:18982": {
+   "id": "18982",
+   "title": "Today 2026.12.16(수) 20:00 2027 LEE CHAEYEON 1ST CONCERT 〈LEVITATE〉 티켓 오픈 안내 단독 선예매",
+   "url": "https://ticket.yes24.com/Notice#id=18982&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "선예매",
+     "2026-12-16T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 5,
+   "reasons": [
+    "선예매",
+    "콘서트"
+   ],
+   "found": "2026-12-16T10:55:31.132698+09:00"
+  },
+  "yes24:18981": {
+   "id": "18981",
+   "title": "D-1 2026.12.17(목) 19:00 2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 고양 티켓 오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18981&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T19:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-16T10:55:31.833124+09:00"
+  },
+  "yes24:18992": {
+   "id": "18992",
+   "title": "D-2 2026.12.18(금) 13:00 뮤지컬 [아가사 AGATHA] 3차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18992&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T13:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-16T10:55:32.533495+09:00"
+  },
+  "yes24:18993": {
+   "id": "18993",
+   "title": "D-2 2026.12.18(금) 15:00 뮤지컬 [앨런튜링] 혜공 전관 - 그래이공 DAY 티켓오픈 안내 단독",
+   "url": "https://ticket.yes24.com/Notice#id=18993&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T15:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-16T10:55:33.233908+09:00"
   }
  },
  "rescan_v2": true
