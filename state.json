@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66822,
+ "ticketlink_last_id": 66826,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -847,7 +847,13 @@
   "melon:13512",
   "melon:9974",
   "ticketlink:66821",
-  "ticketlink:66822"
+  "ticketlink:66822",
+  "interpark:26017867",
+  "interpark:26017868",
+  "ticketlink:66823",
+  "ticketlink:66824",
+  "ticketlink:66825",
+  "ticketlink:66826"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1123,9 +1129,9 @@
   }
  },
  "last_summary": "2026-12-16",
- "updated": "2026-12-16T14:05:33.988906+09:00",
+ "updated": "2026-12-16T15:03:53.112052+09:00",
  "threshold": 6,
- "nol_last_id": 26017865,
+ "nol_last_id": 26017873,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -12985,6 +12991,125 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-16T14:05:33.988858+09:00"
+  },
+  "interpark:26017867": {
+   "id": "26017867",
+   "title": "2027 연극 미안해아빠 (울산) 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017867",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-16T15:03:48.749780+09:00"
+  },
+  "interpark:26017868": {
+   "id": "26017868",
+   "title": "연극 〈사랑해 엄마〉 - 구미 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017868",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-16T15:03:49.450333+09:00"
+  },
+  "ticketlink:66823": {
+   "id": "66823",
+   "title": "[단독판매] 양인모의 베토벤 바이올린 소나타 - 경주​​ 티켓오픈 안",
+   "url": "https://www.ticketlink.co.kr/help/notice/66823",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-16T15:03:50.360790+09:00"
+  },
+  "ticketlink:66824": {
+   "id": "66824",
+   "title": "연극 미안해아빠-울산 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66824",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "울산 문화예술회관 대공연장",
+   "limit": null,
+   "views": 16,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-16T15:03:51.283778+09:00"
+  },
+  "ticketlink:66825": {
+   "id": "66825",
+   "title": "[단독판매] 2027 2Z(투지) 10th EP [Being]앨범 발매 기념 콘서트 [환복]​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66825",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-16T15:03:52.200563+09:00"
+  },
+  "ticketlink:66826": {
+   "id": "66826",
+   "title": "연극 미안해아빠-대전 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66826",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "대전예술의전당 아트홀",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-16T15:03:53.112004+09:00"
   }
  },
  "rescan_v2": true
