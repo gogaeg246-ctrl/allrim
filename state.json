@@ -1138,7 +1138,7 @@
   }
  },
  "last_summary": "2026-12-16",
- "updated": "2026-12-16T19:36:57.289563+09:00",
+ "updated": "2026-12-16T20:32:31.501015+09:00",
  "threshold": 6,
  "nol_last_id": 26017883,
  "all": {
@@ -4990,30 +4990,6 @@
    ],
    "found": "2026-12-04T14:36:26.083209+09:00"
   },
-  "melon:13446": {
-   "id": "13446",
-   "title": "숲세권 라이브 : 임영민 단독 공연 〈Holly〉 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13446",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": 31,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-04T14:36:29.404562+09:00"
-  },
   "melon:13447": {
    "id": "13447",
    "title": "뮤지컬 〈두 도시 이야기〉 4차 티켓 오픈 안내",
@@ -6162,54 +6138,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-07T18:49:34.604324+09:00"
-  },
-  "melon:13455": {
-   "id": "13455",
-   "title": "해서웨이 새해 단독공연 [Departure] : 부산 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13455",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T20:00:00+09:00"
-    ]
-   ],
-   "venue": "금사락",
-   "limit": null,
-   "views": 56,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-07T20:48:46.458972+09:00"
-  },
-  "melon:13457": {
-   "id": "13457",
-   "title": "Bump2Soul Live in Busan 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13457",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T20:00:00+09:00"
-    ]
-   ],
-   "venue": "KT&G 상상마당 부산 3층 라이브홀",
-   "limit": null,
-   "views": 65,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-07T20:48:47.339261+09:00"
   },
   "melon:13456": {
    "id": "13456",
