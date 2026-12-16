@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66827,
+ "ticketlink_last_id": 66828,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -863,7 +863,8 @@
   "interpark:26017882",
   "melon:13513",
   "melon:13514",
-  "melon:13515"
+  "melon:13515",
+  "ticketlink:66828"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1139,7 +1140,7 @@
   }
  },
  "last_summary": "2026-12-16",
- "updated": "2026-12-17T07:56:45.449614+09:00",
+ "updated": "2026-12-17T08:23:47.127982+09:00",
  "threshold": 6,
  "nol_last_id": 26017883,
  "all": {
@@ -13179,6 +13180,25 @@
     "콘서트"
    ],
    "found": "2026-12-16T21:33:00.314933+09:00"
+  },
+  "ticketlink:66828": {
+   "id": "66828",
+   "title": "뮤지컬 마지막 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66828",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-17T08:23:47.127936+09:00"
   }
  },
  "rescan_v2": true
