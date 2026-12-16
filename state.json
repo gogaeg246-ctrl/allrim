@@ -1138,9 +1138,9 @@
   }
  },
  "last_summary": "2026-12-16",
- "updated": "2026-12-16T17:41:58.026562+09:00",
+ "updated": "2026-12-16T18:43:10.815144+09:00",
  "threshold": 6,
- "nol_last_id": 26017882,
+ "nol_last_id": 26017883,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -3489,30 +3489,6 @@
    ],
    "found": "2026-11-30T11:50:29.316670+09:00"
   },
-  "melon:13415": {
-   "id": "13415",
-   "title": "IDOLiSH7 VISIBLIVE TOUR “4WARD JOURNEY” in SEOUL 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13415",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T18:00:00+09:00"
-    ]
-   ],
-   "venue": "고려대학교 화정체육관",
-   "limit": null,
-   "views": 1250,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-11-30T11:50:31.534632+09:00"
-  },
   "ticketlink:66672": {
    "id": "66672",
    "title": "[단독판매] 2027 VCT Pacific Kickoff Korea Qualifier 티켓오픈 안내",
@@ -4895,30 +4871,6 @@
     "1인 1매"
    ],
    "found": "2026-12-03T20:51:03.081184+09:00"
-  },
-  "interpark:26017482": {
-   "id": "26017482",
-   "title": "2027 CHA WOOMIN FANMEETING ［WRITTEN BY:TAKE 3］ 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017482",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T18:00:00+09:00"
-    ]
-   ],
-   "venue": "큐브컨벤션센터",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-12-04T09:11:58.590613+09:00"
   },
   "interpark:26017494": {
    "id": "26017494",
