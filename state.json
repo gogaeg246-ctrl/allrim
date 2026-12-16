@@ -862,7 +862,8 @@
   "interpark:26017881",
   "interpark:26017882",
   "melon:13513",
-  "melon:13514"
+  "melon:13514",
+  "melon:13515"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1138,7 +1139,7 @@
   }
  },
  "last_summary": "2026-12-16",
- "updated": "2026-12-16T20:32:31.501015+09:00",
+ "updated": "2026-12-16T21:33:00.314988+09:00",
  "threshold": 6,
  "nol_last_id": 26017883,
  "all": {
@@ -13154,6 +13155,30 @@
     "콘서트"
    ],
    "found": "2026-12-16T17:41:58.026518+09:00"
+  },
+  "melon:13515": {
+   "id": "13515",
+   "title": "2027 콘서트 〈닭고기아줌마〉 (성진우 다시 날다) 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13515",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T18:00:00+09:00"
+    ]
+   ],
+   "venue": "구름아래소극장",
+   "limit": null,
+   "views": 155,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-16T21:33:00.314933+09:00"
   }
  },
  "rescan_v2": true
