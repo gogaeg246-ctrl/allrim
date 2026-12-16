@@ -858,7 +858,11 @@
   "interpark:26017876",
   "interpark:26017877",
   "interpark:26017878",
-  "ticketlink:66827"
+  "ticketlink:66827",
+  "interpark:26017881",
+  "interpark:26017882",
+  "melon:13513",
+  "melon:13514"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1134,9 +1138,9 @@
   }
  },
  "last_summary": "2026-12-16",
- "updated": "2026-12-16T16:45:59.863771+09:00",
+ "updated": "2026-12-16T17:41:58.026562+09:00",
  "threshold": 6,
- "nol_last_id": 26017878,
+ "nol_last_id": 26017882,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -7898,30 +7902,6 @@
    "reasons": [],
    "found": "2026-12-09T16:04:28.907891+09:00"
   },
-  "melon:13466": {
-   "id": "13466",
-   "title": "[THE CHRISTMAS SHOW 2026] 크리스마스 스페셜 디너 콘서트 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13466",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-09T17:00:00+09:00"
-    ]
-   ],
-   "venue": "벨지움 재즈카페",
-   "limit": null,
-   "views": 144,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-09T16:04:30.447450+09:00"
-  },
   "melon:13465": {
    "id": "13465",
    "title": "먼데이프로젝트 시즌9 SHOUT OUT [ATO X 피싱걸스 X 화노] 티켓 오픈 안내",
@@ -13224,6 +13204,100 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-16T16:45:59.863725+09:00"
+  },
+  "interpark:26017881": {
+   "id": "26017881",
+   "title": "나, 이대로 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017881",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T12:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-16T17:41:54.705078+09:00"
+  },
+  "interpark:26017882": {
+   "id": "26017882",
+   "title": "강릉 처음처럼＆새로 브랜드체험관 (2월) 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017882",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-16T17:41:55.405917+09:00"
+  },
+  "melon:13513": {
+   "id": "13513",
+   "title": "워터밤 서울 2027 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13513",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T17:00:00+09:00"
+    ]
+   ],
+   "venue": "킨텍스 야외 글로벌 스테이지(킨텍스 제2전시장)",
+   "limit": null,
+   "views": 53,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "대형 공연장"
+   ],
+   "found": "2026-12-16T17:41:57.129394+09:00"
+  },
+  "melon:13514": {
+   "id": "13514",
+   "title": "광주 힙합 페스티벌 일반 예매 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13514",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T17:00:00+09:00"
+    ]
+   ],
+   "venue": "조선대학교 실내체육관",
+   "limit": null,
+   "views": 35,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-16T17:41:58.026518+09:00"
   }
  },
  "rescan_v2": true
