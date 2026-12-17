@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66839,
+ "ticketlink_last_id": 66841,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -891,7 +891,14 @@
   "interpark:26017898",
   "melon:13516",
   "ticketlink:66838",
-  "ticketlink:66839"
+  "ticketlink:66839",
+  "interpark:26017899",
+  "interpark:26017900",
+  "interpark:26017901",
+  "interpark:26017902",
+  "interpark:26017903",
+  "ticketlink:66840",
+  "ticketlink:66841"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1167,9 +1174,9 @@
   }
  },
  "last_summary": "2026-12-17",
- "updated": "2026-12-17T15:02:46.047932+09:00",
+ "updated": "2026-12-17T16:29:51.153974+09:00",
  "threshold": 6,
- "nol_last_id": 26017898,
+ "nol_last_id": 26017903,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -13007,6 +13014,160 @@
     "뮤지컬"
    ],
    "found": "2026-12-17T15:02:46.047876+09:00"
+  },
+  "interpark:26017899": {
+   "id": "26017899",
+   "title": "어린이 서커스 매직쇼 - 구리 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017899",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-17T16:29:46.602662+09:00"
+  },
+  "interpark:26017900": {
+   "id": "26017900",
+   "title": "이이남 〈재생중인 기억 ON REPEAT ; MEMORY〉 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017900",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-17T16:29:47.303201+09:00"
+  },
+  "interpark:26017901": {
+   "id": "26017901",
+   "title": "낭만의 절정, 차이코프스키＆라흐마니노프 - 인천 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017901",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-31T13:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-17T16:29:48.003808+09:00"
+  },
+  "interpark:26017902": {
+   "id": "26017902",
+   "title": "연극 〈빈 그릇〉 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017902",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-04T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-17T16:29:48.704570+09:00"
+  },
+  "interpark:26017903": {
+   "id": "26017903",
+   "title": "시네마 뮤직 콘서트 BOX OFFICE LIVE : 영화가 들리는 순간 2027 - 여수 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017903",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-17T16:29:49.405185+09:00"
+  },
+  "ticketlink:66840": {
+   "id": "66840",
+   "title": "[고양] 한글용사 아이야 라이브 VER. 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66840",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "고양 어울림누리 어울림극장",
+   "limit": null,
+   "views": 25,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-17T16:29:50.280784+09:00"
+  },
+  "ticketlink:66841": {
+   "id": "66841",
+   "title": "[단독판매] 2027 Awesome Stage [ SF9 ] 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66841",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-17T16:29:51.153923+09:00"
   }
  },
  "rescan_v2": true
