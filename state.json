@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66830,
+ "ticketlink_last_id": 66833,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -868,7 +868,13 @@
   "interpark:26017885",
   "interpark:26017888",
   "ticketlink:66829",
-  "ticketlink:66830"
+  "ticketlink:66830",
+  "interpark:26017889",
+  "interpark:26017890",
+  "interpark:26017891",
+  "ticketlink:66831",
+  "ticketlink:66832",
+  "ticketlink:66833"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1144,9 +1150,9 @@
   }
  },
  "last_summary": "2026-12-17",
- "updated": "2026-12-17T10:28:37.753132+09:00",
+ "updated": "2026-12-17T11:10:53.388677+09:00",
  "threshold": 6,
- "nol_last_id": 26017888,
+ "nol_last_id": 26017891,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5333,52 +5339,6 @@
    ],
    "found": "2026-12-07T09:09:16.075034+09:00"
   },
-  "interpark:26017534": {
-   "id": "26017534",
-   "title": "프리마앙상블의 겨울스케치 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017534",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-10T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-07T10:50:07.756912+09:00"
-  },
-  "interpark:26017536": {
-   "id": "26017536",
-   "title": "한지연 작품 발표회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017536",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-10T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 2,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 2매"
-   ],
-   "found": "2026-12-07T10:50:09.158558+09:00"
-  },
   "interpark:26017548": {
    "id": "26017548",
    "title": "북가좌동 크리스마스 특집 매직 ＆ 버블 쇼 콘서트 일정 및 예매",
@@ -5557,28 +5517,6 @@
     "팬미팅"
    ],
    "found": "2026-12-07T14:00:19.862854+09:00"
-  },
-  "interpark:26017558": {
-   "id": "26017558",
-   "title": "장혜원 ＆ 제이슨 배 피아노 듀오연주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017558",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-10T11:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-07T15:03:15.955657+09:00"
   },
   "ticketlink:66734": {
    "id": "66734",
@@ -6055,30 +5993,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-08T11:47:29.458565+09:00"
-  },
-  "yes24:18922": {
-   "id": "18922",
-   "title": "D-2 2026.12.10(목) 11:00 뮤지컬 [얼음나무 숲] 2차 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18922&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-10T11:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-08T12:49:46.253973+09:00"
   },
   "yes24:18937": {
    "id": "18937",
@@ -12827,6 +12741,137 @@
     "콘서트"
    ],
    "found": "2026-12-17T10:28:37.753084+09:00"
+  },
+  "interpark:26017889": {
+   "id": "26017889",
+   "title": "2027 김종서 크리스마스 콘서트 - 대전 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017889",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T11:00:00+09:00"
+    ]
+   ],
+   "venue": "관저문예회관",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-17T11:10:49.278229+09:00"
+  },
+  "interpark:26017890": {
+   "id": "26017890",
+   "title": "［방학특가 20%］ 수집된 시간의 감각 - 양평 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017890",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T10:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-17T11:10:49.978909+09:00"
+  },
+  "interpark:26017891": {
+   "id": "26017891",
+   "title": "광진구민과 함께하는 〈2027 신년음악회〉 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017891",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-17T11:10:50.679753+09:00"
+  },
+  "ticketlink:66831": {
+   "id": "66831",
+   "title": "[단독판매] 2027 TAEYONG CONCERT 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66831",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-17T11:10:51.683732+09:00"
+  },
+  "ticketlink:66832": {
+   "id": "66832",
+   "title": "[단독판매] 2026 - 2027 HEO NAM JUN FANMEETING [HEO’s NEXT?] Final Lap in SEOUL 티켓 오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66832",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "팬미팅",
+    "단독판매"
+   ],
+   "found": "2026-12-17T11:10:52.538588+09:00"
+  },
+  "ticketlink:66833": {
+   "id": "66833",
+   "title": "[단독판매] Whiff 2026 SLL WINTER 결승전 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66833",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-17T11:10:53.388632+09:00"
   }
  },
  "rescan_v2": true
