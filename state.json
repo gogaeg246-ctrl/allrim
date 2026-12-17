@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66841,
+ "ticketlink_last_id": 66842,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -901,7 +901,19 @@
   "ticketlink:66841",
   "interpark:26017905",
   "interpark:26017906",
-  "interpark:26017907"
+  "interpark:26017907",
+  "interpark:26017910",
+  "interpark:26017911",
+  "interpark:26017912",
+  "interpark:26017913",
+  "interpark:26017914",
+  "interpark:26017915",
+  "melon:13520",
+  "melon:13519",
+  "melon:13521",
+  "melon:13523",
+  "melon:13522",
+  "ticketlink:66842"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1177,9 +1189,9 @@
   }
  },
  "last_summary": "2026-12-17",
- "updated": "2026-12-17T17:20:28.745392+09:00",
+ "updated": "2026-12-17T18:13:06.430080+09:00",
  "threshold": 6,
- "nol_last_id": 26017907,
+ "nol_last_id": 26017915,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5778,28 +5790,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-08T10:49:09.923193+09:00"
-  },
-  "interpark:26017584": {
-   "id": "26017584",
-   "title": "낭독극 ［나도 네가 되겠다］ 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017584",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-10T18:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-08T10:49:10.623534+09:00"
   },
   "interpark:26017589": {
    "id": "26017589",
@@ -13247,6 +13237,271 @@
     "제외 키워드"
    ],
    "found": "2026-12-17T17:20:28.745341+09:00"
+  },
+  "interpark:26017910": {
+   "id": "26017910",
+   "title": "클래식 온：이예준 첼로 리사이틀 - 대구 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017910",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-17T18:12:57.029857+09:00"
+  },
+  "interpark:26017911": {
+   "id": "26017911",
+   "title": "세상의 모든 플레이리스트 - 스베틀린 루세브 - 원주 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017911",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-17T18:12:57.730663+09:00"
+  },
+  "interpark:26017912": {
+   "id": "26017912",
+   "title": "베토벤 서거200주년 기념 - 작곡가가 보는 베토벤 - 손일훈 - 원주 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017912",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-17T18:12:58.431394+09:00"
+  },
+  "interpark:26017913": {
+   "id": "26017913",
+   "title": "세상의 모든 플레이리스트 - 임주희 - 원주 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017913",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-17T18:12:59.132132+09:00"
+  },
+  "interpark:26017914": {
+   "id": "26017914",
+   "title": "클래식 온：카메라타 대구 - 대구 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017914",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-17T18:12:59.833061+09:00"
+  },
+  "interpark:26017915": {
+   "id": "26017915",
+   "title": "명연주시리즈 : 손열음 ＆ 프랑크푸르트 방송교향악단 - 대구 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017915",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-17T18:13:00.534085+09:00"
+  },
+  "melon:13520": {
+   "id": "13520",
+   "title": "오메가사피엔 EP [기타와 나] 발매 기념 공연 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13520",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T18:00:00+09:00"
+    ]
+   ],
+   "venue": "홍대 스트레인지프룻",
+   "limit": null,
+   "views": 95,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-17T18:13:02.075632+09:00"
+  },
+  "melon:13519": {
+   "id": "13519",
+   "title": "Capmfire vol.2 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13519",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T18:00:00+09:00"
+    ]
+   ],
+   "venue": "서보아트스페이스 보이드홀",
+   "limit": null,
+   "views": 16,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-17T18:13:02.958530+09:00"
+  },
+  "melon:13521": {
+   "id": "13521",
+   "title": "잔향 : Lullaby 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13521",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T19:00:00+09:00"
+    ]
+   ],
+   "venue": "살롱문보우",
+   "limit": null,
+   "views": 20,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-17T18:13:03.831528+09:00"
+  },
+  "melon:13523": {
+   "id": "13523",
+   "title": "다다다 단독 공연 ‘Freddie Extended ver. 살아있음을 느끼는 순간’ 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13523",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T20:00:00+09:00"
+    ]
+   ],
+   "venue": "KT&G 상상마당 춘천 아트센터 사운드홀",
+   "limit": null,
+   "views": 12,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-17T18:13:04.700183+09:00"
+  },
+  "melon:13522": {
+   "id": "13522",
+   "title": "3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13522",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T20:00:00+09:00"
+    ]
+   ],
+   "venue": "이화여자대학교 대강당",
+   "limit": null,
+   "views": 43,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-17T18:13:05.568187+09:00"
+  },
+  "ticketlink:66842": {
+   "id": "66842",
+   "title": "[단독판매] 음악극 당신이 좋아 - 영덕 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66842",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-17T18:13:06.429996+09:00"
   }
  },
  "rescan_v2": true
