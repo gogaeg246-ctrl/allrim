@@ -898,7 +898,10 @@
   "interpark:26017902",
   "interpark:26017903",
   "ticketlink:66840",
-  "ticketlink:66841"
+  "ticketlink:66841",
+  "interpark:26017905",
+  "interpark:26017906",
+  "interpark:26017907"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1174,9 +1177,9 @@
   }
  },
  "last_summary": "2026-12-17",
- "updated": "2026-12-17T16:29:51.153974+09:00",
+ "updated": "2026-12-17T17:20:28.745392+09:00",
  "threshold": 6,
- "nol_last_id": 26017903,
+ "nol_last_id": 26017907,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -13168,6 +13171,82 @@
     "단독판매"
    ],
    "found": "2026-12-17T16:29:51.153923+09:00"
+  },
+  "interpark:26017905": {
+   "id": "26017905",
+   "title": "[고양]한글용사 아이야 라이브 VER. 〈달라도 친구야!〉 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017905",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-17T16:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-22T14:00:00+09:00"
+    ]
+   ],
+   "venue": "고양어울림누리 어울림극장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-17T17:20:27.344326+09:00"
+  },
+  "interpark:26017906": {
+   "id": "26017906",
+   "title": "［파이널콜］ ［창원］ 가족뮤지컬 〈로보카폴리 - 브룸스타운의 에너지를 지켜라!〉 - 비지정석 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017906",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-17T17:20:28.044821+09:00"
+  },
+  "interpark:26017907": {
+   "id": "26017907",
+   "title": "2027 오리지널 가족매직컬〈마술고양이〉 - 광주 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017907",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-17T17:20:28.745341+09:00"
   }
  },
  "rescan_v2": true
