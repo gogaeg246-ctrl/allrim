@@ -1191,7 +1191,7 @@
   }
  },
  "last_summary": "2026-12-17",
- "updated": "2026-12-17T19:10:04.677718+09:00",
+ "updated": "2026-12-17T20:03:47.003528+09:00",
  "threshold": 6,
  "nol_last_id": 26017917,
  "all": {
@@ -4560,30 +4560,6 @@
    "reasons": [],
    "found": "2026-12-03T13:23:40.020548+09:00"
   },
-  "melon:13440": {
-   "id": "13440",
-   "title": "Hi-Fi Un!corn LIVE 2027 ‘TURN THE PAGE’ : 롤링32주년 기념공연 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13440",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-10T20:00:00+09:00"
-    ]
-   ],
-   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
-   "limit": null,
-   "views": 67,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-03T13:23:42.465227+09:00"
-  },
   "ticketlink:66710": {
    "id": "66710",
    "title": "연극 4차 티켓오픈 안내",
@@ -5202,30 +5178,6 @@
    "reasons": [],
    "found": "2026-12-04T19:45:41.299834+09:00"
   },
-  "melon:13451": {
-   "id": "13451",
-   "title": "KESSOKUBAND ASIA TOUR 2027 “To Asia.” 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13451",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-10T20:00:00+09:00"
-    ]
-   ],
-   "venue": "KINTEX Hall 1, 2",
-   "limit": null,
-   "views": 196,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-04T21:57:46.177720+09:00"
-  },
   "ticketlink:66726": {
    "id": "66726",
    "title": "한국수력원자력 프리미어 뮤지컬 내한공연 티켓오픈 안내",
@@ -5441,30 +5393,6 @@
    "reasons": [],
    "found": "2026-12-07T14:00:18.122334+09:00"
   },
-  "melon:13454": {
-   "id": "13454",
-   "title": "숲세권 라이브 : 김연지 팬미팅 〈은목서〉 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13454",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-10T20:00:00+09:00"
-    ]
-   ],
-   "venue": "숲세권 라이브 카인드스퀘어점 (종로구 사직로 8 지하 1층)",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-12-07T14:00:19.862854+09:00"
-  },
   "ticketlink:66734": {
    "id": "66734",
    "title": "12월의 작은 기적 '모두의 놀이터' 티켓오픈 안내",
@@ -5570,30 +5498,6 @@
     "콘서트"
    ],
    "found": "2026-12-07T18:49:30.191993+09:00"
-  },
-  "interpark:26017565": {
-   "id": "26017565",
-   "title": "장범준 겨울 공연 〈나의 정원〉 - 세종 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017565",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-10T20:00:00+09:00"
-    ]
-   ],
-   "venue": "세종문화예술회관",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-07T18:49:30.892510+09:00"
   },
   "interpark:26017568": {
    "id": "26017568",
@@ -5874,30 +5778,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-08T11:47:29.458565+09:00"
-  },
-  "yes24:18929": {
-   "id": "18929",
-   "title": "D-2 2026.12.10(목) 20:00 2027 KIM WOOSEOK FANMEETING : Nice to WOO You 티켓 오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18929&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-10T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-12-08T12:49:47.654686+09:00"
   },
   "melon:13461": {
    "id": "13461",
@@ -6408,30 +6288,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-09T09:49:24.597109+09:00"
-  },
-  "yes24:18949": {
-   "id": "18949",
-   "title": "D-1 2026.12.10(목) 20:00 [부산] 2026-27 장민호 전국투어 콘서트 ‘호시절：호(好)캉스’ 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18949&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-10T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-09T09:49:26.698264+09:00"
   },
   "interpark:26017622": {
    "id": "26017622",
