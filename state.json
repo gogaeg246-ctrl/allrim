@@ -915,7 +915,8 @@
   "melon:13522",
   "ticketlink:66842",
   "interpark:26017916",
-  "interpark:26017917"
+  "interpark:26017917",
+  "melon:6596"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1191,7 +1192,7 @@
   }
  },
  "last_summary": "2026-12-17",
- "updated": "2026-12-18T00:31:43.844047+09:00",
+ "updated": "2026-12-18T01:04:07.854678+09:00",
  "threshold": 6,
  "nol_last_id": 26017917,
  "all": {
@@ -13358,6 +13359,27 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-17T19:10:04.677668+09:00"
+  },
+  "melon:6596": {
+   "id": "6596",
+   "title": "[오픈변경] MMA2022（멜론뮤직어워드）티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=6596",
+   "source": "melon",
+   "times": [],
+   "venue": "고척스카이돔",
+   "limit": 2,
+   "views": 111342,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 5,
+   "reasons": [
+    "1인 2매",
+    "대형 공연장",
+    "조회 111,342"
+   ],
+   "found": "2026-12-18T01:04:07.854639+09:00"
   }
  },
  "rescan_v2": true
