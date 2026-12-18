@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66846,
+ "ticketlink_last_id": 66849,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -938,7 +938,11 @@
   "interpark:26017935",
   "interpark:26017936",
   "ticketlink:66845",
-  "ticketlink:66846"
+  "ticketlink:66846",
+  "interpark:26017939",
+  "ticketlink:66847",
+  "ticketlink:66848",
+  "ticketlink:66849"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1214,9 +1218,9 @@
   }
  },
  "last_summary": "2026-12-18",
- "updated": "2026-12-18T13:11:47.145362+09:00",
+ "updated": "2026-12-18T14:09:04.350154+09:00",
  "threshold": 6,
- "nol_last_id": 26017936,
+ "nol_last_id": 26017939,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -2341,30 +2345,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T18:20:32.136889+09:00"
-  },
-  "interpark:26017107": {
-   "id": "26017107",
-   "title": "KBS교향악단 제836회 정기연주회(3.26) 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017107",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 2,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 2매"
-   ],
-   "found": "2026-11-29T18:20:32.837868+09:00"
   },
   "interpark:26017113": {
    "id": "26017113",
@@ -4829,30 +4809,6 @@
    ],
    "found": "2026-12-04T11:48:25.937267+09:00"
   },
-  "melon:13447": {
-   "id": "13447",
-   "title": "뮤지컬 〈두 도시 이야기〉 4차 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "광림아트센터 BBCH홀",
-   "limit": 4,
-   "views": 34,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-04T14:36:30.339622+09:00"
-  },
   "interpark:26017508": {
    "id": "26017508",
    "title": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 고양 콘서트 일정 및 예매",
@@ -5018,28 +4974,6 @@
    ],
    "found": "2026-12-04T18:41:14.821781+09:00"
   },
-  "interpark:26017523": {
-   "id": "26017523",
-   "title": "김응수 ＆ 카메라타 솔 〈겹의 미학〉 시리즈 4: Beethoven 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017523",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T18:41:19.025463+09:00"
-  },
   "interpark:26017524": {
    "id": "26017524",
    "title": "국립심포니오케스트라 베토벤 서거 200주기 기념 : 실내악 시리즈 Ⅱ 클래식 일정 및 예매",
@@ -5170,28 +5104,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-05T17:06:42.700043+09:00"
-  },
-  "interpark:26017528": {
-   "id": "26017528",
-   "title": "바리톤 안환 독창회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017528",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-07T09:09:15.220129+09:00"
   },
   "ticketlink:66728": {
    "id": "66728",
@@ -5361,28 +5273,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-07T17:08:38.155549+09:00"
-  },
-  "interpark:26017562": {
-   "id": "26017562",
-   "title": "바이올리니스트 태선이의 French Series Ⅰ 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017562",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-07T17:08:40.257604+09:00"
   },
   "ticketlink:66735": {
    "id": "66735",
@@ -5735,30 +5625,6 @@
    ],
    "found": "2026-12-08T13:53:18.816306+09:00"
   },
-  "interpark:26017593": {
-   "id": "26017593",
-   "title": "2026 대구문화예술회관 송년음악회 〈헬로우, 피아노 맨〉 - 대구 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017593",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-08T14:48:31.609323+09:00"
-  },
   "interpark:26017594": {
    "id": "26017594",
    "title": "GS아트센터 테스트_아담수난곡 뮤지컬 일정 및 예매",
@@ -5951,28 +5817,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-08T18:40:13.658870+09:00"
-  },
-  "interpark:26017613": {
-   "id": "26017613",
-   "title": "청소년과 함께하는 〈2026 김숙진 송년음악회〉 - 하남 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017613",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-08T18:40:14.359743+09:00"
   },
   "melon:13463": {
    "id": "13463",
@@ -6443,28 +6287,6 @@
     "1인 2매"
    ],
    "found": "2026-12-09T14:14:44.938895+09:00"
-  },
-  "interpark:26017640": {
-   "id": "26017640",
-   "title": "제임스 김 첼로 리사이틀 - Fantasia 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017640",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-09T14:14:45.639504+09:00"
   },
   "ticketlink:66747": {
    "id": "66747",
@@ -7127,54 +6949,6 @@
    ],
    "found": "2026-12-10T11:48:45.031083+09:00"
   },
-  "yes24:18958": {
-   "id": "18958",
-   "title": "D-1 2026.12.11(금) 14:00 2027 우리들의 발라드2 전국투어 콘서트 - 부산 티켓오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18958&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-10T11:48:47.832539+09:00"
-  },
-  "yes24:18950": {
-   "id": "18950",
-   "title": "D-1 2026.12.11(금) 14:00 뮤지컬 [하트셉수트] 2차 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18950&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-10T11:48:48.532908+09:00"
-  },
   "yes24:18926": {
    "id": "18926",
    "title": "D-1 2026.12.11(금) 18:00 〈Shinsei Kamattechan(신세이 카맛테쨩) Extra Live in Seoul「17세의 처방전」〉 티켓 오픈 안내",
@@ -7476,50 +7250,6 @@
     "1인 2매"
    ],
    "found": "2026-12-10T15:36:54.482647+09:00"
-  },
-  "melon:13473": {
-   "id": "13473",
-   "title": "연극 〈히든퍼즐〉 1월 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13473",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "대학로 컬쳐씨어터(서울시 종로구 대학로8가길 80, 5층)",
-   "limit": null,
-   "views": 45,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T15:36:56.232423+09:00"
-  },
-  "melon:13472": {
-   "id": "13472",
-   "title": "연극 〈멜로에 차질〉 1월 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13472",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T14:00:00+09:00"
-    ]
-   ],
-   "venue": "대학로 나인진홀 2관(서울시 종로구 동숭길47, 지하 1층)",
-   "limit": null,
-   "views": 42,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T15:36:57.176401+09:00"
   },
   "interpark:26017700": {
    "id": "26017700",
@@ -13546,6 +13276,87 @@
     "콘서트"
    ],
    "found": "2026-12-18T13:11:47.145315+09:00"
+  },
+  "interpark:26017939": {
+   "id": "26017939",
+   "title": "판타지 어드벤처 뮤지컬 〈김동희 세계관 - 환장 RPG : 핵쟁이 마왕과의 대결〉 - 고양 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017939",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-18T14:09:01.618370+09:00"
+  },
+  "ticketlink:66847": {
+   "id": "66847",
+   "title": "[단독판매] PWS 평택 Next Step + 공식 사인회 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66847",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-18T14:09:02.524216+09:00"
+  },
+  "ticketlink:66848": {
+   "id": "66848",
+   "title": "[단독판매] PWS 서울 메인쇼 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66848",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-18T14:09:03.433121+09:00"
+  },
+  "ticketlink:66849": {
+   "id": "66849",
+   "title": "[단독판매] 겨울에도 플레이볼 - 대전 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66849",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-18T14:09:04.350106+09:00"
   }
  },
  "rescan_v2": true
