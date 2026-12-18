@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66849,
+ "ticketlink_last_id": 66851,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -942,7 +942,13 @@
   "interpark:26017939",
   "ticketlink:66847",
   "ticketlink:66848",
-  "ticketlink:66849"
+  "ticketlink:66849",
+  "interpark:26017941",
+  "melon:13525",
+  "melon:13527",
+  "melon:13526",
+  "ticketlink:66850",
+  "ticketlink:66851"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1218,9 +1224,9 @@
   }
  },
  "last_summary": "2026-12-18",
- "updated": "2026-12-18T14:09:04.350154+09:00",
+ "updated": "2026-12-18T15:01:23.864921+09:00",
  "threshold": 6,
- "nol_last_id": 26017939,
+ "nol_last_id": 26017941,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -13357,6 +13363,135 @@
     "단독판매"
    ],
    "found": "2026-12-18T14:09:04.350106+09:00"
+  },
+  "interpark:26017941": {
+   "id": "26017941",
+   "title": "클래식 온： 앙상블 레 트와 - 대구 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017941",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T15:01:18.515293+09:00"
+  },
+  "melon:13525": {
+   "id": "13525",
+   "title": "마술사 유호진 프로젝트 “HUNDRED FINGERS” 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13525",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T14:00:00+09:00"
+    ]
+   ],
+   "venue": "고양아람누리 아람극장",
+   "limit": null,
+   "views": 96,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T15:01:20.193828+09:00"
+  },
+  "melon:13527": {
+   "id": "13527",
+   "title": "현대카드 Curated 111 새해맞이 쿵쿵쿵 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13527",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T20:00:00+09:00"
+    ]
+   ],
+   "venue": "현대카드 UNDERSTAGE, 언더스테이지",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T15:01:21.122929+09:00"
+  },
+  "melon:13526": {
+   "id": "13526",
+   "title": "숲세권 라이브 : 오아 단독 공연 〈달맞이꽃〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13526",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T20:00:00+09:00"
+    ]
+   ],
+   "venue": "숲세권 라이브 카인드스퀘어점 (종로구 사직로 8 지하 1층)",
+   "limit": null,
+   "views": 42,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-18T15:01:22.051762+09:00"
+  },
+  "ticketlink:66850": {
+   "id": "66850",
+   "title": "[단독판매] 2027 박창근 콘서트 “바람에 띄운 편지” -제주 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66850",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-18T15:01:22.943623+09:00"
+  },
+  "ticketlink:66851": {
+   "id": "66851",
+   "title": "가족뮤지컬 - 전주​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66851",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-18T15:01:23.864876+09:00"
   }
  },
  "rescan_v2": true
