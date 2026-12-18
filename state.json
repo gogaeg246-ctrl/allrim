@@ -955,7 +955,9 @@
   "ticketlink:66852",
   "ticketlink:66853",
   "interpark:26017947",
-  "interpark:26017949"
+  "interpark:26017949",
+  "interpark:26017951",
+  "interpark:26017952"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1231,9 +1233,9 @@
   }
  },
  "last_summary": "2026-12-18",
- "updated": "2026-12-18T17:35:46.546126+09:00",
+ "updated": "2026-12-18T18:31:30.552510+09:00",
  "threshold": 6,
- "nol_last_id": 26017949,
+ "nol_last_id": 26017952,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -4643,30 +4645,6 @@
    "reasons": [],
    "found": "2026-12-03T15:53:03.563103+09:00"
   },
-  "melon:13441": {
-   "id": "13441",
-   "title": "Shinsei Kamattechan Extra Live in Seoul 「17세의 처방전」 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13441",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T18:00:00+09:00"
-    ]
-   ],
-   "venue": "YES24 LIVE HALL",
-   "limit": null,
-   "views": 65,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-03T15:53:07.626813+09:00"
-  },
   "ticketlink:66716": {
    "id": "66716",
    "title": "뮤지컬 최고다 호기심딱지 시즌4 - 순천 티켓오픈 안내",
@@ -5284,30 +5262,6 @@
    ],
    "found": "2026-12-07T17:08:41.123456+09:00"
   },
-  "interpark:26017563": {
-   "id": "26017563",
-   "title": "베이비카이트(Babykite) 단독 공연 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017563",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T18:00:00+09:00"
-    ]
-   ],
-   "venue": "MZW 무작위",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-07T18:49:30.191993+09:00"
-  },
   "interpark:26017568": {
    "id": "26017568",
    "title": "2027 구로아트밸리 예술극장 신년음악회 클래식 일정 및 예매",
@@ -5877,30 +5831,6 @@
    "reasons": [],
    "found": "2026-12-09T09:49:22.337397+09:00"
   },
-  "interpark:26017620": {
-   "id": "26017620",
-   "title": "RAP HOUSE VOL.57 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017620",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T18:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-09T09:49:23.037941+09:00"
-  },
   "interpark:26017621": {
    "id": "26017621",
    "title": "바리톤 윤오건 독창회 - 슈베르트 겨울 나그네(부산) 클래식 일정 및 예매",
@@ -6426,28 +6356,6 @@
    "reasons": [],
    "found": "2026-12-09T16:04:28.907891+09:00"
   },
-  "melon:13465": {
-   "id": "13465",
-   "title": "먼데이프로젝트 시즌9 SHOUT OUT [ATO X 피싱걸스 X 화노] 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13465",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T18:00:00+09:00"
-    ]
-   ],
-   "venue": "우무지",
-   "limit": null,
-   "views": 99,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-09T16:04:31.312931+09:00"
-  },
   "ticketlink:66748": {
    "id": "66748",
    "title": "[단독판매] 안동시 지역화폐연계 페이백제도 적용공연 춤극 [하회] - 안동 티켓오픈 안내",
@@ -6940,54 +6848,6 @@
    ],
    "found": "2026-12-10T11:48:45.031083+09:00"
   },
-  "yes24:18926": {
-   "id": "18926",
-   "title": "D-1 2026.12.11(금) 18:00 〈Shinsei Kamattechan(신세이 카맛테쨩) Extra Live in Seoul「17세의 처방전」〉 티켓 오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18926&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T18:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-10T11:48:49.233260+09:00"
-  },
-  "yes24:18878": {
-   "id": "18878",
-   "title": "D-1 2026.12.11(금) 18:00 THE ORAL CIGARETTES ‘WHAT'S GOOD? ASIA’ in Seoul 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18878&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T18:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-10T11:48:49.933603+09:00"
-  },
   "interpark:26017679": {
    "id": "26017679",
    "title": "버블제이의 스노우버블쇼 - 인천 아동/가족 일정 및 예매",
@@ -7011,30 +6871,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-10T13:33:44.523196+09:00"
-  },
-  "melon:13471": {
-   "id": "13471",
-   "title": "테이크원 -녹색이념X상업예술 콘서트 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13471",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T18:00:00+09:00"
-    ]
-   ],
-   "venue": "무신사 게러지홀",
-   "limit": null,
-   "views": 33,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-10T13:33:46.286348+09:00"
   },
   "interpark:26017680": {
    "id": "26017680",
@@ -7399,52 +7235,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-10T19:42:30.343230+09:00"
-  },
-  "melon:13476": {
-   "id": "13476",
-   "title": "2026 IREAH CHRISTMAS FAN MEETING 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13476",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T18:00:00+09:00"
-    ]
-   ],
-   "venue": "살롱 문보우",
-   "limit": null,
-   "views": 96,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-12-10T19:42:32.182641+09:00"
-  },
-  "melon:13475": {
-   "id": "13475",
-   "title": "PATCHWORK Vol.4 뷰렛 × 취향상점 × AIRY 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13475",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T18:00:00+09:00"
-    ]
-   ],
-   "venue": "우무지(서울시 마포구 독막로 8길 7, 지하 1층)",
-   "limit": 4,
-   "views": 63,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T19:42:33.102194+09:00"
   },
   "interpark:26017710": {
    "id": "26017710",
@@ -13632,6 +13422,47 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-18T17:35:46.546083+09:00"
+  },
+  "interpark:26017951": {
+   "id": "26017951",
+   "title": "영어뮤지컬 로미오와 줄리엣 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017951",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T10:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-18T18:31:29.851827+09:00"
+  },
+  "interpark:26017952": {
+   "id": "26017952",
+   "title": "신년음악회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017952",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T18:31:30.552463+09:00"
   }
  },
  "rescan_v2": true
