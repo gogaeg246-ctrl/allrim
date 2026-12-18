@@ -1191,8 +1191,8 @@
    "found": "2026-12-15T21:56:38.096256+09:00"
   }
  },
- "last_summary": "2026-12-17",
- "updated": "2026-12-18T08:55:25.437667+09:00",
+ "last_summary": "2026-12-18",
+ "updated": "2026-12-18T09:22:04.966595+09:00",
  "threshold": 6,
  "nol_last_id": 26017917,
  "all": {
@@ -5331,28 +5331,6 @@
    "reasons": [],
    "found": "2026-12-07T11:48:40.850766+09:00"
   },
-  "interpark:26017553": {
-   "id": "26017553",
-   "title": "30기 음악영재아카데미 ［2026 영재콘서트］ - 대전 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017553",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T09:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-07T14:00:17.421870+09:00"
-  },
   "interpark:26017554": {
    "id": "26017554",
    "title": "국립극단테스트 클래식 일정 및 예매",
@@ -5673,28 +5651,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-08T10:49:09.923193+09:00"
-  },
-  "interpark:26017589": {
-   "id": "26017589",
-   "title": "정수지 비올라 독주회 ＇Monologue ＆ Dialogue＇ - 광주 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017589",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T09:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-08T11:47:26.900670+09:00"
   },
   "interpark:26017590": {
    "id": "26017590",
@@ -6047,28 +6003,6 @@
    "reasons": [],
    "found": "2026-12-08T17:18:55.049698+09:00"
   },
-  "interpark:26017611": {
-   "id": "26017611",
-   "title": "지육 エダニク 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017611",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-08T17:18:55.750400+09:00"
-  },
   "ticketlink:66741": {
    "id": "66741",
    "title": "[단독판매] 2026 KIM JAE WON WORLD TOUR FANMEETING 티켓오픈 안내",
@@ -6390,28 +6324,6 @@
    ],
    "found": "2026-12-09T12:48:41.636640+09:00"
   },
-  "interpark:26017630": {
-   "id": "26017630",
-   "title": "양진산 피아노 독주회 - 안산 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017630",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T09:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-09T12:48:42.337374+09:00"
-  },
   "ticketlink:66744": {
    "id": "66744",
    "title": "미국 프린스턴대 아카펠라 그룹 카젠재머스 내한공연 티켓오픈 안내",
@@ -6508,30 +6420,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-09T14:14:40.735147+09:00"
-  },
-  "interpark:26017634": {
-   "id": "26017634",
-   "title": "2027 가족 뮤지컬 〈오즈의 마법사〉 - 인천 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017634",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-09T14:14:41.435764+09:00"
   },
   "interpark:26017635": {
    "id": "26017635",
@@ -6796,30 +6684,6 @@
    "reasons": [],
    "found": "2026-12-09T16:04:27.506804+09:00"
   },
-  "interpark:26017650": {
-   "id": "26017650",
-   "title": "［British GROOVE］영국 재즈기타리스트 Lee Jones 내한 그루브공연 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017650",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-09T16:04:28.207392+09:00"
-  },
   "interpark:26017651": {
    "id": "26017651",
    "title": "한지윤 귀국 비올라 독주회 클래식 일정 및 예매",
@@ -6882,30 +6746,6 @@
     "단독판매"
    ],
    "found": "2026-12-09T16:04:32.158641+09:00"
-  },
-  "interpark:26017653": {
-   "id": "26017653",
-   "title": "2027학년도 정시 실전 프리뷰 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017653",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-09T18:28:21.570099+09:00"
   },
   "interpark:26017654": {
    "id": "26017654",
