@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66844,
+ "ticketlink_last_id": 66846,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -936,7 +936,9 @@
   "interpark:26017933",
   "interpark:26017934",
   "interpark:26017935",
-  "interpark:26017936"
+  "interpark:26017936",
+  "ticketlink:66845",
+  "ticketlink:66846"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1212,7 +1214,7 @@
   }
  },
  "last_summary": "2026-12-18",
- "updated": "2026-12-18T12:08:57.643319+09:00",
+ "updated": "2026-12-18T13:11:47.145362+09:00",
  "threshold": 6,
  "nol_last_id": 26017936,
  "all": {
@@ -7124,28 +7126,6 @@
     "콘서트"
    ],
    "found": "2026-12-10T11:48:45.031083+09:00"
-  },
-  "yes24:18934": {
-   "id": "18934",
-   "title": "D-1 2026.12.11(금) 13:00 연극 〈인트라 무로스〉 4차 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18934&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T13:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T11:48:47.132140+09:00"
   },
   "yes24:18958": {
    "id": "18958",
@@ -13528,6 +13508,44 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-18T12:08:57.643237+09:00"
+  },
+  "ticketlink:66845": {
+   "id": "66845",
+   "title": "뮤지컬 최고다 호기심딱지 시즌4 - 구미 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66845",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "구미문화예술회관 대공연장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-18T13:11:46.261516+09:00"
+  },
+  "ticketlink:66846": {
+   "id": "66846",
+   "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 '김장훈, 다시 날다' - 군포 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66846",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "군포문화예술회관 수리홀",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-18T13:11:47.145315+09:00"
   }
  },
  "rescan_v2": true
