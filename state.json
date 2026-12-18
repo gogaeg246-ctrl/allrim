@@ -931,7 +931,12 @@
   "yes24:18961",
   "yes24:18994",
   "yes24:18998",
-  "yes24:18988"
+  "yes24:18988",
+  "interpark:26017932",
+  "interpark:26017933",
+  "interpark:26017934",
+  "interpark:26017935",
+  "interpark:26017936"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1207,9 +1212,9 @@
   }
  },
  "last_summary": "2026-12-18",
- "updated": "2026-12-18T11:10:26.930364+09:00",
+ "updated": "2026-12-18T12:08:57.643319+09:00",
  "threshold": 6,
- "nol_last_id": 26017931,
+ "nol_last_id": 26017936,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -13409,6 +13414,120 @@
     "뮤지컬"
    ],
    "found": "2026-12-18T11:10:26.930321+09:00"
+  },
+  "interpark:26017932": {
+   "id": "26017932",
+   "title": "박지영 바이올린 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017932",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T12:08:54.840243+09:00"
+  },
+  "interpark:26017933": {
+   "id": "26017933",
+   "title": "소프라노 박지현 독창회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017933",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T12:08:55.541018+09:00"
+  },
+  "interpark:26017934": {
+   "id": "26017934",
+   "title": "안녕 무용 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017934",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-18T12:08:56.241939+09:00"
+  },
+  "interpark:26017935": {
+   "id": "26017935",
+   "title": "WITHBILL LIVE 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017935",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T09:00:00+09:00"
+    ]
+   ],
+   "venue": "에스팩토리",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-18T12:08:56.942656+09:00"
+  },
+  "interpark:26017936": {
+   "id": "26017936",
+   "title": "콘서트 오페라 ＂투란도트＂ - 인천 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017936",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T12:08:57.643237+09:00"
   }
  },
  "rescan_v2": true
