@@ -1233,7 +1233,7 @@
   }
  },
  "last_summary": "2026-12-18",
- "updated": "2026-12-18T19:29:15.584072+09:00",
+ "updated": "2026-12-18T20:07:14.527158+09:00",
  "threshold": 6,
  "nol_last_id": 26017952,
  "all": {
@@ -5497,30 +5497,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-08T11:47:29.458565+09:00"
-  },
-  "melon:13461": {
-   "id": "13461",
-   "title": "로맨틱펀치 단독공연 118번째 로맨틱파티-서울 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13461",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T20:00:00+09:00"
-    ]
-   ],
-   "venue": "사운드시티 라이브홀",
-   "limit": null,
-   "views": 33,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-08T13:53:17.076028+09:00"
   },
   "melon:13459": {
    "id": "13459",
