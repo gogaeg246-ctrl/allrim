@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66851,
+ "ticketlink_last_id": 66853,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -948,7 +948,12 @@
   "melon:13527",
   "melon:13526",
   "ticketlink:66850",
-  "ticketlink:66851"
+  "ticketlink:66851",
+  "interpark:26017942",
+  "interpark:26017945",
+  "interpark:26017946",
+  "ticketlink:66852",
+  "ticketlink:66853"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1224,9 +1229,9 @@
   }
  },
  "last_summary": "2026-12-18",
- "updated": "2026-12-18T15:01:23.864921+09:00",
+ "updated": "2026-12-18T16:34:17.518422+09:00",
  "threshold": 6,
- "nol_last_id": 26017941,
+ "nol_last_id": 26017946,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5045,28 +5050,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-04T18:41:21.127906+09:00"
-  },
-  "melon:13449": {
-   "id": "13449",
-   "title": "스탠딩에그 & 브로콜리너마저 그리고 오케스트라 춘천 공연 / 오케스트라너머 시리즈 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13449",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T16:00:00+09:00"
-    ]
-   ],
-   "venue": "춘천 강원대 백령아트센터",
-   "limit": null,
-   "views": 49,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T19:45:41.299834+09:00"
   },
   "ticketlink:66726": {
    "id": "66726",
@@ -13492,6 +13475,114 @@
     "뮤지컬"
    ],
    "found": "2026-12-18T15:01:23.864876+09:00"
+  },
+  "interpark:26017942": {
+   "id": "26017942",
+   "title": "너에게 들려주고 싶은 클래식이야기 - 성남 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017942",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-18T16:34:14.424282+09:00"
+  },
+  "interpark:26017945": {
+   "id": "26017945",
+   "title": "천탈쌀롱 - 12월 무용 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017945",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T16:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-18T16:34:15.125030+09:00"
+  },
+  "interpark:26017946": {
+   "id": "26017946",
+   "title": "운코 뮤지엄 SEOUL 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017946",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T14:00:00+09:00"
+    ]
+   ],
+   "venue": "운코 뮤지엄 SEOUL",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-18T16:34:15.825665+09:00"
+  },
+  "ticketlink:66852": {
+   "id": "66852",
+   "title": "헬로카봇 \"카봇크루가 되어줘\" - 제주​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66852",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "설문대여성문화센터",
+   "limit": null,
+   "views": 26,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T16:34:16.676048+09:00"
+  },
+  "ticketlink:66853": {
+   "id": "66853",
+   "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 '김장훈, 다시 날다' - 진주 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66853",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "경남문화예술회관",
+   "limit": null,
+   "views": 10,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-18T16:34:17.518370+09:00"
   }
  },
  "rescan_v2": true
