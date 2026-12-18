@@ -953,7 +953,9 @@
   "interpark:26017945",
   "interpark:26017946",
   "ticketlink:66852",
-  "ticketlink:66853"
+  "ticketlink:66853",
+  "interpark:26017947",
+  "interpark:26017949"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1229,9 +1231,9 @@
   }
  },
  "last_summary": "2026-12-18",
- "updated": "2026-12-18T16:34:17.518422+09:00",
+ "updated": "2026-12-18T17:35:46.546126+09:00",
  "threshold": 6,
- "nol_last_id": 26017946,
+ "nol_last_id": 26017949,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -13583,6 +13585,53 @@
     "콘서트"
    ],
    "found": "2026-12-18T16:34:17.518370+09:00"
+  },
+  "interpark:26017947": {
+   "id": "26017947",
+   "title": "뮤지컬 〈12:26〉 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017947",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T13:00:00+09:00"
+    ]
+   ],
+   "venue": "보라아트홀",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "1인 2매",
+    "뮤지컬"
+   ],
+   "found": "2026-12-18T17:35:45.845275+09:00"
+  },
+  "interpark:26017949": {
+   "id": "26017949",
+   "title": "월드 애니메이션 OST 콘서트 - 성남 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017949",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T16:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T17:35:46.546083+09:00"
   }
  },
  "rescan_v2": true
