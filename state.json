@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66842,
+ "ticketlink_last_id": 66844,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -919,7 +919,19 @@
   "melon:6596",
   "interpark:26017920",
   "interpark:26017921",
-  "interpark:26017922"
+  "interpark:26017922",
+  "interpark:26017925",
+  "interpark:26017927",
+  "interpark:26017931",
+  "ticketlink:66843",
+  "ticketlink:66844",
+  "yes24:18986",
+  "yes24:19001",
+  "yes24:19006",
+  "yes24:18961",
+  "yes24:18994",
+  "yes24:18998",
+  "yes24:18988"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1195,9 +1207,9 @@
   }
  },
  "last_summary": "2026-12-18",
- "updated": "2026-12-18T10:29:36.442932+09:00",
+ "updated": "2026-12-18T11:10:26.930364+09:00",
  "threshold": 6,
- "nol_last_id": 26017923,
+ "nol_last_id": 26017931,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -4595,31 +4607,6 @@
    ],
    "found": "2026-12-03T13:23:45.113337+09:00"
   },
-  "ticketlink:66713": {
-   "id": "66713",
-   "title": "뮤지컬 워더링 하이츠(WUTHERING HEIGHTS) - 월드 프리미어​ 1차 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66713",
-   "source": "ticketlink",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T11:00:00+09:00"
-    ]
-   ],
-   "venue": "예술의전당 CJ토월극장",
-   "limit": 1,
-   "views": 12,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 3,
-   "reasons": [
-    "1인 1매",
-    "뮤지컬"
-   ],
-   "found": "2026-12-03T13:23:45.995663+09:00"
-  },
   "ticketlink:66714": {
    "id": "66714",
    "title": "[단독판매] 연극 2차 티켓오픈 안내",
@@ -6731,30 +6718,6 @@
    "reasons": [],
    "found": "2026-12-09T18:28:23.672059+09:00"
   },
-  "interpark:26017657": {
-   "id": "26017657",
-   "title": "이철 작품 발표회 ‘in-between’ 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017657",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 2,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 2매"
-   ],
-   "found": "2026-12-09T18:28:24.372711+09:00"
-  },
   "interpark:26017659": {
    "id": "26017659",
    "title": "K-Flute Quartet 창단연주회 클래식 일정 및 예매",
@@ -7156,30 +7119,6 @@
     "콘서트"
    ],
    "found": "2026-12-10T11:48:45.031083+09:00"
-  },
-  "yes24:18924": {
-   "id": "18924",
-   "title": "D-1 2026.12.11(금) 11:00 뮤지컬 워더링 하이츠(WUTHERING HEIGHTS) - 월드 프리미어 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18924&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-11T11:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-10T11:48:46.431797+09:00"
   },
   "yes24:18934": {
    "id": "18934",
@@ -13199,6 +13138,277 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-18T10:29:36.442892+09:00"
+  },
+  "interpark:26017925": {
+   "id": "26017925",
+   "title": "꾸러기음악회 〈신나는겨울〉 - 부산 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017925",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-18T11:10:18.862127+09:00"
+  },
+  "interpark:26017927": {
+   "id": "26017927",
+   "title": "뮤지컬 타키포오 ［몬스터 전쟁의 서막 ; 더 좀비］ - 경주 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017927",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-18T11:10:19.562723+09:00"
+  },
+  "interpark:26017931": {
+   "id": "26017931",
+   "title": "나우카르페디엠 2027 윈터 페스티벌 음악회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017931",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T10:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T11:10:20.263237+09:00"
+  },
+  "ticketlink:66843": {
+   "id": "66843",
+   "title": "[단독판매] 2027 채환 '마음의 숲' 강연콘서트 - 인천 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66843",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-18T11:10:21.144289+09:00"
+  },
+  "ticketlink:66844": {
+   "id": "66844",
+   "title": "연극 - 구미 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66844",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T11:10:22.027791+09:00"
+  },
+  "yes24:18986": {
+   "id": "18986",
+   "title": "Today 2026.12.18(금) 14:00 연극 〈두 번째 아이〉 3차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18986&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T11:10:22.728158+09:00"
+  },
+  "yes24:19001": {
+   "id": "19001",
+   "title": "Today 2026.12.18(금) 17:00 뮤지컬 <두 도시 이야기> - 부산 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=19001&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-18T17:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-18T11:10:23.428546+09:00"
+  },
+  "yes24:19006": {
+   "id": "19006",
+   "title": "D-3 2026.12.21(월) 13:00 AoiEir LIVE TOUR 2026-2027 “UNBOUND” IN SEOUL 티켓 오픈 안내 단독",
+   "url": "https://ticket.yes24.com/Notice#id=19006&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T13:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-18T11:10:24.128916+09:00"
+  },
+  "yes24:18961": {
+   "id": "18961",
+   "title": "D-3 2026.12.21(월) 14:00 2027 연극 〈사랑해엄마〉 - 하남 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18961&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-18T11:10:24.829253+09:00"
+  },
+  "yes24:18994": {
+   "id": "18994",
+   "title": "D-4 2026.12.22(화) 12:00 뮤지컬 [마하고니] 마지막 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18994&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T12:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-18T11:10:25.529598+09:00"
+  },
+  "yes24:18998": {
+   "id": "18998",
+   "title": "D-4 2026.12.22(화) 20:00 김용빈 전국투어 콘서트 ‘동행’ in 부산 티켓 오픈 안내 단독",
+   "url": "https://ticket.yes24.com/Notice#id=18998&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-18T11:10:26.229948+09:00"
+  },
+  "yes24:18988": {
+   "id": "18988",
+   "title": "D-5 2026.12.23(수) 14:00 뮤지컬 <겨울왕국> 한국 초연-마지막 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=18988&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-18T11:10:26.930321+09:00"
   }
  },
  "rescan_v2": true
