@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66863,
+ "ticketlink_last_id": 66864,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -994,7 +994,10 @@
   "interpark:26017979",
   "interpark:26017980",
   "interpark:26017981",
-  "interpark:26017982"
+  "interpark:26017982",
+  "interpark:26017985",
+  "interpark:26017986",
+  "ticketlink:66864"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1270,9 +1273,9 @@
   }
  },
  "last_summary": "2026-12-21",
- "updated": "2026-12-21T16:53:42.314008+09:00",
+ "updated": "2026-12-21T17:46:02.526143+09:00",
  "threshold": 6,
- "nol_last_id": 26017982,
+ "nol_last_id": 26017986,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -7029,30 +7032,6 @@
    "reasons": [],
    "found": "2026-12-11T13:25:26.415395+09:00"
   },
-  "melon:13480": {
-   "id": "13480",
-   "title": "광주 힙합 페스티벌 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13480",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T17:00:00+09:00"
-    ]
-   ],
-   "venue": "조선대학교",
-   "limit": null,
-   "views": 23,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-11T13:25:27.932585+09:00"
-  },
   "melon:13478": {
    "id": "13478",
    "title": "빵빵이의 일상 〈옥지의 퇴마록 : 지옥편〉 몰입형 체험전 티켓 오픈 안내",
@@ -7583,30 +7562,6 @@
     "콘서트"
    ],
    "found": "2026-12-11T17:22:01.162038+09:00"
-  },
-  "yes24:18976": {
-   "id": "18976",
-   "title": "D-3 2026.12.14(월) 17:00 2027 우리들의 발라드2 전국투어 콘서트 - 전주 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18976&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T17:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-11T19:08:01.764976+09:00"
   },
   "yes24:18977": {
    "id": "18977",
@@ -13551,6 +13506,66 @@
     "제외 키워드"
    ],
    "found": "2026-12-21T16:53:42.313962+09:00"
+  },
+  "interpark:26017985": {
+   "id": "26017985",
+   "title": "심승엽 귀국 피아노 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017985",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-21T17:46:00.917406+09:00"
+  },
+  "interpark:26017986": {
+   "id": "26017986",
+   "title": "sun_2027 지정석 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017986",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-21T17:46:01.617901+09:00"
+  },
+  "ticketlink:66864": {
+   "id": "66864",
+   "title": "2027 MC배 토크콘서트 ​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66864",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "일지아트홀",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-21T17:46:02.526093+09:00"
   }
  },
  "rescan_v2": true
