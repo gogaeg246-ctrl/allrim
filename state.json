@@ -1000,7 +1000,8 @@
   "ticketlink:66864",
   "interpark:26017989",
   "interpark:26017990",
-  "ticketlink:66865"
+  "ticketlink:66865",
+  "melon:9729"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1276,7 +1277,7 @@
   }
  },
  "last_summary": "2026-12-21",
- "updated": "2026-12-21T23:38:09.944782+09:00",
+ "updated": "2026-12-22T00:33:33.217251+09:00",
  "threshold": 6,
  "nol_last_id": 26017990,
  "all": {
@@ -13580,6 +13581,25 @@
     "단독판매"
    ],
    "found": "2026-12-21T18:43:26.065446+09:00"
+  },
+  "melon:9729": {
+   "id": "9729",
+   "title": "[추후 일정 공지] 뮤지컬 〈웃는 남자〉 2차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=9729",
+   "source": "melon",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": 5484,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-22T00:33:33.217203+09:00"
   }
  },
  "rescan_v2": true
