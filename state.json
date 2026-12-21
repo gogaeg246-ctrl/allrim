@@ -1276,7 +1276,7 @@
   }
  },
  "last_summary": "2026-12-21",
- "updated": "2026-12-21T19:39:49.563556+09:00",
+ "updated": "2026-12-21T20:37:40.872108+09:00",
  "threshold": 6,
  "nol_last_id": 26017990,
  "all": {
@@ -7584,30 +7584,6 @@
     "콘서트"
    ],
    "found": "2026-12-11T19:08:03.165668+09:00"
-  },
-  "melon:13493": {
-   "id": "13493",
-   "title": "유희도 연말팬미팅 〈How Have You Been〉 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13493",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T20:00:00+09:00"
-    ]
-   ],
-   "venue": "얼라이브홀",
-   "limit": null,
-   "views": 112,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-12-12T00:05:06.386475+09:00"
   },
   "melon:13490": {
    "id": "13490",
