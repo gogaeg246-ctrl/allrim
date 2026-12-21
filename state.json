@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66855,
+ "ticketlink_last_id": 66858,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -966,7 +966,20 @@
   "interpark:26017957",
   "interpark:26017958",
   "interpark:26017959",
-  "ticketlink:66855"
+  "ticketlink:66855",
+  "interpark:26017961",
+  "interpark:26017962",
+  "interpark:26017963",
+  "interpark:26017964",
+  "interpark:26017965",
+  "interpark:26017966",
+  "ticketlink:66856",
+  "ticketlink:66857",
+  "ticketlink:66858",
+  "yes24:19007",
+  "yes24:19009",
+  "yes24:18943",
+  "yes24:19010"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1242,9 +1255,9 @@
   }
  },
  "last_summary": "2026-12-21",
- "updated": "2026-12-21T09:51:16.748109+09:00",
+ "updated": "2026-12-21T11:06:03.425080+09:00",
  "threshold": 6,
- "nol_last_id": 26017959,
+ "nol_last_id": 26017966,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -3502,30 +3515,6 @@
    ],
    "found": "2026-11-30T09:10:20.806574+09:00"
   },
-  "interpark:26017289": {
-   "id": "26017289",
-   "title": "빈방 있습니까 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017289",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-11-30T10:52:31.302582+09:00"
-  },
   "interpark:26017294": {
    "id": "26017294",
    "title": "뮤지컬 워더링하이츠(WUTHERING HEIGHTS) - 월드 프리미어 뮤지컬 일정 및 예매",
@@ -5403,28 +5392,6 @@
    ],
    "found": "2026-12-08T10:49:07.821982+09:00"
   },
-  "interpark:26017590": {
-   "id": "26017590",
-   "title": "이은진 피아노 독주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017590",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-08T11:47:27.601178+09:00"
-  },
   "ticketlink:66737": {
    "id": "66737",
    "title": "(2027년 겨울특선 명작 가족뮤지컬) 미녀와야수 -경남진주 티켓오픈 안내",
@@ -5590,30 +5557,6 @@
    "reasons": [],
    "found": "2026-12-08T17:18:51.546206+09:00"
   },
-  "interpark:26017604": {
-   "id": "26017604",
-   "title": "뮤지컬 타키포오 ［몬스터 전쟁의 서막 ; 더 좀비］ - 수원 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017604",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-08T17:18:52.246895+09:00"
-  },
   "interpark:26017605": {
    "id": "26017605",
    "title": "다비드 자맹: 자유로이, 해방되어 전시/행사 일정 및 예매",
@@ -5681,28 +5624,6 @@
     "단독판매"
    ],
    "found": "2026-12-08T17:18:56.624412+09:00"
-  },
-  "interpark:26017612": {
-   "id": "26017612",
-   "title": "연극 ‘태우다 마침내’ 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017612",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-08T18:40:13.658870+09:00"
   },
   "melon:13463": {
    "id": "13463",
@@ -6229,28 +6150,6 @@
    ],
    "found": "2026-12-09T18:28:22.270884+09:00"
   },
-  "interpark:26017656": {
-   "id": "26017656",
-   "title": "우석훈코미디단편선 - 고양 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017656",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-09T18:28:23.672059+09:00"
-  },
   "interpark:26017659": {
    "id": "26017659",
    "title": "K-Flute Quartet 창단연주회 클래식 일정 및 예매",
@@ -6564,30 +6463,6 @@
    ],
    "found": "2026-12-10T11:48:41.903765+09:00"
   },
-  "interpark:26017677": {
-   "id": "26017677",
-   "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 ＇김장훈, 다시 날다＇ - 안산 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017677",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-10T11:48:42.604279+09:00"
-  },
   "interpark:26017678": {
    "id": "26017678",
    "title": "타르튀프 : 위선자의 몸 연극 일정 및 예매",
@@ -6652,30 +6527,6 @@
     "팬미팅"
    ],
    "found": "2026-12-10T15:36:49.579123+09:00"
-  },
-  "interpark:26017682": {
-   "id": "26017682",
-   "title": "［파이널콜］ 뮤지컬 〈담배가게 아가씨〉 - 비지정석 뮤지컬 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017682",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-10T15:36:50.279610+09:00"
   },
   "interpark:26017683": {
    "id": "26017683",
@@ -6856,52 +6707,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-10T18:01:02.918949+09:00"
-  },
-  "interpark:26017704": {
-   "id": "26017704",
-   "title": "［파이널콜］［대전］ 가족뮤지컬 〈로보카폴리 - 브룸스타운의 에너지를 지켜라!〉 - 비지정석 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017704",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-10T18:01:03.619469+09:00"
-  },
-  "interpark:26017707": {
-   "id": "26017707",
-   "title": "［파이널콜］ 대학로 대표 코믹 연극 〈오백에삼십〉 - 서울 - 비지정석 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017707",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T19:42:29.642709+09:00"
   },
   "interpark:26017708": {
    "id": "26017708",
@@ -8942,28 +8747,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-14T15:53:23.091778+09:00"
-  },
-  "melon:13495": {
-   "id": "13495",
-   "title": "대학로 코믹 연극 〈오백에 삼십〉 1월 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13495",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T10:00:00+09:00"
-    ]
-   ],
-   "venue": "JTN아트홀 3관 4층",
-   "limit": null,
-   "views": 171,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T15:53:24.877771+09:00"
   },
   "melon:13497": {
    "id": "13497",
@@ -13351,6 +13134,310 @@
     "뮤지컬"
    ],
    "found": "2026-12-21T09:51:16.748080+09:00"
+  },
+  "interpark:26017961": {
+   "id": "26017961",
+   "title": "SC BRIGHT Rising Concert - 부산 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017961",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-21T11:05:54.422104+09:00"
+  },
+  "interpark:26017962": {
+   "id": "26017962",
+   "title": "2027 지니(GEENIE) 전국투어 콘서트 - 대구 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017962",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 4,
+   "reasons": [
+    "1인 2매",
+    "콘서트"
+   ],
+   "found": "2026-12-21T11:05:55.122455+09:00"
+  },
+  "interpark:26017963": {
+   "id": "26017963",
+   "title": "GS아트센터 × 국립심포니오케스트라 어린이를 위한 〈필하모니아 판타스티크〉 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017963",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-05T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-21T11:05:55.822768+09:00"
+  },
+  "interpark:26017964": {
+   "id": "26017964",
+   "title": "시네마 뮤직 콘서트 BOX OFFICE LIVE : 영화가 들리는 순간 2027 - 인천 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017964",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-21T11:05:56.523141+09:00"
+  },
+  "interpark:26017965": {
+   "id": "26017965",
+   "title": "용인어린이상상의숲 공연놀이터 〈매직컬 스크루지〉 - 용인 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017965",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-21T11:05:57.223585+09:00"
+  },
+  "interpark:26017966": {
+   "id": "26017966",
+   "title": "［2027 서울］아라리오뮤지엄 인 스페이스 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017966",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-21T11:05:57.923978+09:00"
+  },
+  "ticketlink:66856": {
+   "id": "66856",
+   "title": "카피추 뮤직 토크 콘서트 : 천지창조 - 충주 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66856",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "호암예술회관",
+   "limit": null,
+   "views": 10,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-21T11:05:58.823178+09:00"
+  },
+  "ticketlink:66857": {
+   "id": "66857",
+   "title": "[단독판매]뮤지컬 2차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66857",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": true,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "뮤지컬",
+    "단독판매"
+   ],
+   "found": "2026-12-21T11:05:59.721624+09:00"
+  },
+  "ticketlink:66858": {
+   "id": "66858",
+   "title": "2027 경북대학교 신년음악회 - 대구 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66858",
+   "source": "ticketlink",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-05T10:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2027-01-11T10:00:00+09:00"
+    ]
+   ],
+   "venue": "경북대학교 대강당",
+   "limit": 2,
+   "views": 19,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-21T11:06:00.623523+09:00"
+  },
+  "yes24:19007": {
+   "id": "19007",
+   "title": "Today 2026.12.21(월) 18:00 2027 NEW FAN MEETING NEW Chapter [EP.1 Prologue] 티켓 오픈 안내 단독",
+   "url": "https://ticket.yes24.com/Notice#id=19007&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-21T18:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "팬미팅"
+   ],
+   "found": "2026-12-21T11:06:01.323876+09:00"
+  },
+  "yes24:19009": {
+   "id": "19009",
+   "title": "D-1 2026.12.22(화) 15:00 뮤지컬 [피장파장의 오류] 그래이공 티켓오픈 안내 단독",
+   "url": "https://ticket.yes24.com/Notice#id=19009&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T15:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-21T11:06:02.024270+09:00"
+  },
+  "yes24:18943": {
+   "id": "18943",
+   "title": "D-1 2026.12.22(화) 18:00 Chevon pre. Yoshinani ~ GAIDEN ~ 2027 in Seoul 티켓 오픈 안내 단독",
+   "url": "https://ticket.yes24.com/Notice#id=18943&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T18:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-21T11:06:02.724661+09:00"
+  },
+  "yes24:19010": {
+   "id": "19010",
+   "title": "D-1 2026.12.22(화) 20:00 777 Festival vol.7 티켓 오픈 안내 단독",
+   "url": "https://ticket.yes24.com/Notice#id=19010&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-21T11:06:03.425034+09:00"
   }
  },
  "rescan_v2": true
