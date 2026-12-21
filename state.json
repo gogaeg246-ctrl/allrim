@@ -990,7 +990,10 @@
   "interpark:26017975",
   "ticketlink:66861",
   "ticketlink:66862",
-  "ticketlink:66863"
+  "ticketlink:66863",
+  "interpark:26017979",
+  "interpark:26017980",
+  "interpark:26017981"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1266,9 +1269,9 @@
   }
  },
  "last_summary": "2026-12-21",
- "updated": "2026-12-21T14:24:18.131296+09:00",
+ "updated": "2026-12-21T15:20:54.151741+09:00",
  "threshold": 6,
- "nol_last_id": 26017977,
+ "nol_last_id": 26017981,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -6371,30 +6374,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-10T11:48:43.304884+09:00"
-  },
-  "interpark:26017681": {
-   "id": "26017681",
-   "title": "AHN JAE WOOK FANMEETING 2027 ？Our Drama~presented by 한류피아 20주년 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017681",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T15:00:00+09:00"
-    ]
-   ],
-   "venue": "닛쇼홀(일본 도쿄, 토라노몬)",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-12-10T15:36:49.579123+09:00"
   },
   "interpark:26017683": {
    "id": "26017683",
@@ -13499,6 +13478,76 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-21T14:24:18.131252+09:00"
+  },
+  "interpark:26017979": {
+   "id": "26017979",
+   "title": "월드 애니메이션 OST 콘서트 - 광주 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017979",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T16:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-21T15:20:52.750676+09:00"
+  },
+  "interpark:26017980": {
+   "id": "26017980",
+   "title": "2027 겨울방학 체험전 브레드이발소 : 미래놀이터 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017980",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T09:00:00+09:00"
+    ]
+   ],
+   "venue": "아트랑",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-21T15:20:53.451175+09:00"
+  },
+  "interpark:26017981": {
+   "id": "26017981",
+   "title": "［서울］2027년 1월~2월_어둠속의대화(DIALOGUE IN THE DARK) 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017981",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-21T15:20:54.151699+09:00"
   }
  },
  "rescan_v2": true
