@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66858,
+ "ticketlink_last_id": 66860,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -979,7 +979,13 @@
   "yes24:19007",
   "yes24:19009",
   "yes24:18943",
-  "yes24:19010"
+  "yes24:19010",
+  "interpark:26017967",
+  "interpark:26017969",
+  "interpark:26017972",
+  "melon:13529",
+  "ticketlink:66859",
+  "ticketlink:66860"
  ],
  "hot": {
   "ticketlink:66636": {
@@ -1255,9 +1261,9 @@
   }
  },
  "last_summary": "2026-12-21",
- "updated": "2026-12-21T11:06:03.425080+09:00",
+ "updated": "2026-12-21T12:13:58.515847+09:00",
  "threshold": 6,
- "nol_last_id": 26017966,
+ "nol_last_id": 26017972,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5812,30 +5818,6 @@
    ],
    "found": "2026-12-09T11:13:41.802895+09:00"
   },
-  "interpark:26017629": {
-   "id": "26017629",
-   "title": "락 다이브 인 울산 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017629",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T12:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-09T12:48:41.636640+09:00"
-  },
   "ticketlink:66744": {
    "id": "66744",
    "title": "미국 프린스턴대 아카펠라 그룹 카젠재머스 내한공연 티켓오픈 안내",
@@ -7757,28 +7739,6 @@
     "콘서트"
    ],
    "found": "2026-12-11T17:22:01.162038+09:00"
-  },
-  "yes24:18970": {
-   "id": "18970",
-   "title": "D-3 2026.12.14(월) 12:00 Bleech 9:3 BABO 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18970&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-14T12:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T19:08:00.364169+09:00"
   },
   "yes24:18973": {
    "id": "18973",
@@ -13438,6 +13398,143 @@
     "콘서트"
    ],
    "found": "2026-12-21T11:06:03.425034+09:00"
+  },
+  "interpark:26017967": {
+   "id": "26017967",
+   "title": "쉿! 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017967",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T16:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-21T12:13:53.446975+09:00"
+  },
+  "interpark:26017969": {
+   "id": "26017969",
+   "title": "뮤지컬 〈브라더스 까라마조프〉 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017969",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-06T15:00:00+09:00"
+    ]
+   ],
+   "venue": "대학로 자유극장",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-21T12:13:54.147915+09:00"
+  },
+  "interpark:26017972": {
+   "id": "26017972",
+   "title": "［동탄］2027년 1월~2월_어둠속의대화(DIALOGUE IN THE DARK) 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017972",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-21T12:13:54.848595+09:00"
+  },
+  "melon:13529": {
+   "id": "13529",
+   "title": "UNBUTTON 2027 : 87DANCE 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13529",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-22T20:00:00+09:00"
+    ]
+   ],
+   "venue": "KT&G 상상마당 홍대 라이브홀",
+   "limit": null,
+   "views": 72,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-21T12:13:56.699366+09:00"
+  },
+  "ticketlink:66859": {
+   "id": "66859",
+   "title": "2027 오리지널 가족매직컬광주 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66859",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "광산문화예술회관",
+   "limit": null,
+   "views": 29,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-21T12:13:57.602690+09:00"
+  },
+  "ticketlink:66860": {
+   "id": "66860",
+   "title": "[피처링_트랙 62] 뮤지컬 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66860",
+   "source": "ticketlink",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T14:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2027-01-14T20:00:00+09:00"
+    ]
+   ],
+   "venue": "플러스씨어터",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-21T12:13:58.515802+09:00"
   }
  },
  "rescan_v2": true
