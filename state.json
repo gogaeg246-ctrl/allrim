@@ -1031,41 +1031,12 @@
   "yes24:19013",
   "yes24:19011",
   "yes24:19015",
-  "yes24:19003"
+  "yes24:19003",
+  "interpark:26018018",
+  "interpark:26018019",
+  "interpark:26018020"
  ],
  "hot": {
-  "ticketlink:66665": {
-   "id": "66665",
-   "title": "2027 뮤지컬 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66665",
-   "source": "ticketlink",
-   "times": [
-    [
-     "선예매",
-     "2026-12-09T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-15T11:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-15T14:00:00+09:00"
-    ]
-   ],
-   "venue": "이화여자대학교 삼성홀",
-   "limit": null,
-   "views": 635,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "score": 6,
-   "reasons": [
-    "선예매",
-    "뮤지컬",
-    "소규모 공연장"
-   ],
-   "found": "2026-11-29T18:23:06.924972+09:00"
-  },
   "melon:13340": {
    "id": "13340",
    "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE 티켓 오픈 안내",
@@ -1171,9 +1142,9 @@
   }
  },
  "last_summary": "2026-12-22",
- "updated": "2026-12-22T13:37:31.328823+09:00",
+ "updated": "2026-12-22T14:36:15.547789+09:00",
  "threshold": 6,
- "nol_last_id": 26018015,
+ "nol_last_id": 26018020,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -1965,38 +1936,6 @@
     "뮤지컬"
    ],
    "found": "2026-11-29T17:58:00.091522+09:00"
-  },
-  "ticketlink:66665": {
-   "id": "66665",
-   "title": "2027 뮤지컬 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66665",
-   "source": "ticketlink",
-   "times": [
-    [
-     "선예매",
-     "2026-12-09T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-15T11:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-15T14:00:00+09:00"
-    ]
-   ],
-   "venue": "이화여자대학교 삼성홀",
-   "limit": null,
-   "views": 635,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "score": 6,
-   "reasons": [
-    "선예매",
-    "뮤지컬",
-    "소규모 공연장"
-   ],
-   "found": "2026-11-29T18:23:06.924972+09:00"
   },
   "interpark:26016979": {
    "id": "26016979",
@@ -4170,30 +4109,6 @@
    ],
    "found": "2026-12-03T08:42:42.766917+09:00"
   },
-  "interpark:26017434": {
-   "id": "26017434",
-   "title": "뮤지컬 〈장수탕 선녀님〉 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017434",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-03T08:42:43.467676+09:00"
-  },
   "interpark:26017435": {
    "id": "26017435",
    "title": "［클래시카우(Classicow)］ 숲속친구들 : The Little Forest Friends 아동/가족 일정 및 예매",
@@ -5732,30 +5647,6 @@
    ],
    "found": "2026-12-10T05:00:17.808442+09:00"
   },
-  "interpark:26017664": {
-   "id": "26017664",
-   "title": "인간 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017664",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 1,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 1매"
-   ],
-   "found": "2026-12-10T10:00:46.766090+09:00"
-  },
   "interpark:26017670": {
    "id": "26017670",
    "title": "최고은 피아노 독주회 클래식 일정 및 예매",
@@ -5777,30 +5668,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-10T11:48:39.802068+09:00"
-  },
-  "interpark:26017673": {
-   "id": "26017673",
-   "title": "치에 아야도 내한공연 - Just DO JAZZ 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017673",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-10T11:48:40.502649+09:00"
   },
   "interpark:26017676": {
    "id": "26017676",
@@ -6088,28 +5955,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-11T09:54:32.826898+09:00"
-  },
-  "interpark:26017719": {
-   "id": "26017719",
-   "title": "평범한？ 거짓말! 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017719",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T11:37:25.826766+09:00"
   },
   "interpark:26017720": {
    "id": "26017720",
@@ -6452,30 +6297,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-11T15:03:43.787271+09:00"
-  },
-  "interpark:26017746": {
-   "id": "26017746",
-   "title": "2027 부평아트센터 안부시리즈 〈2027 신년음악회〉 - 인천 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017746",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T14:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": 1,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 1매"
-   ],
-   "found": "2026-12-11T15:03:44.487821+09:00"
   },
   "interpark:26017748": {
    "id": "26017748",
@@ -13390,6 +13211,73 @@
     "뮤지컬"
    ],
    "found": "2026-12-22T12:36:07.649579+09:00"
+  },
+  "interpark:26018018": {
+   "id": "26018018",
+   "title": "［얼리버드］ 키크니 특별전 in 부산 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018018",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T00:00:00+09:00"
+    ]
+   ],
+   "venue": "피아크 2F",
+   "limit": 10,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-22T14:36:14.146755+09:00"
+  },
+  "interpark:26018019": {
+   "id": "26018019",
+   "title": "〈THE PAGE : 사라진 질문〉 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018019",
+   "source": "interpark",
+   "times": [],
+   "venue": "삼청동 갈다",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-22T14:36:14.847258+09:00"
+  },
+  "interpark:26018020": {
+   "id": "26018020",
+   "title": "［얼리버드］ 우연히 웨스 앤더슨 부산전 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018020",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-22T14:36:15.547752+09:00"
   }
  },
  "rescan_v2": true
