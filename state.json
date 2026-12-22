@@ -1156,7 +1156,7 @@
   }
  },
  "last_summary": "2026-12-22",
- "updated": "2026-12-22T19:33:50.195003+09:00",
+ "updated": "2026-12-22T20:28:38.275421+09:00",
  "threshold": 6,
  "nol_last_id": 26018037,
  "all": {
@@ -5067,30 +5067,6 @@
    ],
    "found": "2026-12-08T11:47:29.458565+09:00"
   },
-  "melon:13460": {
-   "id": "13460",
-   "title": "Whiteusedsocks 단독 콘서트 ‘as we are’ : 롤링 32주년 기념공연 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13460",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T20:00:00+09:00"
-    ]
-   ],
-   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
-   "limit": null,
-   "views": 56,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-08T13:53:18.816306+09:00"
-  },
   "interpark:26017594": {
    "id": "26017594",
    "title": "GS아트센터 테스트_아담수난곡 뮤지컬 일정 및 예매",
@@ -5213,30 +5189,6 @@
     "단독판매"
    ],
    "found": "2026-12-08T17:18:56.624412+09:00"
-  },
-  "melon:13463": {
-   "id": "13463",
-   "title": "NIKKE ORCHESTRAL CONCERT 「Echoes of Eternity」 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13463",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T20:00:00+09:00"
-    ]
-   ],
-   "venue": "고양아람누리 아람극장",
-   "limit": null,
-   "views": 62,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-08T18:40:16.922148+09:00"
   },
   "ticketlink:66742": {
    "id": "66742",
@@ -6150,30 +6102,6 @@
    "reasons": [],
    "found": "2026-12-11T15:03:39.583710+09:00"
   },
-  "interpark:26017740": {
-   "id": "26017740",
-   "title": "마르크 샤갈 특별전 부산 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017740",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T20:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-11T15:03:40.284223+09:00"
-  },
   "interpark:26017741": {
    "id": "26017741",
    "title": "뮤지컬 타키포오 ［몬스터 전쟁의 서막 ; 더 좀비］- 김해 아동/가족 일정 및 예매",
@@ -6681,30 +6609,6 @@
     "콘서트"
    ],
    "found": "2026-12-14T09:56:42.166718+09:00"
-  },
-  "yes24:18966": {
-   "id": "18966",
-   "title": "D-1 2026.12.15(화) 20:00 김용빈 전국투어 콘서트 ‘동행’ in 전주 티켓 오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18966&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-14T09:56:43.567459+09:00"
   },
   "yes24:18972": {
    "id": "18972",
