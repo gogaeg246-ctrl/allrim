@@ -1047,7 +1047,8 @@
   "ticketlink:66877",
   "interpark:26018035",
   "interpark:26018036",
-  "interpark:26018037"
+  "interpark:26018037",
+  "melon:13534"
  ],
  "hot": {
   "melon:13340": {
@@ -1155,7 +1156,7 @@
   }
  },
  "last_summary": "2026-12-22",
- "updated": "2026-12-22T18:37:19.306598+09:00",
+ "updated": "2026-12-22T19:33:50.195003+09:00",
  "threshold": 6,
  "nol_last_id": 26018037,
  "all": {
@@ -13554,6 +13555,30 @@
     "1인 2매"
    ],
    "found": "2026-12-22T18:37:19.306552+09:00"
+  },
+  "melon:13534": {
+   "id": "13534",
+   "title": "ORORA〈On My Way (Extended)〉LP 발매 기념 음감회 & 어쿠스틱 라이브 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13534",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T19:00:00+09:00"
+    ]
+   ],
+   "venue": "살롱문보우",
+   "limit": null,
+   "views": 77,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-22T19:33:50.194958+09:00"
   }
  },
  "rescan_v2": true
