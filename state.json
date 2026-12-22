@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66865,
+ "ticketlink_last_id": 66867,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1006,145 +1006,15 @@
   "interpark:26017993",
   "interpark:26017994",
   "interpark:26017995",
-  "interpark:26017996"
+  "interpark:26017996",
+  "interpark:26017997",
+  "interpark:26017998",
+  "interpark:26017999",
+  "interpark:26018000",
+  "ticketlink:66866",
+  "ticketlink:66867"
  ],
  "hot": {
-  "ticketlink:66636": {
-   "id": "66636",
-   "title": "[단독판매] 2026 IDID FAN PARTY 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66636",
-   "source": "ticketlink",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-11T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-14T21:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-14T21:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-15T10:00:00+09:00"
-    ]
-   ],
-   "venue": "연세대학교 대강당",
-   "limit": 1,
-   "views": 1872,
-   "genre": "기타",
-   "exclusive": true,
-   "score": 6,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "단독판매"
-   ],
-   "found": "2026-11-29T18:22:39.550548+09:00"
-  },
-  "ticketlink:66637": {
-   "id": "66637",
-   "title": "[단독판매] 2026 CRAVITY CHRISTMAS FAN PARTY 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66637",
-   "source": "ticketlink",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-10T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-14T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-14T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-15T10:00:00+09:00"
-    ]
-   ],
-   "venue": "연세대학교 대강당",
-   "limit": 1,
-   "views": 2306,
-   "genre": "기타",
-   "exclusive": true,
-   "score": 6,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "단독판매"
-   ],
-   "found": "2026-11-29T18:22:40.440541+09:00"
-  },
-  "ticketlink:66638": {
-   "id": "66638",
-   "title": "[단독판매] 2026 MONSTA X KIHYUN FAN PARTY 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66638",
-   "source": "ticketlink",
-   "times": [
-    [
-     "선예매",
-     "2026-11-30T00:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-11T19:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-14T19:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-14T19:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-15T10:00:00+09:00"
-    ]
-   ],
-   "venue": "연세대학교 대강당",
-   "limit": 1,
-   "views": 5299,
-   "genre": "기타",
-   "exclusive": true,
-   "score": 6,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "단독판매"
-   ],
-   "found": "2026-11-29T18:22:41.347036+09:00"
-  },
   "ticketlink:66665": {
    "id": "66665",
    "title": "2027 뮤지컬 티켓오픈 안내",
@@ -1282,9 +1152,9 @@
   }
  },
  "last_summary": "2026-12-22",
- "updated": "2026-12-22T09:25:42.919106+09:00",
+ "updated": "2026-12-22T10:34:09.245173+09:00",
  "threshold": 6,
- "nol_last_id": 26017996,
+ "nol_last_id": 26018001,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -2076,142 +1946,6 @@
     "뮤지컬"
    ],
    "found": "2026-11-29T17:58:00.091522+09:00"
-  },
-  "ticketlink:66636": {
-   "id": "66636",
-   "title": "[단독판매] 2026 IDID FAN PARTY 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66636",
-   "source": "ticketlink",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-11T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-14T21:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-14T21:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-15T10:00:00+09:00"
-    ]
-   ],
-   "venue": "연세대학교 대강당",
-   "limit": 1,
-   "views": 1872,
-   "genre": "기타",
-   "exclusive": true,
-   "score": 6,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "단독판매"
-   ],
-   "found": "2026-11-29T18:22:39.550548+09:00"
-  },
-  "ticketlink:66637": {
-   "id": "66637",
-   "title": "[단독판매] 2026 CRAVITY CHRISTMAS FAN PARTY 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66637",
-   "source": "ticketlink",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-10T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-14T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-14T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-15T10:00:00+09:00"
-    ]
-   ],
-   "venue": "연세대학교 대강당",
-   "limit": 1,
-   "views": 2306,
-   "genre": "기타",
-   "exclusive": true,
-   "score": 6,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "단독판매"
-   ],
-   "found": "2026-11-29T18:22:40.440541+09:00"
-  },
-  "ticketlink:66638": {
-   "id": "66638",
-   "title": "[단독판매] 2026 MONSTA X KIHYUN FAN PARTY 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66638",
-   "source": "ticketlink",
-   "times": [
-    [
-     "선예매",
-     "2026-11-30T00:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-08T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-11T19:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-14T19:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-14T19:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-15T10:00:00+09:00"
-    ]
-   ],
-   "venue": "연세대학교 대강당",
-   "limit": 1,
-   "views": 5299,
-   "genre": "기타",
-   "exclusive": true,
-   "score": 6,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "단독판매"
-   ],
-   "found": "2026-11-29T18:22:41.347036+09:00"
   },
   "ticketlink:66665": {
    "id": "66665",
@@ -5032,30 +4766,6 @@
    "reasons": [],
    "found": "2026-12-04T18:41:21.127906+09:00"
   },
-  "ticketlink:66726": {
-   "id": "66726",
-   "title": "한국수력원자력 프리미어 뮤지컬 내한공연 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66726",
-   "source": "ticketlink",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T10:00:00+09:00"
-    ]
-   ],
-   "venue": "경주예술의전당 화랑홀",
-   "limit": 4,
-   "views": 20,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-05T11:22:15.262603+09:00"
-  },
   "ticketlink:66727": {
    "id": "66727",
    "title": "[울산] 가족뮤지컬 티켓오픈 안내",
@@ -5946,50 +5656,6 @@
    ],
    "found": "2026-12-09T16:04:32.158641+09:00"
   },
-  "interpark:26017659": {
-   "id": "26017659",
-   "title": "K-Flute Quartet 창단연주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017659",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-09T18:28:25.073267+09:00"
-  },
-  "interpark:26017660": {
-   "id": "26017660",
-   "title": "이정화 피아노 독주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017660",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-09T18:28:25.774256+09:00"
-  },
   "ticketlink:66749": {
    "id": "66749",
    "title": "2027 변진섭 전국투어 콘서트 : 변천사 시즌 2.7 : 타임머신 - 안산 티켓오픈 안내",
@@ -6203,30 +5869,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-10T15:36:50.980106+09:00"
-  },
-  "interpark:26017684": {
-   "id": "26017684",
-   "title": "서천꽃밭이야기 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017684",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-10T15:36:51.680648+09:00"
   },
   "interpark:26017685": {
    "id": "26017685",
@@ -7349,30 +6991,6 @@
     "콘서트"
    ],
    "found": "2026-12-14T09:56:42.166718+09:00"
-  },
-  "yes24:18980": {
-   "id": "18980",
-   "title": "D-1 2026.12.15(화) 10:00 2025-26 김창옥 토크콘서트 시즌5 - 광주 티켓 오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18980&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T10:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-14T09:56:42.867092+09:00"
   },
   "yes24:18966": {
    "id": "18966",
@@ -13347,6 +12965,135 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-22T09:25:40.835373+09:00"
+  },
+  "interpark:26017997": {
+   "id": "26017997",
+   "title": "〈질투〉 유승범 (LIVE CONCERT) ？ 인천 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017997",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-22T10:34:05.371024+09:00"
+  },
+  "interpark:26017998": {
+   "id": "26017998",
+   "title": "연극 〈관저의 100시간〉 - 부천 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017998",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T17:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-22T10:34:06.071533+09:00"
+  },
+  "interpark:26017999": {
+   "id": "26017999",
+   "title": "세상의 모든 플레이리스트 - 김요한 - 원주 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26017999",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-22T10:34:06.772098+09:00"
+  },
+  "interpark:26018000": {
+   "id": "26018000",
+   "title": "뮤지컬 갈라쇼 VOICE - 인천 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018000",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-22T10:34:07.472614+09:00"
+  },
+  "ticketlink:66866": {
+   "id": "66866",
+   "title": "[단독판매] 2027 KickFlip the 1st Tour in SEOUL 시야제한석 추가 티켓 오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66866",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-22T10:34:08.359884+09:00"
+  },
+  "ticketlink:66867": {
+   "id": "66867",
+   "title": "꾸러기음악회 - 부산 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66867",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-22T10:34:09.245125+09:00"
   }
  },
  "rescan_v2": true
