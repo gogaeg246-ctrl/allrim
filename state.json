@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66867,
+ "ticketlink_last_id": 66868,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1012,7 +1012,13 @@
   "interpark:26017999",
   "interpark:26018000",
   "ticketlink:66866",
-  "ticketlink:66867"
+  "ticketlink:66867",
+  "interpark:26018006",
+  "interpark:26018008",
+  "interpark:26018009",
+  "interpark:26018012",
+  "melon:13532",
+  "ticketlink:66868"
  ],
  "hot": {
   "ticketlink:66665": {
@@ -1152,9 +1158,9 @@
   }
  },
  "last_summary": "2026-12-22",
- "updated": "2026-12-22T10:34:09.245173+09:00",
+ "updated": "2026-12-22T11:37:59.133017+09:00",
  "threshold": 6,
- "nol_last_id": 26018001,
+ "nol_last_id": 26018012,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5119,30 +5125,6 @@
    ],
    "found": "2026-12-08T11:47:29.458565+09:00"
   },
-  "melon:13459": {
-   "id": "13459",
-   "title": "뮤지컬 〈레베카〉 4차 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13459",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T11:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": 128,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-08T13:53:17.945989+09:00"
-  },
   "melon:13460": {
    "id": "13460",
    "title": "Whiteusedsocks 단독 콘서트 ‘as we are’ : 롤링 32주년 기념공연 티켓 오픈 안내",
@@ -6026,28 +6008,6 @@
    "reasons": [],
    "found": "2026-12-10T19:42:30.343230+09:00"
   },
-  "interpark:26017710": {
-   "id": "26017710",
-   "title": "서울비르투오지 챔버오케스트라 신년음악회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017710",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T23:25:24.117201+09:00"
-  },
   "interpark:26017713": {
    "id": "26017713",
    "title": "첼리스트 심준호의 슈베르트 클래식 일정 및 예매",
@@ -6244,30 +6204,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-11T11:37:31.430913+09:00"
-  },
-  "interpark:26017733": {
-   "id": "26017733",
-   "title": "카메라타 안티콰 서울이 전하는 바로크음악 나눔 송년음악회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017733",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T11:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": 2,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 2매"
-   ],
-   "found": "2026-12-11T11:37:33.532341+09:00"
   },
   "interpark:26017734": {
    "id": "26017734",
@@ -13094,6 +13030,147 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-22T10:34:09.245125+09:00"
+  },
+  "interpark:26018006": {
+   "id": "26018006",
+   "title": "뮤지컬 번개맨 시즌3 〈엄마 아빠가 사라진 날〉 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018006",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-22T11:37:54.333690+09:00"
+  },
+  "interpark:26018008": {
+   "id": "26018008",
+   "title": "송지원 바이올린 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018008",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-22T11:37:55.034657+09:00"
+  },
+  "interpark:26018009": {
+   "id": "26018009",
+   "title": "코리안챔버오케스트라 2027 신년음악회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018009",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-22T11:37:55.735801+09:00"
+  },
+  "interpark:26018012": {
+   "id": "26018012",
+   "title": "THE BLACK SHEEP - 튜토리얼 프로젝트 〈파랑새〉 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018012",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T14:00:00+09:00"
+    ]
+   ],
+   "venue": "연희예술극장",
+   "limit": 1,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 1매"
+   ],
+   "found": "2026-12-22T11:37:56.436497+09:00"
+  },
+  "melon:13532": {
+   "id": "13532",
+   "title": "뮤지컬 〈두 도시 이야기〉 5차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T11:00:00+09:00"
+    ]
+   ],
+   "venue": "광림아트센터 BBCH홀",
+   "limit": 4,
+   "views": 29,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-22T11:37:58.231307+09:00"
+  },
+  "ticketlink:66868": {
+   "id": "66868",
+   "title": "뮤지컬 스위니토드(SWEENEY TODD) – 10주년 4차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66868",
+   "source": "ticketlink",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T14:00:00+09:00"
+    ]
+   ],
+   "venue": "디큐브 링크아트센터",
+   "limit": 1,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "1인 1매",
+    "뮤지컬"
+   ],
+   "found": "2026-12-22T11:37:59.132973+09:00"
   }
  },
  "rescan_v2": true
