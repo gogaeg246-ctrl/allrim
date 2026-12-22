@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66868,
+ "ticketlink_last_id": 66874,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1018,7 +1018,20 @@
   "interpark:26018009",
   "interpark:26018012",
   "melon:13532",
-  "ticketlink:66868"
+  "ticketlink:66868",
+  "interpark:26018013",
+  "interpark:26018015",
+  "melon:13533",
+  "ticketlink:66869",
+  "ticketlink:66870",
+  "ticketlink:66871",
+  "ticketlink:66872",
+  "ticketlink:66873",
+  "ticketlink:66874",
+  "yes24:19013",
+  "yes24:19011",
+  "yes24:19015",
+  "yes24:19003"
  ],
  "hot": {
   "ticketlink:66665": {
@@ -1158,9 +1171,9 @@
   }
  },
  "last_summary": "2026-12-22",
- "updated": "2026-12-22T11:37:59.133017+09:00",
+ "updated": "2026-12-22T12:36:07.649626+09:00",
  "threshold": 6,
- "nol_last_id": 26018012,
+ "nol_last_id": 26018015,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -6249,30 +6262,6 @@
    "reasons": [],
    "found": "2026-12-11T11:37:34.933170+09:00"
   },
-  "melon:13478": {
-   "id": "13478",
-   "title": "빵빵이의 일상 〈옥지의 퇴마록 : 지옥편〉 몰입형 체험전 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13478",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T12:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": 50,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-11T13:25:28.794800+09:00"
-  },
   "melon:13479": {
    "id": "13479",
    "title": "ARTBEAT 1ST FAN CONCERT 티켓 오픈 안내",
@@ -6301,54 +6290,6 @@
     "콘서트"
    ],
    "found": "2026-12-11T13:25:29.661554+09:00"
-  },
-  "interpark:26017737": {
-   "id": "26017737",
-   "title": "ForceBook (포스북) 내한 팬미팅 ［입장권］ 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017737",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T12:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-12-11T15:03:38.182589+09:00"
-  },
-  "interpark:26017738": {
-   "id": "26017738",
-   "title": "ForceBook (포스북) 내한 팬미팅 ［팬 베네핏 애드온］ 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017738",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T12:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-12-11T15:03:38.883171+09:00"
   },
   "interpark:26017739": {
    "id": "26017739",
@@ -13171,6 +13112,284 @@
     "뮤지컬"
    ],
    "found": "2026-12-22T11:37:59.132973+09:00"
+  },
+  "interpark:26018013": {
+   "id": "26018013",
+   "title": "창작가무극 〈신과 함께_저승편〉 (서울예술단 관계자) 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018013",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": 10,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-22T12:35:56.943715+09:00"
+  },
+  "interpark:26018015": {
+   "id": "26018015",
+   "title": "얼리버드 상품: 전이수 기획전 〈마음이 처음 만들어졌을 때부터〉 - 제주 전시/행사 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018015",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T10:00:00+09:00"
+    ]
+   ],
+   "venue": "갤러리 스타즈",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-22T12:35:57.644360+09:00"
+  },
+  "melon:13533": {
+   "id": "13533",
+   "title": "데카당 단독 콘서트 ‘M/M/R/S’ : 롤링 32주년 기념공연 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13533",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T20:00:00+09:00"
+    ]
+   ],
+   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
+   "limit": null,
+   "views": 34,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-22T12:35:59.463230+09:00"
+  },
+  "ticketlink:66869": {
+   "id": "66869",
+   "title": "[단독판매] 2027 정연호 콘서트 : 트롯플래닛 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66869",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-22T12:36:00.363280+09:00"
+  },
+  "ticketlink:66870": {
+   "id": "66870",
+   "title": "[단독판매] 2027 하루 콘서트 : 트롯플래닛​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66870",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-22T12:36:01.264561+09:00"
+  },
+  "ticketlink:66871": {
+   "id": "66871",
+   "title": "[단독판매] 2027 임창정 콘서트 : 트롯플래닛 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66871",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-22T12:36:02.161690+09:00"
+  },
+  "ticketlink:66872": {
+   "id": "66872",
+   "title": "[단독판매] 어린이 뮤지컬 - 파주 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66872",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": true,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-22T12:36:03.056624+09:00"
+  },
+  "ticketlink:66873": {
+   "id": "66873",
+   "title": "[단독판매] 어린이 뮤지컬 - 구로 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66873",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": true,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-22T12:36:03.955694+09:00"
+  },
+  "ticketlink:66874": {
+   "id": "66874",
+   "title": "[단독판매] 어린이 체험학습 뮤지컬 - 의정부 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66874",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": true,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-22T12:36:04.848092+09:00"
+  },
+  "yes24:19013": {
+   "id": "19013",
+   "title": "D-1 2026.12.23(수) 14:00 뮤지컬 [나르치스와 골드문트] 2차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=19013&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-22T12:36:05.548433+09:00"
+  },
+  "yes24:19011": {
+   "id": "19011",
+   "title": "D-1 2026.12.23(수) 18:00 LODIENTA IN JAPAN : Rising 〈YOUNITE〉 ~CONNECTING FLIGHT~ 티켓 오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=19011&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T18:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-22T12:36:06.248825+09:00"
+  },
+  "yes24:19015": {
+   "id": "19015",
+   "title": "D-2 2026.12.24(목) 11:00 카피추 뮤직 토크 콘서트 : 천지창조 - 충주 티켓 오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=19015&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T11:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-22T12:36:06.949204+09:00"
+  },
+  "yes24:19003": {
+   "id": "19003",
+   "title": "D-2 2026.12.24(목) 11:00 뮤지컬 [샤이닝] 3차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=19003&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T11:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-22T12:36:07.649579+09:00"
   }
  },
  "rescan_v2": true
