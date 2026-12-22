@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66874,
+ "ticketlink_last_id": 66877,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1039,7 +1039,12 @@
   "interpark:26018023",
   "interpark:26018024",
   "interpark:26018025",
-  "interpark:26018027"
+  "interpark:26018027",
+  "interpark:26018028",
+  "interpark:26018032",
+  "interpark:26018033",
+  "ticketlink:66876",
+  "ticketlink:66877"
  ],
  "hot": {
   "melon:13340": {
@@ -1147,9 +1152,9 @@
   }
  },
  "last_summary": "2026-12-22",
- "updated": "2026-12-22T15:36:19.065994+09:00",
+ "updated": "2026-12-22T16:57:09.538214+09:00",
  "threshold": 6,
- "nol_last_id": 26018027,
+ "nol_last_id": 26018034,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -13376,6 +13381,111 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-22T15:36:19.065929+09:00"
+  },
+  "interpark:26018028": {
+   "id": "26018028",
+   "title": "어린이가족뮤지컬 “신데렐라” - 수원 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018028",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-22T16:57:06.416006+09:00"
+  },
+  "interpark:26018032": {
+   "id": "26018032",
+   "title": "류이치 사카모토 트리뷰트 콘서트 - 대전 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018032",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T12:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-22T16:57:07.116572+09:00"
+  },
+  "interpark:26018033": {
+   "id": "26018033",
+   "title": "피아노의 숲 피아노 콘서트 - 대전 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018033",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T12:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-22T16:57:07.817133+09:00"
+  },
+  "ticketlink:66876": {
+   "id": "66876",
+   "title": "STILL & LOUD 2027 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66876",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "고양 KINTEX 제2전시장 8홀",
+   "limit": null,
+   "views": 69,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-22T16:57:08.679710+09:00"
+  },
+  "ticketlink:66877": {
+   "id": "66877",
+   "title": "[단독판매] TOTO 50th Anniversary Tour in Korea 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66877",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-22T16:57:09.538164+09:00"
   }
  },
  "rescan_v2": true
