@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66880,
+ "ticketlink_last_id": 66882,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1050,7 +1050,15 @@
   "interpark:26018037",
   "melon:13534",
   "ticketlink:66879",
-  "ticketlink:66880"
+  "ticketlink:66880",
+  "interpark:26018040",
+  "interpark:26018041",
+  "interpark:26018042",
+  "interpark:26018044",
+  "interpark:26018045",
+  "interpark:26018049",
+  "ticketlink:66881",
+  "ticketlink:66882"
  ],
  "hot": {
   "melon:13340": {
@@ -1158,9 +1166,9 @@
   }
  },
  "last_summary": "2026-12-23",
- "updated": "2026-12-23T09:28:14.062649+09:00",
+ "updated": "2026-12-23T10:34:46.278791+09:00",
  "threshold": 6,
- "nol_last_id": 26018037,
+ "nol_last_id": 26018049,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5593,28 +5601,6 @@
    ],
    "found": "2026-12-10T05:00:17.808442+09:00"
   },
-  "interpark:26017670": {
-   "id": "26017670",
-   "title": "최고은 피아노 독주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017670",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T11:48:39.802068+09:00"
-  },
   "interpark:26017676": {
    "id": "26017676",
    "title": "아샤트리 세번째 단독 콘서트 신년회 2027 콘서트 일정 및 예매",
@@ -5768,30 +5754,6 @@
    "reasons": [],
    "found": "2026-12-11T09:54:31.425830+09:00"
   },
-  "interpark:26017717": {
-   "id": "26017717",
-   "title": "스노우 버블 매직쇼 - 광주 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017717",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-11T09:54:32.826898+09:00"
-  },
   "interpark:26017720": {
    "id": "26017720",
    "title": "［얼리버드］ 2027 겨울방학 체험전 브레드이발소 : 미래놀이터 전시/행사 일정 및 예매",
@@ -5810,28 +5772,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-11T11:37:26.527197+09:00"
-  },
-  "interpark:26017721": {
-   "id": "26017721",
-   "title": "연극 〈생활연기〉 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017721",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T11:37:27.227992+09:00"
   },
   "interpark:26017723": {
    "id": "26017723",
@@ -6064,30 +6004,6 @@
    "reasons": [],
    "found": "2026-12-11T15:03:43.086772+09:00"
   },
-  "interpark:26017745": {
-   "id": "26017745",
-   "title": "바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017745",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T10:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-11T15:03:43.787271+09:00"
-  },
   "interpark:26017748": {
    "id": "26017748",
    "title": "［파이널콜］내 남친이 변했다 - 비지정석 연극 일정 및 예매",
@@ -6109,30 +6025,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-11T17:21:53.487972+09:00"
-  },
-  "interpark:26017749": {
-   "id": "26017749",
-   "title": "2027 주현미 전국투어 콘서트 〈내 인생의 노래〉 - 평택 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017749",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-11T17:21:54.188521+09:00"
   },
   "interpark:26017750": {
    "id": "26017750",
@@ -13251,6 +13143,180 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-23T09:28:12.700207+09:00"
+  },
+  "interpark:26018040": {
+   "id": "26018040",
+   "title": "2027 김종서 전국투어 콘서트 : 모두의 김종서 - 성남 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018040",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T14:00:00+09:00"
+    ]
+   ],
+   "venue": "성남아트리움 대극장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-23T10:34:41.013577+09:00"
+  },
+  "interpark:26018041": {
+   "id": "26018041",
+   "title": "지브리, 차이코프스키를 만나다 - 인천 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018041",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-23T10:34:41.714191+09:00"
+  },
+  "interpark:26018042": {
+   "id": "26018042",
+   "title": "제1회 부암전통문화릴레이 페스타 무용 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018042",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T09:00:00+09:00"
+    ]
+   ],
+   "venue": "부암아트센터 부암아트홀",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-23T10:34:42.414733+09:00"
+  },
+  "interpark:26018044": {
+   "id": "26018044",
+   "title": "지브리를 품은 클래식 - 대구 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018044",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-23T10:34:43.115314+09:00"
+  },
+  "interpark:26018045": {
+   "id": "26018045",
+   "title": "［파이널콜］뮤직드라마 〈망원동 브라더스〉 - 비지정석 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018045",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-23T10:34:43.815874+09:00"
+  },
+  "interpark:26018049": {
+   "id": "26018049",
+   "title": "대전시립합창단 어린이 음악회 〈아기돼지 삼형제〉 - 대전 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018049",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-23T10:34:44.516412+09:00"
+  },
+  "ticketlink:66881": {
+   "id": "66881",
+   "title": "[단독판매] 2027 유세윤과 i들 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66881",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-23T10:34:45.392215+09:00"
+  },
+  "ticketlink:66882": {
+   "id": "66882",
+   "title": "연극 3차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66882",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-23T10:34:46.278740+09:00"
   }
  },
  "rescan_v2": true
