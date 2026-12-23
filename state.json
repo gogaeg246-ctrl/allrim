@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66887,
+ "ticketlink_last_id": 66889,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1079,7 +1079,11 @@
   "melon:13537",
   "melon:13536",
   "interpark:26018065",
-  "ticketlink:66887"
+  "ticketlink:66887",
+  "melon:13540",
+  "melon:13541",
+  "ticketlink:66888",
+  "ticketlink:66889"
  ],
  "hot": {
   "melon:13340": {
@@ -1187,7 +1191,7 @@
   }
  },
  "last_summary": "2026-12-23",
- "updated": "2026-12-23T18:37:37.926719+09:00",
+ "updated": "2026-12-23T19:35:23.961691+09:00",
  "threshold": 6,
  "nol_last_id": 26018065,
  "all": {
@@ -5905,35 +5909,6 @@
     "콘서트"
    ],
    "found": "2026-12-11T19:08:03.165668+09:00"
-  },
-  "melon:13490": {
-   "id": "13490",
-   "title": "TeeTeePor 1st Korea Fanmeeting 〈My Beautiful, On A Shining Day〉 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13490",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-15T19:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-16T19:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": 2,
-   "views": 208,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 4,
-   "reasons": [
-    "1인 2매",
-    "팬미팅"
-   ],
-   "found": "2026-12-12T00:05:07.314496+09:00"
   },
   "melon:13492": {
    "id": "13492",
@@ -13329,6 +13304,93 @@
     "단독판매"
    ],
    "found": "2026-12-23T18:37:37.926646+09:00"
+  },
+  "melon:13540": {
+   "id": "13540",
+   "title": "QUARTER MUSIC OMNIBUS CONCERT: QUANTUM 2027 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13540",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T17:00:00+09:00"
+    ]
+   ],
+   "venue": "롤링홀",
+   "limit": null,
+   "views": 120,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-23T19:35:21.359828+09:00"
+  },
+  "melon:13541": {
+   "id": "13541",
+   "title": "CHOSNG LP Release Acoustic Live Concert [이를테면, 사랑 : Say, Love] 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13541",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T20:00:00+09:00"
+    ]
+   ],
+   "venue": "톤스튜디오 @마포구 성미산로 64-5",
+   "limit": null,
+   "views": 84,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-23T19:35:22.226757+09:00"
+  },
+  "ticketlink:66888": {
+   "id": "66888",
+   "title": "[단독판매] 가락극 김창조 흩어진 가락 (대전) 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66888",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-23T19:35:23.098204+09:00"
+  },
+  "ticketlink:66889": {
+   "id": "66889",
+   "title": "[단독판매] M4 콘서트 : 그놈들이 돌아왔다! -서울 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66889",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-23T19:35:23.961649+09:00"
   }
  },
  "rescan_v2": true
