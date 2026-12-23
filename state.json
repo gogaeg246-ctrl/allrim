@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66882,
+ "ticketlink_last_id": 66884,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1058,7 +1058,13 @@
   "interpark:26018045",
   "interpark:26018049",
   "ticketlink:66881",
-  "ticketlink:66882"
+  "ticketlink:66882",
+  "interpark:26018050",
+  "interpark:26018051",
+  "interpark:26018054",
+  "interpark:26018055",
+  "ticketlink:66883",
+  "ticketlink:66884"
  ],
  "hot": {
   "melon:13340": {
@@ -1166,9 +1172,9 @@
   }
  },
  "last_summary": "2026-12-23",
- "updated": "2026-12-23T10:34:46.278791+09:00",
+ "updated": "2026-12-23T11:40:03.346616+09:00",
  "threshold": 6,
- "nol_last_id": 26018049,
+ "nol_last_id": 26018055,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5642,30 +5648,6 @@
    "reasons": [],
    "found": "2026-12-10T11:48:43.304884+09:00"
   },
-  "interpark:26017689": {
-   "id": "26017689",
-   "title": "음악에 미치다, 피아노에 미치다! 월광 김현정 - 12.30 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017689",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 2,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 2매"
-   ],
-   "found": "2026-12-10T15:36:54.482647+09:00"
-  },
   "interpark:26017703": {
    "id": "26017703",
    "title": "지브리 OST 콘서트 : 디 오케스트라 - 고양 클래식 일정 및 예매",
@@ -5816,28 +5798,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-11T11:37:31.430913+09:00"
-  },
-  "interpark:26017734": {
-   "id": "26017734",
-   "title": "코펙스챔버오케스트라 제5회 정기연주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017734",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T11:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T11:37:34.232778+09:00"
   },
   "interpark:26017735": {
    "id": "26017735",
@@ -6349,30 +6309,6 @@
     "콘서트"
    ],
    "found": "2026-12-14T09:56:42.166718+09:00"
-  },
-  "yes24:18972": {
-   "id": "18972",
-   "title": "D-2 2026.12.16(수) 11:00 뮤지컬 [풍월주] 2차 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18972&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T11:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-14T09:56:44.267834+09:00"
   },
   "yes24:18969": {
    "id": "18969",
@@ -13317,6 +13253,133 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-23T10:34:46.278740+09:00"
+  },
+  "interpark:26018050": {
+   "id": "26018050",
+   "title": "오리지널 과학마술콘서트 시즌1 - 제천 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018050",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 10,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-23T11:39:59.546482+09:00"
+  },
+  "interpark:26018051": {
+   "id": "26018051",
+   "title": "THE BLACK SHEEP - 튜토리얼 프로젝트 〈엔리코 4세〉 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018051",
+   "source": "interpark",
+   "times": [],
+   "venue": "연희예술극장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-23T11:40:00.246880+09:00"
+  },
+  "interpark:26018054": {
+   "id": "26018054",
+   "title": "2027 빈필하모닉 신년음악회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018054",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-23T11:40:00.947227+09:00"
+  },
+  "interpark:26018055": {
+   "id": "26018055",
+   "title": "지브리 재즈나잇 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018055",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-31T11:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": 1,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 4,
+   "reasons": [
+    "1인 1매",
+    "콘서트"
+   ],
+   "found": "2026-12-23T11:40:01.647819+09:00"
+  },
+  "ticketlink:66883": {
+   "id": "66883",
+   "title": "프랑스 뮤지컬 마지막 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66883",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-23T11:40:02.496748+09:00"
+  },
+  "ticketlink:66884": {
+   "id": "66884",
+   "title": "[단독판매] 2027 KIMSUNGKYU 15th ANNIVERSARY [LV5 : LEGACY OF VOWS] IN SEOUL​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66884",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-23T11:40:03.346593+09:00"
   }
  },
  "rescan_v2": true
