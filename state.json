@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66886,
+ "ticketlink_last_id": 66887,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1077,7 +1077,9 @@
   "melon:13539",
   "melon:13538",
   "melon:13537",
-  "melon:13536"
+  "melon:13536",
+  "interpark:26018065",
+  "ticketlink:66887"
  ],
  "hot": {
   "melon:13340": {
@@ -1185,9 +1187,9 @@
   }
  },
  "last_summary": "2026-12-23",
- "updated": "2026-12-23T17:41:16.621587+09:00",
+ "updated": "2026-12-23T18:37:37.926719+09:00",
  "threshold": 6,
- "nol_last_id": 26018063,
+ "nol_last_id": 26018065,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -1968,30 +1970,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T18:20:32.136889+09:00"
-  },
-  "interpark:26017113": {
-   "id": "26017113",
-   "title": "2026 운타라의 생일맞이 팬미팅 스포츠 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017113",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T18:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-11-29T18:20:34.239233+09:00"
   },
   "melon:13340": {
    "id": "13340",
@@ -6057,30 +6035,6 @@
    ],
    "found": "2026-12-14T09:56:42.166718+09:00"
   },
-  "yes24:18942": {
-   "id": "18942",
-   "title": "D-2 2026.12.16(수) 18:00 【Minami (美波)】 Timesick Traveler 2027 in Seoul 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18942&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T18:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-14T09:56:45.668604+09:00"
-  },
   "interpark:26017760": {
    "id": "26017760",
    "title": "2027 HMF 해운대음악제 - CELEBRATING BEETHOVEN - 부산 클래식 일정 및 예매",
@@ -6686,28 +6640,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-14T18:24:30.051965+09:00"
-  },
-  "melon:13498": {
-   "id": "13498",
-   "title": "Rolling Quartz × ChRocktikal 〈ONE LOUD NEW YEAR〉 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13498",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T18:00:00+09:00"
-    ]
-   ],
-   "venue": "KT&G 상상마당 라이브홀",
-   "limit": null,
-   "views": 55,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T18:24:31.801559+09:00"
   },
   "melon:13499": {
    "id": "13499",
@@ -13355,6 +13287,48 @@
     "콘서트"
    ],
    "found": "2026-12-23T16:53:51.373022+09:00"
+  },
+  "interpark:26018065": {
+   "id": "26018065",
+   "title": "당 타이 손 피아노 리사이틀 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018065",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-08T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-23T18:37:37.038888+09:00"
+  },
+  "ticketlink:66887": {
+   "id": "66887",
+   "title": "[단독판매] 뮤지컬 (WHITE CLAWER)​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66887",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": true,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "뮤지컬",
+    "단독판매"
+   ],
+   "found": "2026-12-23T18:37:37.926646+09:00"
   }
  },
  "rescan_v2": true
