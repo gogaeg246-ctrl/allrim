@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66878,
+ "ticketlink_last_id": 66880,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1048,7 +1048,9 @@
   "interpark:26018035",
   "interpark:26018036",
   "interpark:26018037",
-  "melon:13534"
+  "melon:13534",
+  "ticketlink:66879",
+  "ticketlink:66880"
  ],
  "hot": {
   "melon:13340": {
@@ -1155,8 +1157,8 @@
    "found": "2026-12-15T21:56:38.096256+09:00"
   }
  },
- "last_summary": "2026-12-22",
- "updated": "2026-12-23T08:56:40.192013+09:00",
+ "last_summary": "2026-12-23",
+ "updated": "2026-12-23T09:28:14.062649+09:00",
  "threshold": 6,
  "nol_last_id": 26018037,
  "all": {
@@ -5654,94 +5656,6 @@
    "reasons": [],
    "found": "2026-12-10T11:48:43.304884+09:00"
   },
-  "interpark:26017683": {
-   "id": "26017683",
-   "title": "3월, 월간연주자 피아니스트 이승민 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017683",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T15:36:50.980106+09:00"
-  },
-  "interpark:26017685": {
-   "id": "26017685",
-   "title": "3월, 월간연주자 피아니스트 강혜리 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017685",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T15:36:52.381128+09:00"
-  },
-  "interpark:26017686": {
-   "id": "26017686",
-   "title": "3월, 월간듀오 피아니스트 김채원 ＆ 바이올리니스트 한정선 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017686",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T15:36:53.081627+09:00"
-  },
-  "interpark:26017688": {
-   "id": "26017688",
-   "title": "3월, 월간연주자 피아니스트 김선아 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017688",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T15:36:53.782145+09:00"
-  },
   "interpark:26017689": {
    "id": "26017689",
    "title": "음악에 미치다, 피아노에 미치다! 월광 김현정 - 12.30 클래식 일정 및 예매",
@@ -5765,28 +5679,6 @@
     "1인 2매"
    ],
    "found": "2026-12-10T15:36:54.482647+09:00"
-  },
-  "interpark:26017701": {
-   "id": "26017701",
-   "title": "Inner Voice 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017701",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-10T18:01:02.218354+09:00"
   },
   "interpark:26017703": {
    "id": "26017703",
@@ -5940,28 +5832,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-11T11:37:27.227992+09:00"
-  },
-  "interpark:26017722": {
-   "id": "26017722",
-   "title": "김혜림 바이올린 리사이틀 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017722",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T11:37:27.928464+09:00"
   },
   "interpark:26017723": {
    "id": "26017723",
@@ -6285,28 +6155,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-11T17:21:54.889077+09:00"
-  },
-  "interpark:26017751": {
-   "id": "26017751",
-   "title": "OPUS BRASS ENSEMBLE 정기연주회 Op2 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017751",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T17:21:55.589645+09:00"
   },
   "interpark:26017752": {
    "id": "26017752",
@@ -6682,30 +6530,6 @@
    ],
    "found": "2026-12-14T09:56:45.668604+09:00"
   },
-  "interpark:26017759": {
-   "id": "26017759",
-   "title": "담양곤충박물관 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017759",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "담양곤충박물관",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-14T11:50:17.171348+09:00"
-  },
   "interpark:26017760": {
    "id": "26017760",
    "title": "2027 HMF 해운대음악제 - CELEBRATING BEETHOVEN - 부산 클래식 일정 및 예매",
@@ -6775,30 +6599,6 @@
     "1인 2매"
    ],
    "found": "2026-12-14T11:50:19.272708+09:00"
-  },
-  "interpark:26017763": {
-   "id": "26017763",
-   "title": "IndeXist / 공유된 가치 - 사유의 파편들 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017763",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "시안미술관",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-14T11:50:19.973087+09:00"
   },
   "interpark:26017764": {
    "id": "26017764",
@@ -7100,30 +6900,6 @@
    "reasons": [],
    "found": "2026-12-14T11:50:29.779062+09:00"
   },
-  "interpark:26017778": {
-   "id": "26017778",
-   "title": "릴레이 모노드라마 스캐터코퍼 시즌14 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017778",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 2,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 2매"
-   ],
-   "found": "2026-12-14T13:38:38.213547+09:00"
-  },
   "interpark:26017779": {
    "id": "26017779",
    "title": "뮤지컬 〈두 도시 이야기〉 - 인천 뮤지컬 일정 및 예매",
@@ -7147,28 +6923,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-14T15:53:18.887697+09:00"
-  },
-  "interpark:26017780": {
-   "id": "26017780",
-   "title": "오퍼커션 앙상블 10주년 기념 연주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017780",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T15:53:19.588319+09:00"
   },
   "interpark:26017782": {
    "id": "26017782",
@@ -7333,28 +7087,6 @@
     "콘서트"
    ],
    "found": "2026-12-14T15:53:26.705754+09:00"
-  },
-  "interpark:26017796": {
-   "id": "26017796",
-   "title": "연극 〈백만보다 너 하나〉 - 청춘로맨틱코미디（대전） 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017796",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T18:24:27.950243+09:00"
   },
   "interpark:26017797": {
    "id": "26017797",
@@ -13483,6 +13215,42 @@
     "콘서트"
    ],
    "found": "2026-12-22T19:33:50.194958+09:00"
+  },
+  "ticketlink:66879": {
+   "id": "66879",
+   "title": "[서울] 뮤지컬 번개맨 시즌3 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66879",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "티켓링크 1975 씨어터",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-23T09:28:11.831951+09:00"
+  },
+  "ticketlink:66880": {
+   "id": "66880",
+   "title": "부산가야금거문고앙상블 정기연주회 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66880",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "부산문화회관 중극장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-23T09:28:12.700207+09:00"
   }
  },
  "rescan_v2": true
