@@ -1070,7 +1070,9 @@
   "interpark:26018059",
   "yes24:19027",
   "yes24:18991",
-  "yes24:19026"
+  "yes24:19026",
+  "interpark:26018060",
+  "interpark:26018061"
  ],
  "hot": {
   "melon:13340": {
@@ -1178,9 +1180,9 @@
   }
  },
  "last_summary": "2026-12-23",
- "updated": "2026-12-23T14:36:54.625124+09:00",
+ "updated": "2026-12-23T15:37:13.924637+09:00",
  "threshold": 6,
- "nol_last_id": 26018059,
+ "nol_last_id": 26018061,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -1218,50 +1220,6 @@
    ],
    "found": "2026-11-29T17:56:55.611742+09:00"
   },
-  "interpark:26017132": {
-   "id": "26017132",
-   "title": "국립심포니오케스트라 제269회 정기연주회 〈로맨틱 영혼 Ⅰ〉 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017132",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:56:56.312680+09:00"
-  },
-  "interpark:26017134": {
-   "id": "26017134",
-   "title": "국립심포니오케스트라 제271회 정기연주회 〈로맨틱 영혼 Ⅱ〉 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017134",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:56:57.714777+09:00"
-  },
   "interpark:26017135": {
    "id": "26017135",
    "title": "국립심포니오케스트라 시즌 오프닝 콘서트 클래식 일정 및 예매",
@@ -1297,28 +1255,6 @@
     "선예매"
    ],
    "found": "2026-11-29T17:56:58.415916+09:00"
-  },
-  "interpark:26017136": {
-   "id": "26017136",
-   "title": "국립심포니오케스트라 제270회 정기연주회 〈셰익스피어 인스퍼레이션〉 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017136",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:56:59.116845+09:00"
   },
   "interpark:26017137": {
    "id": "26017137",
@@ -1377,28 +1313,6 @@
    ],
    "found": "2026-11-29T17:57:01.220563+09:00"
   },
-  "interpark:26017146": {
-   "id": "26017146",
-   "title": "국립심포니오케스트라 제272회 정기연주회 〈로맨틱 영혼 Ⅲ〉 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017146",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:04.725032+09:00"
-  },
   "interpark:26017147": {
    "id": "26017147",
    "title": "2027년 특선 가족뮤지컬 〈 겨울이야기 〉 - 성남 아동/가족 일정 및 예매",
@@ -1435,50 +1349,6 @@
    "reasons": [],
    "found": "2026-11-29T17:57:08.228642+09:00"
   },
-  "interpark:26017154": {
-   "id": "26017154",
-   "title": "국립심포니오케스트라 제273회 정기연주회 〈오페라 인스퍼레이션〉 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017154",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:08.929391+09:00"
-  },
-  "interpark:26017155": {
-   "id": "26017155",
-   "title": "국립심포니오케스트라 제274회 정기연주회 〈괴테 인스퍼레이션〉 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017155",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:09.630325+09:00"
-  },
   "interpark:26017157": {
    "id": "26017157",
    "title": "뼈의 기록 연극 일정 및 예매",
@@ -1495,28 +1365,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T17:57:10.331296+09:00"
-  },
-  "interpark:26017158": {
-   "id": "26017158",
-   "title": "국립심포니오케스트라 제275회 정기연주회 〈베토벤 서거 200주기 기념 - 베토벤에게 바치는 헌사〉 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017158",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:11.032206+09:00"
   },
   "interpark:26017163": {
    "id": "26017163",
@@ -4624,50 +4472,6 @@
    ],
    "found": "2026-12-04T17:21:15.559087+09:00"
   },
-  "interpark:26017524": {
-   "id": "26017524",
-   "title": "국립심포니오케스트라 베토벤 서거 200주기 기념 : 실내악 시리즈 Ⅱ 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017524",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T18:41:19.726632+09:00"
-  },
-  "interpark:26017525": {
-   "id": "26017525",
-   "title": "국립심포니오케스트라 베토벤 서거 200주기 기념 : 실내악 시리즈 I 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017525",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T18:41:20.427227+09:00"
-  },
   "interpark:26017526": {
    "id": "26017526",
    "title": "대구시립교향악단「2027 신년음악회」 - 대구 클래식 일정 및 예매",
@@ -6247,30 +6051,6 @@
     "콘서트"
    ],
    "found": "2026-12-14T09:56:42.166718+09:00"
-  },
-  "yes24:18969": {
-   "id": "18969",
-   "title": "D-2 2026.12.16(수) 15:00 김건모. 35TH ANNIVERSARY LIVE TOUR - 인천 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18969&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-16T15:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-14T09:56:44.968214+09:00"
   },
   "yes24:18942": {
    "id": "18942",
@@ -13408,6 +13188,52 @@
     "콘서트"
    ],
    "found": "2026-12-23T14:36:54.625057+09:00"
+  },
+  "interpark:26018060": {
+   "id": "26018060",
+   "title": "막스 리히터 × 율리아 마르 〈새로운 사계〉 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018060",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-05T14:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-23T15:37:13.223836+09:00"
+  },
+  "interpark:26018061": {
+   "id": "26018061",
+   "title": "2027 경기아트센터 신년음악회 - 수원 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018061",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-23T15:37:13.924593+09:00"
   }
  },
  "rescan_v2": true
