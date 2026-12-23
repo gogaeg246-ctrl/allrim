@@ -1072,7 +1072,12 @@
   "yes24:18991",
   "yes24:19026",
   "interpark:26018060",
-  "interpark:26018061"
+  "interpark:26018061",
+  "interpark:26018063",
+  "melon:13539",
+  "melon:13538",
+  "melon:13537",
+  "melon:13536"
  ],
  "hot": {
   "melon:13340": {
@@ -1180,9 +1185,9 @@
   }
  },
  "last_summary": "2026-12-23",
- "updated": "2026-12-23T15:37:13.924637+09:00",
+ "updated": "2026-12-23T16:53:51.373068+09:00",
  "threshold": 6,
- "nol_last_id": 26018061,
+ "nol_last_id": 26018063,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -13234,6 +13239,122 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-23T15:37:13.924593+09:00"
+  },
+  "interpark:26018063": {
+   "id": "26018063",
+   "title": "2027 강서아트리움 신년음악회 〈우리가 사랑한 노래들〉 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018063",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T15:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-23T16:53:46.728564+09:00"
+  },
+  "melon:13539": {
+   "id": "13539",
+   "title": "페인터즈 3월 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13539",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T14:00:00+09:00"
+    ]
+   ],
+   "venue": "광화문 전용관(경향아트힐)",
+   "limit": null,
+   "views": 71,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-23T16:53:48.601472+09:00"
+  },
+  "melon:13538": {
+   "id": "13538",
+   "title": "겨울매미 : 서지영 첫 단독공연 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13538",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-23T18:00:00+09:00"
+    ]
+   ],
+   "venue": "우무지(서울시 마포구 독막로 8길 7, 지하 1층)",
+   "limit": 4,
+   "views": 198,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-23T16:53:49.527383+09:00"
+  },
+  "melon:13537": {
+   "id": "13537",
+   "title": "아나키 컬쳐 단독 콘서트 ‘ANARKI’ : 롤링 32주년 기념공연 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13537",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T20:00:00+09:00"
+    ]
+   ],
+   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
+   "limit": null,
+   "views": 128,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-23T16:53:50.441419+09:00"
+  },
+  "melon:13536": {
+   "id": "13536",
+   "title": "안희수 단독 콘서트 [미움이 이해에 닿기까지] – 부산 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13536",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T20:00:00+09:00"
+    ]
+   ],
+   "venue": "KT&G 상상마당 부산 라이브홀",
+   "limit": null,
+   "views": 128,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-23T16:53:51.373022+09:00"
   }
  },
  "rescan_v2": true
