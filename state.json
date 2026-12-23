@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66884,
+ "ticketlink_last_id": 66886,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1064,7 +1064,8 @@
   "interpark:26018054",
   "interpark:26018055",
   "ticketlink:66883",
-  "ticketlink:66884"
+  "ticketlink:66884",
+  "ticketlink:66885"
  ],
  "hot": {
   "melon:13340": {
@@ -1172,7 +1173,7 @@
   }
  },
  "last_summary": "2026-12-23",
- "updated": "2026-12-23T11:40:03.346616+09:00",
+ "updated": "2026-12-23T12:38:58.811775+09:00",
  "threshold": 6,
  "nol_last_id": 26018055,
  "all": {
@@ -13380,6 +13381,25 @@
     "단독판매"
    ],
    "found": "2026-12-23T11:40:03.346593+09:00"
+  },
+  "ticketlink:66885": {
+   "id": "66885",
+   "title": "[단독판매] [안동] KBS교향악단과 함께하는 2027 신년음악회 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66885",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-23T12:38:58.811753+09:00"
   }
  },
  "rescan_v2": true
