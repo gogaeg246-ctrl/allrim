@@ -1083,7 +1083,8 @@
   "melon:13540",
   "melon:13541",
   "ticketlink:66888",
-  "ticketlink:66889"
+  "ticketlink:66889",
+  "interpark:26018066"
  ],
  "hot": {
   "melon:13340": {
@@ -1191,9 +1192,9 @@
   }
  },
  "last_summary": "2026-12-23",
- "updated": "2026-12-23T23:21:44.034469+09:00",
+ "updated": "2026-12-24T00:17:36.266866+09:00",
  "threshold": 6,
- "nol_last_id": 26018065,
+ "nol_last_id": 26018066,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -13246,6 +13247,30 @@
     "단독판매"
    ],
    "found": "2026-12-23T19:35:23.961649+09:00"
+  },
+  "interpark:26018066": {
+   "id": "26018066",
+   "title": "프림로즈 4주년 팬미팅 ANNIVERSARY 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018066",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T18:00:00+09:00"
+    ]
+   ],
+   "venue": "일반 예매",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "팬미팅",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "팬미팅"
+   ],
+   "found": "2026-12-24T00:17:36.266821+09:00"
   }
  },
  "rescan_v2": true
