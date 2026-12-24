@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66899,
+ "ticketlink_last_id": 66900,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1114,7 +1114,16 @@
   "interpark:26018079",
   "interpark:26018080",
   "interpark:26018081",
-  "ticketlink:66899"
+  "ticketlink:66899",
+  "interpark:26018082",
+  "melon:13544",
+  "melon:13545",
+  "melon:13548",
+  "melon:13550",
+  "melon:13547",
+  "melon:13549",
+  "melon:13551",
+  "ticketlink:66900"
  ],
  "hot": {
   "melon:13340": {
@@ -1222,9 +1231,9 @@
   }
  },
  "last_summary": "2026-12-24",
- "updated": "2026-12-24T13:39:30.016721+09:00",
+ "updated": "2026-12-24T14:38:23.547015+09:00",
  "threshold": 6,
- "nol_last_id": 26018081,
+ "nol_last_id": 26018082,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -1443,28 +1452,6 @@
     "제외 키워드"
    ],
    "found": "2026-11-29T17:57:13.134571+09:00"
-  },
-  "interpark:26017166": {
-   "id": "26017166",
-   "title": "이반 피셔 ＆ 부다페스트 페스티벌 오케스트라 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017166",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-11-29T17:57:14.536550+09:00"
   },
   "interpark:26017167": {
    "id": "26017167",
@@ -5293,30 +5280,6 @@
    ],
    "found": "2026-12-09T18:28:28.433721+09:00"
   },
-  "interpark:26017676": {
-   "id": "26017676",
-   "title": "아샤트리 세번째 단독 콘서트 신년회 2027 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017676",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-10T11:48:41.903765+09:00"
-  },
   "interpark:26017678": {
    "id": "26017678",
    "title": "타르튀프 : 위선자의 몸 연극 일정 및 예매",
@@ -5462,28 +5425,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-11T11:37:28.628959+09:00"
-  },
-  "interpark:26017735": {
-   "id": "26017735",
-   "title": "박지윤 바이올린 리사이틀 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017735",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T11:37:34.933170+09:00"
   },
   "melon:13479": {
    "id": "13479",
@@ -5826,30 +5767,6 @@
     "1인 1매"
    ],
    "found": "2026-12-12T00:05:09.178393+09:00"
-  },
-  "interpark:26017762": {
-   "id": "26017762",
-   "title": "댄스프로젝트 Tan Tanta Dan 〈warp : 夢中遊(몽중유)〉 - 2026년 창작산실 올해의신작 무용 무용 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017762",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 2,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 2매"
-   ],
-   "found": "2026-12-14T11:50:19.272708+09:00"
   },
   "interpark:26017765": {
    "id": "26017765",
@@ -6231,28 +6148,6 @@
    ],
    "found": "2026-12-14T18:24:32.705126+09:00"
   },
-  "interpark:26017801": {
-   "id": "26017801",
-   "title": "수상한 PT샵 - 제주 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017801",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T20:25:03.428515+09:00"
-  },
   "interpark:26017803": {
    "id": "26017803",
    "title": "로버트 윌슨 / 아르보 패르트 〈아담 수난곡〉 클래식 일정 및 예매",
@@ -6394,30 +6289,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-15T10:05:39.700088+09:00"
-  },
-  "yes24:18983": {
-   "id": "18983",
-   "title": "D-2 2026.12.17(목) 14:00 식스 더 뮤지컬(SIX THE MUSICAL) 3차 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18983&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T14:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-15T12:08:32.204708+09:00"
   },
   "interpark:26017811": {
    "id": "26017811",
@@ -8444,28 +8315,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-17T12:06:10.990800+09:00"
-  },
-  "yes24:18979": {
-   "id": "18979",
-   "title": "Today 2026.12.17(목) 14:00 이반 피셔 & 부다페스트 페스티벌 오케스트라 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18979&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T14:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-17T13:04:11.902715+09:00"
   },
   "yes24:18990": {
    "id": "18990",
@@ -13595,6 +13444,200 @@
     "단독판매"
    ],
    "found": "2026-12-24T13:39:30.016670+09:00"
+  },
+  "interpark:26018082": {
+   "id": "26018082",
+   "title": "소아마비 박멸 신년음악회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018082",
+   "source": "interpark",
+   "times": [],
+   "venue": "성남아트리움 대극장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T14:38:15.333096+09:00"
+  },
+  "melon:13544": {
+   "id": "13544",
+   "title": "올해도, 안녕 2027 WUMUJI NEW YEAR LIVE 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13544",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T18:00:00+09:00"
+    ]
+   ],
+   "venue": "우무지(서울시 마포구 독막로 8길 7, 지하 1층)",
+   "limit": 4,
+   "views": 56,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-24T14:38:17.167059+09:00"
+  },
+  "melon:13545": {
+   "id": "13545",
+   "title": "경이로운 금요일 : Melody Rush Week 토나리 × 일루반 × PNR 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13545",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-24T18:00:00+09:00"
+    ]
+   ],
+   "venue": "우무지(서울시 마포구 독막로 8길 7, 지하 1층)",
+   "limit": 4,
+   "views": 55,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T14:38:18.079126+09:00"
+  },
+  "melon:13548": {
+   "id": "13548",
+   "title": "관객과의전쟁 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13548",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T09:00:00+09:00"
+    ]
+   ],
+   "venue": "홍대 케이팝스테이지",
+   "limit": null,
+   "views": 26,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T14:38:18.978023+09:00"
+  },
+  "melon:13550": {
+   "id": "13550",
+   "title": "코쿤쇼 (KOKOON SHOW) 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13550",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T09:00:00+09:00"
+    ]
+   ],
+   "venue": "홍대 케이팝스테이지",
+   "limit": null,
+   "views": 37,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T14:38:19.885964+09:00"
+  },
+  "melon:13547": {
+   "id": "13547",
+   "title": "코미디게임 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13547",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T09:00:00+09:00"
+    ]
+   ],
+   "venue": "홍대 케이팝스테이지",
+   "limit": null,
+   "views": 25,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T14:38:20.798166+09:00"
+  },
+  "melon:13549": {
+   "id": "13549",
+   "title": "19금 홍콩쇼 (홍대콩트쇼) 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13549",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T09:00:00+09:00"
+    ]
+   ],
+   "venue": "홍대 케이팝스테이지",
+   "limit": null,
+   "views": 26,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T14:38:21.707641+09:00"
+  },
+  "melon:13551": {
+   "id": "13551",
+   "title": "2027 에픽하이 콘서트 추가 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13551",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": 4,
+   "views": 69,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-24T14:38:22.631017+09:00"
+  },
+  "ticketlink:66900": {
+   "id": "66900",
+   "title": "[단독판매] 가락극 김창조 흩어진 가락 (광주) 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66900",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-24T14:38:23.546957+09:00"
   }
  },
  "rescan_v2": true
