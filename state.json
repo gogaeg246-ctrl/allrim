@@ -1247,7 +1247,7 @@
   }
  },
  "last_summary": "2026-12-24",
- "updated": "2026-12-24T17:46:18.305558+09:00",
+ "updated": "2026-12-24T18:38:31.514440+09:00",
  "threshold": 6,
  "nol_last_id": 26018098,
  "all": {
@@ -6409,30 +6409,6 @@
    "reasons": [],
    "found": "2026-12-15T16:07:32.980432+09:00"
   },
-  "interpark:26017832": {
-   "id": "26017832",
-   "title": "2026 방민아 첫 단독 팬미팅 〈민아 방〉 추가석 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017832",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T18:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-12-15T16:07:33.680930+09:00"
-  },
   "interpark:26017833": {
    "id": "26017833",
    "title": "살아가기에 알맞은 서식지 연극 일정 및 예매",
@@ -7690,30 +7666,6 @@
    ],
    "found": "2026-12-16T17:41:58.026518+09:00"
   },
-  "melon:13515": {
-   "id": "13515",
-   "title": "2027 콘서트 〈닭고기아줌마〉 (성진우 다시 날다) 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13515",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T18:00:00+09:00"
-    ]
-   ],
-   "venue": "구름아래소극장",
-   "limit": null,
-   "views": 155,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-16T21:33:00.314933+09:00"
-  },
   "ticketlink:66828": {
    "id": "66828",
    "title": "뮤지컬 마지막 티켓오픈 안내",
@@ -8657,28 +8609,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-17T18:13:00.534085+09:00"
-  },
-  "melon:13520": {
-   "id": "13520",
-   "title": "오메가사피엔 EP [기타와 나] 발매 기념 공연 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13520",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T18:00:00+09:00"
-    ]
-   ],
-   "venue": "홍대 스트레인지프룻",
-   "limit": null,
-   "views": 95,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-17T18:13:02.075632+09:00"
   },
   "melon:13519": {
    "id": "13519",
