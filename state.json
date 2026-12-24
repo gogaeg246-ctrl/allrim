@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66891,
+ "ticketlink_last_id": 66892,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1087,7 +1087,10 @@
   "interpark:26018066",
   "interpark:26018067",
   "ticketlink:66890",
-  "ticketlink:66891"
+  "ticketlink:66891",
+  "interpark:26018068",
+  "interpark:26018069",
+  "melon:13543"
  ],
  "hot": {
   "melon:13340": {
@@ -1195,9 +1198,9 @@
   }
  },
  "last_summary": "2026-12-24",
- "updated": "2026-12-24T09:25:38.999091+09:00",
+ "updated": "2026-12-24T10:32:56.507116+09:00",
  "threshold": 6,
- "nol_last_id": 26018067,
+ "nol_last_id": 26018069,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5533,30 +5536,6 @@
    "reasons": [],
    "found": "2026-12-11T15:03:39.583710+09:00"
   },
-  "interpark:26017741": {
-   "id": "26017741",
-   "title": "뮤지컬 타키포오 ［몬스터 전쟁의 서막 ; 더 좀비］- 김해 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017741",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-11T15:03:40.984800+09:00"
-  },
   "interpark:26017742": {
    "id": "26017742",
    "title": "이반 피셔 ＆ 부다페스트 페스티벌 오케스트라 (2/27) 클래식 일정 및 예매",
@@ -5602,28 +5581,6 @@
     "콘서트"
    ],
    "found": "2026-12-11T15:03:42.385915+09:00"
-  },
-  "interpark:26017744": {
-   "id": "26017744",
-   "title": "소프라노 김남영 독창회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017744",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T10:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T15:03:43.086772+09:00"
   },
   "interpark:26017748": {
    "id": "26017748",
@@ -13174,6 +13131,82 @@
     "제외 키워드"
    ],
    "found": "2026-12-24T09:25:37.996563+09:00"
+  },
+  "interpark:26018068": {
+   "id": "26018068",
+   "title": "뮤지컬 〈섬,고티 살주게〉 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018068",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T16:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-24T10:32:53.952864+09:00"
+  },
+  "interpark:26018069": {
+   "id": "26018069",
+   "title": "2027〈매직키즈서커스쇼〉 - 대구 아동/가족 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018069",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-31T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-24T10:32:54.653572+09:00"
+  },
+  "melon:13543": {
+   "id": "13543",
+   "title": "KOLLECTIVE, SEOUL 2027 추가회차 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13543",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T16:00:00+09:00"
+    ],
+    [
+     "일반예매",
+     "2026-12-28T20:00:00+09:00"
+    ]
+   ],
+   "venue": "올림픽공원 올림픽홀",
+   "limit": 4,
+   "views": 85,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "대형 공연장"
+   ],
+   "found": "2026-12-24T10:32:56.507094+09:00"
   }
  },
  "rescan_v2": true
