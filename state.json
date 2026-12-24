@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66892,
+ "ticketlink_last_id": 66894,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1090,7 +1090,14 @@
   "ticketlink:66891",
   "interpark:26018068",
   "interpark:26018069",
-  "melon:13543"
+  "melon:13543",
+  "ticketlink:66893",
+  "ticketlink:66894",
+  "yes24:19029",
+  "yes24:19023",
+  "yes24:19021",
+  "yes24:19028",
+  "yes24:19016"
  ],
  "hot": {
   "melon:13340": {
@@ -1198,7 +1205,7 @@
   }
  },
  "last_summary": "2026-12-24",
- "updated": "2026-12-24T10:32:56.507116+09:00",
+ "updated": "2026-12-24T11:39:31.824317+09:00",
  "threshold": 6,
  "nol_last_id": 26018069,
  "all": {
@@ -4836,30 +4843,6 @@
    ],
    "found": "2026-12-08T14:48:32.309833+09:00"
   },
-  "interpark:26017600": {
-   "id": "26017600",
-   "title": "마음챙김 : 나에게 돌아오는 시간 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017600",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-08T15:52:59.276244+09:00"
-  },
   "ticketlink:66740": {
    "id": "66740",
    "title": "[단독판매] 2026 꽃신 기획공연 '이부산의 연(然)' 대구공연 티켓오픈 안내",
@@ -5851,30 +5834,6 @@
    ],
    "found": "2026-12-14T09:56:42.166718+09:00"
   },
-  "interpark:26017761": {
-   "id": "26017761",
-   "title": "THE GREATEST: 전율 소향 X 김기태 - 울산 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017761",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T11:00:00+09:00"
-    ]
-   ],
-   "venue": "울산문화예술회관 대공연장",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-14T11:50:18.572164+09:00"
-  },
   "interpark:26017762": {
    "id": "26017762",
    "title": "댄스프로젝트 Tan Tanta Dan 〈warp : 夢中遊(몽중유)〉 - 2026년 창작산실 올해의신작 무용 무용 일정 및 예매",
@@ -6086,28 +6045,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-14T11:50:27.677689+09:00"
-  },
-  "interpark:26017775": {
-   "id": "26017775",
-   "title": "피아노 듀오 소노 리사이틀 두 번째 이야기- 삶의 격정(LEBENSSTURME) 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017775",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T11:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T11:50:28.378080+09:00"
   },
   "interpark:26017777": {
    "id": "26017777",
@@ -13207,6 +13144,162 @@
     "대형 공연장"
    ],
    "found": "2026-12-24T10:32:56.507094+09:00"
+  },
+  "ticketlink:66893": {
+   "id": "66893",
+   "title": "뮤지컬 3차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66893",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-24T11:39:27.453209+09:00"
+  },
+  "ticketlink:66894": {
+   "id": "66894",
+   "title": "[단독판매] 2027 박창근장르 - 제주에서 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66894",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-24T11:39:28.323216+09:00"
+  },
+  "yes24:19029": {
+   "id": "19029",
+   "title": "D-4 2026.12.28(월) 14:00 프랑스 뮤지컬 [로미오와 줄리엣] 마지막 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=19029&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-24T11:39:29.023573+09:00"
+  },
+  "yes24:19023": {
+   "id": "19023",
+   "title": "D-4 2026.12.28(월) 18:00 2027 DKB FAN MEET-UP [BB 새.복.많] 티켓 오픈 안내 단독",
+   "url": "https://ticket.yes24.com/Notice#id=19023&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T18:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T11:39:29.723758+09:00"
+  },
+  "yes24:19021": {
+   "id": "19021",
+   "title": "D-5 2026.12.29(화) 11:00 뮤지컬 <두 도시 이야기> 5차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=19021&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T11:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-24T11:39:30.423934+09:00"
+  },
+  "yes24:19028": {
+   "id": "19028",
+   "title": "D-5 2026.12.29(화) 14:00 김창옥 토크콘서트 시즌5 - 평택 티켓 오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=19028&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-24T11:39:31.124112+09:00"
+  },
+  "yes24:19016": {
+   "id": "19016",
+   "title": "D-6 2026.12.30(수) 14:00 뮤지컬 <해밀턴> 내한공연-서울 2차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=19016&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T14:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-24T11:39:31.824300+09:00"
   }
  },
  "rescan_v2": true
