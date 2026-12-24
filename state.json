@@ -1247,7 +1247,7 @@
   }
  },
  "last_summary": "2026-12-24",
- "updated": "2026-12-24T18:38:31.514440+09:00",
+ "updated": "2026-12-24T19:50:24.295904+09:00",
  "threshold": 6,
  "nol_last_id": 26018098,
  "all": {
@@ -4330,30 +4330,6 @@
    ],
    "found": "2026-12-04T11:48:25.937267+09:00"
   },
-  "interpark:26017508": {
-   "id": "26017508",
-   "title": "2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 고양 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017508",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T19:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": 8,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-04T15:51:51.106591+09:00"
-  },
   "ticketlink:66722": {
    "id": "66722",
    "title": "연극 2차 티켓 오픈 안내",
@@ -6987,30 +6963,6 @@
     "단독판매"
    ],
    "found": "2026-12-16T10:55:30.432263+09:00"
-  },
-  "yes24:18981": {
-   "id": "18981",
-   "title": "D-1 2026.12.17(목) 19:00 2027 손태진 전국투어 콘서트 ‘Bon Voyage’ - 고양 티켓 오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18981&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T19:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-16T10:55:31.833124+09:00"
   },
   "yes24:18992": {
    "id": "18992",
