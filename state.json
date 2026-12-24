@@ -1137,7 +1137,9 @@
   "interpark:26018093",
   "interpark:26018094",
   "interpark:26018095",
-  "interpark:26018096"
+  "interpark:26018096",
+  "interpark:26018097",
+  "interpark:26018098"
  ],
  "hot": {
   "melon:13340": {
@@ -1245,9 +1247,9 @@
   }
  },
  "last_summary": "2026-12-24",
- "updated": "2026-12-24T16:54:26.002126+09:00",
+ "updated": "2026-12-24T17:46:18.305558+09:00",
  "threshold": 6,
- "nol_last_id": 26018096,
+ "nol_last_id": 26018098,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5840,30 +5842,6 @@
    "reasons": [],
    "found": "2026-12-14T15:53:23.091778+09:00"
   },
-  "melon:13497": {
-   "id": "13497",
-   "title": "우마무스메 프리티 더비 7th EVENT WORLD TOUR “THE STAGE” in SEOUL 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13497",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T17:00:00+09:00"
-    ]
-   ],
-   "venue": "고려대학교 화정체육관",
-   "limit": null,
-   "views": 519,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-14T15:53:25.801093+09:00"
-  },
   "melon:13496": {
    "id": "13496",
    "title": "HANBIN KIM 5th Solo Concert ‘Take Five’ : 롤링 32주년 기념공연 티켓 오픈 안내",
@@ -7687,30 +7665,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-16T17:41:55.405917+09:00"
-  },
-  "melon:13513": {
-   "id": "13513",
-   "title": "워터밤 서울 2027 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13513",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T17:00:00+09:00"
-    ]
-   ],
-   "venue": "킨텍스 야외 글로벌 스테이지(킨텍스 제2전시장)",
-   "limit": null,
-   "views": 53,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "대형 공연장"
-   ],
-   "found": "2026-12-16T17:41:57.129394+09:00"
   },
   "melon:13514": {
    "id": "13514",
@@ -13763,6 +13717,54 @@
     "제외 키워드"
    ],
    "found": "2026-12-24T16:54:26.002079+09:00"
+  },
+  "interpark:26018097": {
+   "id": "26018097",
+   "title": "연극 성인용 한글나라 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018097",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-24T17:46:17.604878+09:00"
+  },
+  "interpark:26018098": {
+   "id": "26018098",
+   "title": "연극 〈그녀와의 투쟁〉 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018098",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 2,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "1인 2매"
+   ],
+   "found": "2026-12-24T17:46:18.305503+09:00"
   }
  },
  "rescan_v2": true
