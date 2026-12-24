@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66889,
+ "ticketlink_last_id": 66891,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1084,7 +1084,10 @@
   "melon:13541",
   "ticketlink:66888",
   "ticketlink:66889",
-  "interpark:26018066"
+  "interpark:26018066",
+  "interpark:26018067",
+  "ticketlink:66890",
+  "ticketlink:66891"
  ],
  "hot": {
   "melon:13340": {
@@ -1191,10 +1194,10 @@
    "found": "2026-12-15T21:56:38.096256+09:00"
   }
  },
- "last_summary": "2026-12-23",
- "updated": "2026-12-24T08:56:03.082719+09:00",
+ "last_summary": "2026-12-24",
+ "updated": "2026-12-24T09:25:38.999091+09:00",
  "threshold": 6,
- "nol_last_id": 26018066,
+ "nol_last_id": 26018067,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5891,28 +5894,6 @@
    ],
    "found": "2026-12-14T09:56:42.166718+09:00"
   },
-  "interpark:26017760": {
-   "id": "26017760",
-   "title": "2027 HMF 해운대음악제 - CELEBRATING BEETHOVEN - 부산 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017760",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T11:50:17.871786+09:00"
-  },
   "interpark:26017761": {
    "id": "26017761",
    "title": "THE GREATEST: 전율 소향 X 김기태 - 울산 콘서트 일정 및 예매",
@@ -5960,30 +5941,6 @@
     "1인 2매"
    ],
    "found": "2026-12-14T11:50:19.272708+09:00"
-  },
-  "interpark:26017764": {
-   "id": "26017764",
-   "title": "해리포터 호그와트 특별전 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017764",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T09:00:00+09:00"
-    ]
-   ],
-   "venue": "더서울라이티움",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-14T11:50:20.673448+09:00"
   },
   "interpark:26017765": {
    "id": "26017765",
@@ -6089,28 +6046,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-14T11:50:24.175329+09:00"
-  },
-  "interpark:26017770": {
-   "id": "26017770",
-   "title": "박병호 클라리넷독주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017770",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T11:50:24.875935+09:00"
   },
   "interpark:26017771": {
    "id": "26017771",
@@ -6335,28 +6270,6 @@
    ],
    "found": "2026-12-14T15:53:21.690473+09:00"
   },
-  "interpark:26017788": {
-   "id": "26017788",
-   "title": "코믹 SF 스릴러 〈그곳에 있었다〉 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017788",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T15:53:22.391073+09:00"
-  },
   "interpark:26017792": {
    "id": "26017792",
    "title": "인천시립교향악단 제459회 정기연주회 〈라흐마니노프와 차이콥스키〉 - 인천 클래식 일정 및 예매",
@@ -6450,30 +6363,6 @@
     "콘서트"
    ],
    "found": "2026-12-14T18:24:28.650771+09:00"
-  },
-  "interpark:26017799": {
-   "id": "26017799",
-   "title": "2027 Let It Go - 〈겨울이야기〉 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017799",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-14T18:24:29.351302+09:00"
   },
   "interpark:26017800": {
    "id": "26017800",
@@ -6754,30 +6643,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-15T14:06:39.253655+09:00"
-  },
-  "interpark:26017815": {
-   "id": "26017815",
-   "title": "창작오페라 초련소신가 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017815",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 2,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 2매"
-   ],
-   "found": "2026-12-15T14:06:39.955045+09:00"
   },
   "interpark:26017816": {
    "id": "26017816",
@@ -7561,28 +7426,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-16T09:59:13.407794+09:00"
-  },
-  "melon:13508": {
-   "id": "13508",
-   "title": "코믹 SF 스릴러 〈그곳에 있었다〉 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13508",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T09:00:00+09:00"
-    ]
-   ],
-   "venue": "대학로 댕로홀",
-   "limit": null,
-   "views": 43,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-16T09:59:15.344805+09:00"
   },
   "ticketlink:66812": {
    "id": "66812",
@@ -13271,6 +13114,66 @@
     "팬미팅"
    ],
    "found": "2026-12-24T00:17:36.266821+09:00"
+  },
+  "interpark:26018067": {
+   "id": "26018067",
+   "title": "2027 박강수 소극장콘서트 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018067",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-24T09:25:36.191142+09:00"
+  },
+  "ticketlink:66890": {
+   "id": "66890",
+   "title": "티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66890",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "상상나라극장",
+   "limit": 4,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T09:25:37.094310+09:00"
+  },
+  "ticketlink:66891": {
+   "id": "66891",
+   "title": "뮤지컬 - 서울어린이대공원 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66891",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [
+    "제외 키워드"
+   ],
+   "found": "2026-12-24T09:25:37.996563+09:00"
   }
  },
  "rescan_v2": true
