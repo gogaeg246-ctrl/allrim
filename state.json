@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66900,
+ "ticketlink_last_id": 66901,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1123,7 +1123,10 @@
   "melon:13547",
   "melon:13549",
   "melon:13551",
-  "ticketlink:66900"
+  "ticketlink:66900",
+  "interpark:26018083",
+  "ticketlink:66901",
+  "yes24:19030"
  ],
  "hot": {
   "melon:13340": {
@@ -1231,9 +1234,9 @@
   }
  },
  "last_summary": "2026-12-24",
- "updated": "2026-12-24T14:38:23.547015+09:00",
+ "updated": "2026-12-24T15:38:31.298389+09:00",
  "threshold": 6,
- "nol_last_id": 26018082,
+ "nol_last_id": 26018083,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -4068,28 +4071,6 @@
    ],
    "found": "2026-12-03T10:45:46.272455+09:00"
   },
-  "interpark:26017457": {
-   "id": "26017457",
-   "title": "인천시립교향악단 제457회 정기연주회 〈시닛케와 림스키코르사코프〉 - 인천 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017457",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-03T13:23:40.020548+09:00"
-  },
   "ticketlink:66710": {
    "id": "66710",
    "title": "연극 4차 티켓오픈 안내",
@@ -4412,28 +4393,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-04T15:51:54.350420+09:00"
-  },
-  "interpark:26017511": {
-   "id": "26017511",
-   "title": "인천시립교향악단 제458회 정기연주회 〈인천시향의 브람스〉 - 인천 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017511",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T17:21:12.576054+09:00"
   },
   "interpark:26017514": {
    "id": "26017514",
@@ -5340,28 +5299,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-10T19:42:30.343230+09:00"
-  },
-  "interpark:26017713": {
-   "id": "26017713",
-   "title": "첼리스트 심준호의 슈베르트 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017713",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T09:54:30.725159+09:00"
   },
   "interpark:26017714": {
    "id": "26017714",
@@ -13638,6 +13575,67 @@
     "단독판매"
    ],
    "found": "2026-12-24T14:38:23.546957+09:00"
+  },
+  "interpark:26018083": {
+   "id": "26018083",
+   "title": "김경민 피아노 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018083",
+   "source": "interpark",
+   "times": [],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T15:38:29.731539+09:00"
+  },
+  "ticketlink:66901": {
+   "id": "66901",
+   "title": "[단독판매] 이오욱 밴드 'L.O.W' 첫 콘서트 ​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66901",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": true,
+   "rank": null,
+   "score": 3,
+   "reasons": [
+    "콘서트",
+    "단독판매"
+   ],
+   "found": "2026-12-24T15:38:30.597968+09:00"
+  },
+  "yes24:19030": {
+   "id": "19030",
+   "title": "D-5 2026.12.29(화) 11:00 뮤지컬 [얼음나무 숲] 3차 티켓오픈 안내",
+   "url": "https://ticket.yes24.com/Notice#id=19030&Gcode=009_208_001",
+   "source": "yes24",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T11:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-24T15:38:31.298348+09:00"
   }
  },
  "rescan_v2": true
