@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66894,
+ "ticketlink_last_id": 66898,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1097,7 +1097,18 @@
   "yes24:19023",
   "yes24:19021",
   "yes24:19028",
-  "yes24:19016"
+  "yes24:19016",
+  "interpark:26018070",
+  "interpark:26018071",
+  "interpark:26018072",
+  "interpark:26018073",
+  "interpark:26018075",
+  "interpark:26018076",
+  "melon:13546",
+  "ticketlink:66895",
+  "ticketlink:66896",
+  "ticketlink:66897",
+  "ticketlink:66898"
  ],
  "hot": {
   "melon:13340": {
@@ -1205,9 +1216,9 @@
   }
  },
  "last_summary": "2026-12-24",
- "updated": "2026-12-24T11:39:31.824317+09:00",
+ "updated": "2026-12-24T12:37:31.062814+09:00",
  "threshold": 6,
- "nol_last_id": 26018069,
+ "nol_last_id": 26018076,
  "all": {
   "interpark:26017121": {
    "id": "26017121",
@@ -5810,30 +5821,6 @@
    ],
    "found": "2026-12-12T00:05:09.178393+09:00"
   },
-  "interpark:26017757": {
-   "id": "26017757",
-   "title": "2027 홍지윤 단독 콘서트 ‘복 띄워라’ 콘서트 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017757",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T12:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-14T09:56:42.166718+09:00"
-  },
   "interpark:26017762": {
    "id": "26017762",
    "title": "댄스프로젝트 Tan Tanta Dan 〈warp : 夢中遊(몽중유)〉 - 2026년 창작산실 올해의신작 무용 무용 일정 및 예매",
@@ -5963,28 +5950,6 @@
    "reasons": [],
    "found": "2026-12-14T11:50:24.175329+09:00"
   },
-  "interpark:26017771": {
-   "id": "26017771",
-   "title": "지브리＆디즈니 영화음악 오케스트라 콘서트 - 대전 앙코르 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017771",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T12:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T11:50:25.576425+09:00"
-  },
   "interpark:26017772": {
    "id": "26017772",
    "title": "해설이 있는 클래식 음악회 클래식 일정 및 예매",
@@ -6023,50 +5988,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-14T11:50:26.977248+09:00"
-  },
-  "interpark:26017774": {
-   "id": "26017774",
-   "title": "너의 이름은. 필름 콘서트 대전 앙코르 - 대전 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017774",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T12:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T11:50:27.677689+09:00"
-  },
-  "interpark:26017777": {
-   "id": "26017777",
-   "title": "지브리 발레 FESTA - 2027 대전 OPEN 무용 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017777",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-17T12:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T11:50:29.779062+09:00"
   },
   "interpark:26017779": {
    "id": "26017779",
@@ -13300,6 +13221,240 @@
     "뮤지컬"
    ],
    "found": "2026-12-24T11:39:31.824300+09:00"
+  },
+  "interpark:26018070": {
+   "id": "26018070",
+   "title": "대전MBC예술단 신년음악회 : 2027 NEW YEAR GALA - 대전 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018070",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T12:37:22.139032+09:00"
+  },
+  "interpark:26018071": {
+   "id": "26018071",
+   "title": "서울시발레단 ＇한스 판 마넨 〈캄머발레 ＆ 5 탱고스〉 with 피아니스트 김태형＇ - 김포 무용 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018071",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T12:37:22.839616+09:00"
+  },
+  "interpark:26018072": {
+   "id": "26018072",
+   "title": "★평점9.5★ 19금 개그쇼 홍콩쇼 연극 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018072",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-28T09:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": 10,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T12:37:23.540200+09:00"
+  },
+  "interpark:26018073": {
+   "id": "26018073",
+   "title": "이동하 피아노 독주회 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018073",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T11:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T12:37:24.240827+09:00"
+  },
+  "interpark:26018075": {
+   "id": "26018075",
+   "title": "미스터 이브 뮤지컬 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018075",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T14:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-24T12:37:24.941459+09:00"
+  },
+  "interpark:26018076": {
+   "id": "26018076",
+   "title": "자우림 공식 팬클럽 ［러브공작단］ 제 4기 단원 모집 공고 콘서트 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018076",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T15:00:00+09:00"
+    ]
+   ],
+   "venue": "해당없음(No information)",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-24T12:37:25.641939+09:00"
+  },
+  "melon:13546": {
+   "id": "13546",
+   "title": "먼데이프로젝트 시즌10 LUCKY [달담 X 다양성] 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13546",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T20:00:00+09:00"
+    ]
+   ],
+   "venue": "벨르",
+   "limit": null,
+   "views": 32,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-24T12:37:27.467597+09:00"
+  },
+  "ticketlink:66895": {
+   "id": "66895",
+   "title": "2027 김경호 전국투어 콘서트 : 발라드를 위한 時 - 성남 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66895",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "성남아트리움 대극장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-24T12:37:28.365607+09:00"
+  },
+  "ticketlink:66896": {
+   "id": "66896",
+   "title": "2027 김종서 전국투어 콘서트 : 모두의 김종서 - 성남​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66896",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "성남아트리움 대극장",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-24T12:37:29.265351+09:00"
+  },
+  "ticketlink:66897": {
+   "id": "66897",
+   "title": "[단독판매] 안톤 체호프 단막극 공연 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66897",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-24T12:37:30.161976+09:00"
+  },
+  "ticketlink:66898": {
+   "id": "66898",
+   "title": "뮤지컬 3차 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66898",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "뮤지컬",
+   "exclusive": false,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "뮤지컬"
+   ],
+   "found": "2026-12-24T12:37:31.062770+09:00"
   }
  },
  "rescan_v2": true
