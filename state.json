@@ -1279,7 +1279,7 @@
   }
  },
  "last_summary": "2026-12-25",
- "updated": "2026-12-25T11:37:07.138015+09:00",
+ "updated": "2026-12-25T12:36:40.183023+09:00",
  "threshold": 6,
  "nol_last_id": 26018098,
  "all": {
@@ -6168,28 +6168,6 @@
    ],
    "found": "2026-12-15T16:07:36.483218+09:00"
   },
-  "interpark:26017838": {
-   "id": "26017838",
-   "title": "춤추는 발레 FESTA 〈백조의호수〉＆〈호두까기인형〉 - 2027 수원 OPEN 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017838",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T12:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-15T18:30:57.186451+09:00"
-  },
   "interpark:26017840": {
    "id": "26017840",
    "title": "처음만나는클래식 클래식 일정 및 예매",
@@ -7095,28 +7073,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-16T16:45:59.863725+09:00"
-  },
-  "interpark:26017881": {
-   "id": "26017881",
-   "title": "나, 이대로 연극 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017881",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T12:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-16T17:41:54.705078+09:00"
   },
   "interpark:26017882": {
    "id": "26017882",
