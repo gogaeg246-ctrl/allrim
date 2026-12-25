@@ -1144,46 +1144,6 @@
   "melon:13553"
  ],
  "hot": {
-  "melon:13340": {
-   "id": "13340",
-   "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13340",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-12-10T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-16T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-17T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-18T20:00:00+09:00"
-    ]
-   ],
-   "venue": "올림픽공원 KSPO DOME",
-   "limit": 1,
-   "views": 16185,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 10,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "콘서트",
-    "대형 공연장",
-    "조회 16,185"
-   ],
-   "found": "2026-11-29T18:22:13.279797+09:00"
-  },
   "melon:2201": {
    "id": "2201",
    "title": "[오픈일변경] 2018－19 BUZZ Live CONCERT ‘Thank You’ 티켓 오픈 안내",
@@ -1279,7 +1239,7 @@
   }
  },
  "last_summary": "2026-12-25",
- "updated": "2026-12-25T19:31:30.767046+09:00",
+ "updated": "2026-12-26T02:26:12.675835+09:00",
  "threshold": 6,
  "nol_last_id": 26018098,
  "all": {
@@ -2040,46 +2000,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-11-29T18:20:32.136889+09:00"
-  },
-  "melon:13340": {
-   "id": "13340",
-   "title": "IVE WORLD TOUR 〈SHOW WHAT I AM〉 ENCORE 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13340",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-12-10T14:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-16T20:00:00+09:00"
-    ],
-    [
-     "선예매",
-     "2026-12-17T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-18T20:00:00+09:00"
-    ]
-   ],
-   "venue": "올림픽공원 KSPO DOME",
-   "limit": 1,
-   "views": 16185,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 10,
-   "reasons": [
-    "선예매",
-    "1인 1매",
-    "콘서트",
-    "대형 공연장",
-    "조회 16,185"
-   ],
-   "found": "2026-11-29T18:22:13.279797+09:00"
   },
   "melon:13413": {
    "id": "13413",
