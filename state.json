@@ -1279,7 +1279,7 @@
   }
  },
  "last_summary": "2026-12-25",
- "updated": "2026-12-25T18:37:53.016430+09:00",
+ "updated": "2026-12-25T19:31:30.767046+09:00",
  "threshold": 6,
  "nol_last_id": 26018098,
  "all": {
@@ -6360,30 +6360,6 @@
    "reasons": [],
    "found": "2026-12-16T12:07:15.042692+09:00"
   },
-  "melon:13512": {
-   "id": "13512",
-   "title": "WONDER ATTACK DEBUT SHOWCASE ‘DEAR TOMORROW’ 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13512",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T19:00:00+09:00"
-    ]
-   ],
-   "venue": "일지아트홀",
-   "limit": null,
-   "views": 12,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-16T14:05:31.271755+09:00"
-  },
   "melon:9974": {
    "id": "9974",
    "title": "[추후 일정 공지] YB - 꿀파티 vol.4 in 춘천 티켓 오픈 안내",
@@ -7139,28 +7115,6 @@
    "reasons": [],
    "found": "2026-12-17T15:02:42.516496+09:00"
   },
-  "melon:13516": {
-   "id": "13516",
-   "title": "strangers club vol.8 - 에자키 아야타케 & 전진희 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13516",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T19:00:00+09:00"
-    ]
-   ],
-   "venue": "서보아트스페이스 보이드홀",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-17T15:02:44.290989+09:00"
-  },
   "ticketlink:66838": {
    "id": "66838",
    "title": "[단독판매] 뮤지컬 '숫자 너머, 우리' 티켓오픈 안내",
@@ -7561,28 +7515,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-17T18:13:00.534085+09:00"
-  },
-  "melon:13521": {
-   "id": "13521",
-   "title": "잔향 : Lullaby 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13521",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T19:00:00+09:00"
-    ]
-   ],
-   "venue": "살롱문보우",
-   "limit": null,
-   "views": 20,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-17T18:13:03.831528+09:00"
   },
   "melon:13523": {
    "id": "13523",
