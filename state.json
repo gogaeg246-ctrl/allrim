@@ -1279,7 +1279,7 @@
   }
  },
  "last_summary": "2026-12-25",
- "updated": "2026-12-25T17:41:04.387229+09:00",
+ "updated": "2026-12-25T18:37:53.016430+09:00",
  "threshold": 6,
  "nol_last_id": 26018098,
  "all": {
@@ -5296,30 +5296,6 @@
    ],
    "found": "2026-12-11T19:08:03.165668+09:00"
   },
-  "melon:13492": {
-   "id": "13492",
-   "title": "홀로라이브 콘서트 “Our New Symphony” in Seoul 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13492",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T18:00:00+09:00"
-    ]
-   ],
-   "venue": "여의도 KBS홀",
-   "limit": null,
-   "views": 188,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-12T00:05:08.243637+09:00"
-  },
   "melon:13491": {
    "id": "13491",
    "title": "DUANG GO ROUND FANSIGN EVENT IN KOREA 티켓 오픈 안내",
@@ -7585,28 +7561,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-17T18:13:00.534085+09:00"
-  },
-  "melon:13519": {
-   "id": "13519",
-   "title": "Capmfire vol.2 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13519",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T18:00:00+09:00"
-    ]
-   ],
-   "venue": "서보아트스페이스 보이드홀",
-   "limit": null,
-   "views": 16,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-17T18:13:02.958530+09:00"
   },
   "melon:13521": {
    "id": "13521",
