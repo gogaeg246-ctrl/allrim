@@ -1279,7 +1279,7 @@
   }
  },
  "last_summary": "2026-12-25",
- "updated": "2026-12-25T13:40:56.631358+09:00",
+ "updated": "2026-12-25T14:40:23.577729+09:00",
  "threshold": 6,
  "nol_last_id": 26018098,
  "all": {
@@ -5275,28 +5275,6 @@
    ],
    "found": "2026-12-11T13:25:29.661554+09:00"
   },
-  "interpark:26017739": {
-   "id": "26017739",
-   "title": "이반 피셔 ＆ 부다페스트 페스티벌 오케스트라 (2/24) 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017739",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T15:03:39.583710+09:00"
-  },
   "interpark:26017742": {
    "id": "26017742",
    "title": "이반 피셔 ＆ 부다페스트 페스티벌 오케스트라 (2/27) 클래식 일정 및 예매",
@@ -5536,30 +5514,6 @@
    "reasons": [],
    "found": "2026-12-14T11:50:26.276792+09:00"
   },
-  "interpark:26017779": {
-   "id": "26017779",
-   "title": "뮤지컬 〈두 도시 이야기〉 - 인천 뮤지컬 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017779",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-14T15:53:18.887697+09:00"
-  },
   "interpark:26017785": {
    "id": "26017785",
    "title": "뮤지컬 〈이상한 나라의 앨리스 : 완다랜드〉 - 제천 뮤지컬 일정 및 예매",
@@ -5771,28 +5725,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-14T20:25:04.830013+09:00"
-  },
-  "interpark:26017805": {
-   "id": "26017805",
-   "title": "이 무지치 신년음악회 - 세종 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017805",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 4,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-15T00:22:50.832941+09:00"
   },
   "interpark:26017810": {
    "id": "26017810",
@@ -6055,28 +5987,6 @@
    ],
    "found": "2026-12-15T16:07:32.279858+09:00"
   },
-  "interpark:26017829": {
-   "id": "26017829",
-   "title": "지브리와 사랑에 빠지다 : 지브리 영화음악 콘서트 2027 - 천안 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017829",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-15T16:07:32.980432+09:00"
-  },
   "interpark:26017833": {
    "id": "26017833",
    "title": "살아가기에 알맞은 서식지 연극 일정 및 예매",
@@ -6301,28 +6211,6 @@
     "콘서트"
    ],
    "found": "2026-12-16T09:04:11.135663+09:00"
-  },
-  "interpark:26017848": {
-   "id": "26017848",
-   "title": "2027 아람누리 신년음악회 - 정명훈＆정경화 KBS교향악단 - 고양 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017848",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T14:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-16T09:04:11.836276+09:00"
   },
   "interpark:26017849": {
    "id": "26017849",
@@ -7464,30 +7352,6 @@
    ],
    "found": "2026-12-17T12:06:10.990800+09:00"
   },
-  "yes24:18990": {
-   "id": "18990",
-   "title": "D-1 2026.12.18(금) 14:00 뮤지컬 [인간실격 : 사양 편] 2차 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18990&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T14:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-17T13:04:12.603111+09:00"
-  },
   "yes24:19002": {
    "id": "19002",
    "title": "D-1 2026.12.18(금) 15:00 2027 우리들의 발라드2 전국투어 콘서트 - 대전 티켓 오픈 안내 단독",
@@ -8390,28 +8254,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-18T11:10:22.027791+09:00"
-  },
-  "yes24:18986": {
-   "id": "18986",
-   "title": "Today 2026.12.18(금) 14:00 연극 〈두 번째 아이〉 3차 티켓오픈 안내",
-   "url": "https://ticket.yes24.com/Notice#id=18986&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T14:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-18T11:10:22.728158+09:00"
   },
   "yes24:19001": {
    "id": "19001",
