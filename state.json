@@ -1279,7 +1279,7 @@
   }
  },
  "last_summary": "2026-12-25",
- "updated": "2026-12-25T14:40:23.577729+09:00",
+ "updated": "2026-12-25T15:51:49.838321+09:00",
  "threshold": 6,
  "nol_last_id": 26018098,
  "all": {
@@ -4415,28 +4415,6 @@
    "reasons": [],
    "found": "2026-12-04T15:51:54.350420+09:00"
   },
-  "interpark:26017514": {
-   "id": "26017514",
-   "title": "인천시립교향악단 제454회 정기연주회 〈베토벤과 인천시향〉 - 인천 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017514",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-04T17:21:14.677787+09:00"
-  },
   "ticketlink:66725": {
    "id": "66725",
    "title": "[단독판매] 2026 이솔로몬 연말 팬콘서트 티켓오픈 안내",
@@ -5205,28 +5183,6 @@
    "reasons": [],
    "found": "2026-12-10T19:42:30.343230+09:00"
   },
-  "interpark:26017714": {
-   "id": "26017714",
-   "title": "인천시립교향악단 제456회 정기연주회 〈드보르자크와 드뷔시〉 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017714",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T09:54:31.425830+09:00"
-  },
   "interpark:26017720": {
    "id": "26017720",
    "title": "［얼리버드］ 2027 겨울방학 체험전 브레드이발소 : 미래놀이터 전시/행사 일정 및 예매",
@@ -5275,28 +5231,6 @@
    ],
    "found": "2026-12-11T13:25:29.661554+09:00"
   },
-  "interpark:26017742": {
-   "id": "26017742",
-   "title": "이반 피셔 ＆ 부다페스트 페스티벌 오케스트라 (2/27) 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017742",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T15:03:41.685367+09:00"
-  },
   "interpark:26017748": {
    "id": "26017748",
    "title": "［파이널콜］내 남친이 변했다 - 비지정석 연극 일정 및 예매",
@@ -5341,28 +5275,6 @@
    "reasons": [],
    "found": "2026-12-11T17:21:54.889077+09:00"
   },
-  "interpark:26017752": {
-   "id": "26017752",
-   "title": "인천시립교향악단 제453회 정기연주회 〈인천시향과 올해의 예술가〉 - 인천 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017752",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T17:21:56.290199+09:00"
-  },
   "interpark:26017753": {
    "id": "26017753",
    "title": "공백지 콘서트 일정 및 예매",
@@ -5386,28 +5298,6 @@
     "콘서트"
    ],
    "found": "2026-12-11T17:21:56.990873+09:00"
-  },
-  "interpark:26017754": {
-   "id": "26017754",
-   "title": "인천시립교향악단 제451회 정기연주회 〈2027 새해음악회〉 - 인천 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017754",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-11T17:21:57.691476+09:00"
   },
   "yes24:18952": {
    "id": "18952",
@@ -5562,28 +5452,6 @@
    ],
    "found": "2026-12-14T15:53:21.690473+09:00"
   },
-  "interpark:26017792": {
-   "id": "26017792",
-   "title": "인천시립교향악단 제459회 정기연주회 〈라흐마니노프와 차이콥스키〉 - 인천 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017792",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T15:53:23.091778+09:00"
-  },
   "melon:13496": {
    "id": "13496",
    "title": "HANBIN KIM 5th Solo Concert ‘Take Five’ : 롤링 32주년 기념공연 티켓 오픈 안내",
@@ -5701,30 +5569,6 @@
     "1인 2매"
    ],
    "found": "2026-12-14T20:25:04.129286+09:00"
-  },
-  "interpark:26017804": {
-   "id": "26017804",
-   "title": "뮤지컬 〈두 도시 이야기〉 - 대구 뮤지컬 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017804",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T15:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-14T20:25:04.830013+09:00"
   },
   "interpark:26017810": {
    "id": "26017810",
@@ -6102,28 +5946,6 @@
    ],
    "found": "2026-12-15T18:30:58.587908+09:00"
   },
-  "interpark:26017843": {
-   "id": "26017843",
-   "title": "인천시립교향악단 제452회 정기연주회 〈인천시향의 말러〉 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017843",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T15:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-15T18:30:59.288606+09:00"
-  },
   "interpark:26017845": {
    "id": "26017845",
    "title": "낭만주의 거장 〈말러(부활) ＆ 라흐마니노프〉 클래식 일정 및 예매",
@@ -6425,30 +6247,6 @@
     "단독판매"
    ],
    "found": "2026-12-16T10:55:30.432263+09:00"
-  },
-  "yes24:18993": {
-   "id": "18993",
-   "title": "D-2 2026.12.18(금) 15:00 뮤지컬 [앨런튜링] 혜공 전관 - 그래이공 DAY 티켓오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18993&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T15:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-16T10:55:33.233908+09:00"
   },
   "interpark:26017861": {
    "id": "26017861",
@@ -7351,30 +7149,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-17T12:06:10.990800+09:00"
-  },
-  "yes24:19002": {
-   "id": "19002",
-   "title": "D-1 2026.12.18(금) 15:00 2027 우리들의 발라드2 전국투어 콘서트 - 대전 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=19002&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T15:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-17T13:04:13.303570+09:00"
   },
   "interpark:26017894": {
    "id": "26017894",
