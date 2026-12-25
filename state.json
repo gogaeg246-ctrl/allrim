@@ -1278,8 +1278,8 @@
    "found": "2026-12-24T20:32:13.718070+09:00"
   }
  },
- "last_summary": "2026-12-24",
- "updated": "2026-12-25T08:56:15.782521+09:00",
+ "last_summary": "2026-12-25",
+ "updated": "2026-12-25T09:30:15.231473+09:00",
  "threshold": 6,
  "nol_last_id": 26018098,
  "all": {
@@ -5526,72 +5526,6 @@
    ],
    "found": "2026-12-12T00:05:09.178393+09:00"
   },
-  "interpark:26017765": {
-   "id": "26017765",
-   "title": "KCO 콩쿨 위너 리사이틀 시리즈 2 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017765",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T11:50:21.373783+09:00"
-  },
-  "interpark:26017766": {
-   "id": "26017766",
-   "title": "KCO 콩쿨 위너 콘서트 시리즈 2 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017766",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T11:50:22.074128+09:00"
-  },
-  "interpark:26017767": {
-   "id": "26017767",
-   "title": "KCO 콩쿨 위너 콘서트 시리즈 1 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017767",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T11:50:22.774483+09:00"
-  },
   "interpark:26017768": {
    "id": "26017768",
    "title": "김대연 첼로 리사이틀 클래식 일정 및 예매",
@@ -5609,28 +5543,6 @@
    "reasons": [],
    "found": "2026-12-14T11:50:23.474951+09:00"
   },
-  "interpark:26017769": {
-   "id": "26017769",
-   "title": "KCO 콩쿨 위너 리사이틀 1 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017769",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "일반 예매",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T11:50:24.175329+09:00"
-  },
   "interpark:26017772": {
    "id": "26017772",
    "title": "해설이 있는 클래식 음악회 클래식 일정 및 예매",
@@ -5647,28 +5559,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-14T11:50:26.276792+09:00"
-  },
-  "interpark:26017773": {
-   "id": "26017773",
-   "title": "소프라노 허나영 독창회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017773",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-14T11:50:26.977248+09:00"
   },
   "interpark:26017779": {
    "id": "26017779",
@@ -6068,30 +5958,6 @@
    "reasons": [],
    "found": "2026-12-15T14:06:40.655758+09:00"
   },
-  "interpark:26017817": {
-   "id": "26017817",
-   "title": "(2027년 겨울특선 명작 가족뮤지컬) 미녀와야수 - 전주 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017817",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-15T14:06:41.356494+09:00"
-  },
   "interpark:26017819": {
    "id": "26017819",
    "title": "베토벤 오디세이 IV : 합창 클래식 일정 및 예매",
@@ -6183,54 +6049,6 @@
     "뮤지컬"
    ],
    "found": "2026-12-15T14:06:44.159397+09:00"
-  },
-  "interpark:26017825": {
-   "id": "26017825",
-   "title": "2027 연극 미안해아빠 (광주) 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017825",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-15T14:06:44.860038+09:00"
-  },
-  "interpark:26017827": {
-   "id": "26017827",
-   "title": "〈연극 사랑해엄마-남도일보 창사 30주년 기념 공연〉 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017827",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-15T14:06:45.560722+09:00"
   },
   "melon:13504": {
    "id": "13504",
@@ -6422,30 +6240,6 @@
    ],
    "found": "2026-12-15T16:07:36.483218+09:00"
   },
-  "interpark:26017837": {
-   "id": "26017837",
-   "title": "베스트셀러 어린이뮤지컬 〈콧구멍을 후비면〉 - 광명 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017837",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-15T16:07:37.183714+09:00"
-  },
   "interpark:26017838": {
    "id": "26017838",
    "title": "춤추는 발레 FESTA 〈백조의호수〉＆〈호두까기인형〉 - 2027 수원 OPEN 클래식 일정 및 예매",
@@ -6467,30 +6261,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-15T18:30:57.186451+09:00"
-  },
-  "interpark:26017839": {
-   "id": "26017839",
-   "title": "짐 아비뇽 특별展 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017839",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-15T18:30:57.887160+09:00"
   },
   "interpark:26017840": {
    "id": "26017840",
@@ -6537,30 +6307,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-15T18:30:59.288606+09:00"
-  },
-  "interpark:26017844": {
-   "id": "26017844",
-   "title": "［전관객참여형마술］ 45만 유튜브 진심을 전하는 마술사 〈마술학교〉 - 충남 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017844",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-15T18:30:59.989169+09:00"
   },
   "interpark:26017845": {
    "id": "26017845",
@@ -7241,30 +6987,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-16T14:05:33.988858+09:00"
-  },
-  "interpark:26017867": {
-   "id": "26017867",
-   "title": "2027 연극 미안해아빠 (울산) 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017867",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-18T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-16T15:03:48.749780+09:00"
   },
   "interpark:26017868": {
    "id": "26017868",
