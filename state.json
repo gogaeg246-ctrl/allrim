@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66901,
+ "ticketlink_last_id": 66902,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1141,7 +1141,8 @@
   "interpark:26018097",
   "interpark:26018098",
   "melon:13552",
-  "melon:13553"
+  "melon:13553",
+  "ticketlink:66902"
  ],
  "hot": {
   "melon:2201": {
@@ -1239,7 +1240,7 @@
   }
  },
  "last_summary": "2026-12-26",
- "updated": "2026-12-26T11:28:53.336713+09:00",
+ "updated": "2026-12-26T17:56:56.040873+09:00",
  "threshold": 6,
  "nol_last_id": 26018098,
  "all": {
@@ -12485,6 +12486,25 @@
     "대형 공연장"
    ],
    "found": "2026-12-24T20:32:13.718070+09:00"
+  },
+  "ticketlink:66902": {
+   "id": "66902",
+   "title": "[단독판매] 나는 어디에서 왔고, 어디로 가는가? (광주)​ 티켓오픈 안내",
+   "url": "https://www.ticketlink.co.kr/help/notice/66902",
+   "source": "ticketlink",
+   "times": [],
+   "venue": "",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": true,
+   "rank": null,
+   "score": 1,
+   "reasons": [
+    "단독판매"
+   ],
+   "found": "2026-12-26T17:56:56.040826+09:00"
   }
  },
  "rescan_v2": true
