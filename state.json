@@ -1,5 +1,5 @@
 {
- "ticketlink_last_id": 66910,
+ "ticketlink_last_id": 66970,
  "seen": [
   "interpark:55119",
   "interpark:55121",
@@ -1191,7 +1191,10 @@
   "ticketlink:66908",
   "ticketlink:66910",
   "yes24:19035",
-  "yes24:19033"
+  "yes24:19033",
+  "melon:13559",
+  "melon:13560",
+  "melon:13561"
  ],
  "hot": {
   "melon:2201": {
@@ -1289,7 +1292,7 @@
   }
  },
  "last_summary": "2026-12-28",
- "updated": "2026-12-28T17:25:33.329436+09:00",
+ "updated": "2026-12-29T04:17:28.774882+09:00",
  "threshold": 6,
  "nol_last_id": 26018147,
  "all": {
@@ -5288,30 +5291,6 @@
    ],
    "found": "2026-12-14T15:53:21.690473+09:00"
   },
-  "melon:13496": {
-   "id": "13496",
-   "title": "HANBIN KIM 5th Solo Concert ‘Take Five’ : 롤링 32주년 기념공연 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13496",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-21T20:00:00+09:00"
-    ]
-   ],
-   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
-   "limit": null,
-   "views": 106,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-14T15:53:26.705754+09:00"
-  },
   "interpark:26017797": {
    "id": "26017797",
    "title": "막스 리히터 × 율리아 마르 〈슬립: 극장에서의 하룻밤〉 콘서트 일정 및 예매",
@@ -5357,30 +5336,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-14T18:24:30.051965+09:00"
-  },
-  "melon:13499": {
-   "id": "13499",
-   "title": "KOLLECTIVE, SEOUL 2027 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13499",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-21T20:00:00+09:00"
-    ]
-   ],
-   "venue": "올림픽공원 올림픽홀",
-   "limit": 4,
-   "views": 558,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "대형 공연장"
-   ],
-   "found": "2026-12-14T18:24:32.705126+09:00"
   },
   "interpark:26017803": {
    "id": "26017803",
@@ -8290,30 +8245,6 @@
     "1인 2매"
    ],
    "found": "2026-12-21T11:06:00.623523+09:00"
-  },
-  "yes24:19007": {
-   "id": "19007",
-   "title": "Today 2026.12.21(월) 18:00 2027 NEW FAN MEETING NEW Chapter [EP.1 Prologue] 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=19007&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-21T18:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "팬미팅"
-   ],
-   "found": "2026-12-21T11:06:01.323876+09:00"
   },
   "yes24:19009": {
    "id": "19009",
@@ -13058,6 +12989,74 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-28T17:25:33.329389+09:00"
+  },
+  "melon:13559": {
+   "id": "13559",
+   "title": "컬러풀 스테이지 #26 아저미, E:ON (이온), 오아베 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13559",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-29T19:00:00+09:00"
+    ]
+   ],
+   "venue": "아지토 라이브홀",
+   "limit": null,
+   "views": 242,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-29T04:17:26.948500+09:00"
+  },
+  "melon:13560": {
+   "id": "13560",
+   "title": "V : WAVE [ 브이 : 웨이브 ] 1st Virtual & Sub culture after Party 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13560",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-30T20:00:00+09:00"
+    ]
+   ],
+   "venue": "BRST STUDIO 서울 마포구 와우산로18길 30 지1층",
+   "limit": null,
+   "views": 215,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-29T04:17:27.868219+09:00"
+  },
+  "melon:13561": {
+   "id": "13561",
+   "title": "KESSOKUBAND ASIA TOUR 2027 “To Asia.” 추가 좌석 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13561",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-04T20:00:00+09:00"
+    ]
+   ],
+   "venue": "KINTEX Hall 1, 2",
+   "limit": 3,
+   "views": 276,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-29T04:17:28.774839+09:00"
   }
  },
  "rescan_v2": true
