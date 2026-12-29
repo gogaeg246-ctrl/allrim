@@ -1233,7 +1233,11 @@
   "yes24:19031",
   "yes24:19038",
   "yes24:19044",
-  "yes24:19022"
+  "yes24:19022",
+  "melon:13566",
+  "melon:13567",
+  "melon:13564",
+  "melon:13563"
  ],
  "hot": {
   "melon:2201": {
@@ -1331,7 +1335,7 @@
   }
  },
  "last_summary": "2026-12-29",
- "updated": "2026-12-29T19:09:46.334552+09:00",
+ "updated": "2026-12-30T03:11:08.530622+09:00",
  "threshold": 6,
  "nol_last_id": 26018199,
  "all": {
@@ -3829,30 +3833,6 @@
    "reasons": [],
    "found": "2026-12-15T14:06:42.758019+09:00"
   },
-  "melon:13503": {
-   "id": "13503",
-   "title": "히미츠 단독 콘서트 ‘HAPPY NEW DISCO’ : 롤링 32주년 기념공연 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13503",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-22T20:00:00+09:00"
-    ]
-   ],
-   "venue": "롤링홀 (서울시 마포구 어울마당로 35, 신보빌딩 B1)",
-   "limit": null,
-   "views": 79,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-15T14:06:48.261200+09:00"
-  },
   "interpark:26017833": {
    "id": "26017833",
    "title": "살아가기에 알맞은 서식지 연극 일정 및 예매",
@@ -4817,30 +4797,6 @@
    "reasons": [],
    "found": "2026-12-17T18:13:00.534085+09:00"
   },
-  "melon:13523": {
-   "id": "13523",
-   "title": "다다다 단독 공연 ‘Freddie Extended ver. 살아있음을 느끼는 순간’ 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13523",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-22T20:00:00+09:00"
-    ]
-   ],
-   "venue": "KT&G 상상마당 춘천 아트센터 사운드홀",
-   "limit": null,
-   "views": 12,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-17T18:13:04.700183+09:00"
-  },
   "melon:13522": {
    "id": "13522",
    "title": "3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR -SEOUL- 티켓 오픈 안내",
@@ -5077,30 +5033,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-18T11:10:22.027791+09:00"
-  },
-  "yes24:18998": {
-   "id": "18998",
-   "title": "D-4 2026.12.22(화) 20:00 김용빈 전국투어 콘서트 ‘동행’ in 부산 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=18998&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-22T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-18T11:10:26.229948+09:00"
   },
   "yes24:18988": {
    "id": "18988",
@@ -6021,30 +5953,6 @@
    ],
    "found": "2026-12-21T11:06:00.623523+09:00"
   },
-  "yes24:19010": {
-   "id": "19010",
-   "title": "D-1 2026.12.22(화) 20:00 777 Festival vol.7 티켓 오픈 안내 단독",
-   "url": "https://ticket.yes24.com/Notice#id=19010&Gcode=009_208_001",
-   "source": "yes24",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-22T20:00:00+09:00"
-    ]
-   ],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-21T11:06:03.425034+09:00"
-  },
   "interpark:26017967": {
    "id": "26017967",
    "title": "쉿! 연극 일정 및 예매",
@@ -6114,28 +6022,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-21T12:13:54.848595+09:00"
-  },
-  "melon:13529": {
-   "id": "13529",
-   "title": "UNBUTTON 2027 : 87DANCE 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13529",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-22T20:00:00+09:00"
-    ]
-   ],
-   "venue": "KT&G 상상마당 홍대 라이브홀",
-   "limit": null,
-   "views": 72,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-21T12:13:56.699366+09:00"
   },
   "ticketlink:66859": {
    "id": "66859",
@@ -11686,6 +11572,102 @@
     "콘서트"
    ],
    "found": "2026-12-29T19:09:46.334505+09:00"
+  },
+  "melon:13566": {
+   "id": "13566",
+   "title": "숲세권 라이브 : 임지수 단독 공연 〈Thank you〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13566",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2026-12-31T20:00:00+09:00"
+    ]
+   ],
+   "venue": "",
+   "limit": null,
+   "views": 392,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-30T03:11:05.942321+09:00"
+  },
+  "melon:13567": {
+   "id": "13567",
+   "title": "TONE STUDIO LIVE 〈우륵과 풍각쟁이들〉 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13567",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-05T20:00:00+09:00"
+    ]
+   ],
+   "venue": "톤스튜디오 서울",
+   "limit": null,
+   "views": 279,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-30T03:11:06.805053+09:00"
+  },
+  "melon:13564": {
+   "id": "13564",
+   "title": "먼데이프로젝트 시즌10 [FLEET 단독 콘서트 : Now here! 마리너 공개 모집] 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13564",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-06T20:00:00+09:00"
+    ]
+   ],
+   "venue": "공상온도",
+   "limit": null,
+   "views": 381,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-30T03:11:07.660304+09:00"
+  },
+  "melon:13563": {
+   "id": "13563",
+   "title": "먼데이프로젝트 시즌10 : 에로틱웜즈익스히비션 단독 콘서트 [Worms’ Race] 티켓 오픈 안내",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13563",
+   "source": "melon",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-06T20:00:00+09:00"
+    ]
+   ],
+   "venue": "살롱문보우",
+   "limit": null,
+   "views": 392,
+   "likes": null,
+   "genre": "콘서트",
+   "exclusive": false,
+   "rank": null,
+   "score": 2,
+   "reasons": [
+    "콘서트"
+   ],
+   "found": "2026-12-30T03:11:08.530576+09:00"
   }
  },
  "rescan_v2": true
