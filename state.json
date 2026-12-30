@@ -1386,7 +1386,7 @@
   }
  },
  "last_summary": "2026-12-30",
- "updated": "2026-12-30T20:24:16.015377+09:00",
+ "updated": "2026-12-31T03:40:03.477866+09:00",
  "threshold": 6,
  "nol_last_id": 26018242,
  "all": {
@@ -3284,35 +3284,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-11T11:37:26.527197+09:00"
-  },
-  "melon:13479": {
-   "id": "13479",
-   "title": "ARTBEAT 1ST FAN CONCERT 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13479",
-   "source": "melon",
-   "times": [
-    [
-     "선예매",
-     "2026-12-17T17:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-24T00:00:00+09:00"
-    ]
-   ],
-   "venue": "송해아트홀",
-   "limit": null,
-   "views": 33,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 5,
-   "reasons": [
-    "선예매",
-    "콘서트"
-   ],
-   "found": "2026-12-11T13:25:29.661554+09:00"
   },
   "yes24:18952": {
    "id": "18952",
@@ -6087,30 +6058,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-22T15:36:16.263047+09:00"
-  },
-  "interpark:26018023": {
-   "id": "26018023",
-   "title": "［연말 특별 할인 25%］ 모네 서거 100주년 〈MONET 100: 시대를 읽는 감각의 계보〉 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26018023",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-24T00:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-22T15:36:16.963703+09:00"
   },
   "interpark:26018024": {
    "id": "26018024",
