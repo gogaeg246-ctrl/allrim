@@ -1288,30 +1288,10 @@
   "melon:13577",
   "melon:13575",
   "melon:13574",
-  "melon:13573"
+  "melon:13573",
+  "interpark:26018243"
  ],
  "hot": {
-  "melon:2201": {
-   "id": "2201",
-   "title": "[오픈일변경] 2018－19 BUZZ Live CONCERT ‘Thank You’ 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=2201",
-   "source": "melon",
-   "times": [],
-   "venue": "",
-   "limit": 1,
-   "views": 19325,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 6,
-   "reasons": [
-    "1인 1매",
-    "콘서트",
-    "조회 19,325"
-   ],
-   "found": "2026-12-01T04:55:09.515143+09:00"
-  },
   "melon:13505": {
    "id": "13505",
    "title": "2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN SEOUL 티켓 오픈 안내",
@@ -1385,10 +1365,10 @@
    "found": "2026-12-24T20:32:13.718070+09:00"
   }
  },
- "last_summary": "2026-12-30",
- "updated": "2026-12-31T03:40:03.477866+09:00",
+ "last_summary": "2026-12-31",
+ "updated": "2026-12-31T09:13:05.174832+09:00",
  "threshold": 6,
- "nol_last_id": 26018242,
+ "nol_last_id": 26018243,
  "all": {
   "interpark:26017135": {
    "id": "26017135",
@@ -1543,125 +1523,6 @@
     "콘서트"
    ],
    "found": "2026-11-29T18:22:17.794159+09:00"
-  },
-  "melon:2122": {
-   "id": "2122",
-   "title": "2018 어반자카파 전국투어 ‘겨울’ 전국투어 일정 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=2122",
-   "source": "melon",
-   "times": [],
-   "venue": "",
-   "limit": null,
-   "views": 11695,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 4,
-   "reasons": [
-    "콘서트",
-    "조회 11,695"
-   ],
-   "found": "2026-12-01T04:55:07.755876+09:00"
-  },
-  "melon:1626": {
-   "id": "1626",
-   "title": "2018 이선희 콘서트 〈Climax〉 전국투어 공연 일정 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=1626",
-   "source": "melon",
-   "times": [],
-   "venue": "",
-   "limit": null,
-   "views": 17173,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 4,
-   "reasons": [
-    "콘서트",
-    "조회 17,173"
-   ],
-   "found": "2026-12-01T04:55:08.620380+09:00"
-  },
-  "melon:2201": {
-   "id": "2201",
-   "title": "[오픈일변경] 2018－19 BUZZ Live CONCERT ‘Thank You’ 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=2201",
-   "source": "melon",
-   "times": [],
-   "venue": "",
-   "limit": 1,
-   "views": 19325,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 6,
-   "reasons": [
-    "1인 1매",
-    "콘서트",
-    "조회 19,325"
-   ],
-   "found": "2026-12-01T04:55:09.515143+09:00"
-  },
-  "melon:2827": {
-   "id": "2827",
-   "title": "슈퍼루키：좋은콘서트＃2 전국투어 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=2827",
-   "source": "melon",
-   "times": [],
-   "venue": "",
-   "limit": null,
-   "views": 11236,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 4,
-   "reasons": [
-    "콘서트",
-    "조회 11,236"
-   ],
-   "found": "2026-12-01T04:55:10.383398+09:00"
-  },
-  "melon:3013": {
-   "id": "3013",
-   "title": "［오픈변경］뮤직왕딩고 LIVE 얼리버드 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=3013",
-   "source": "melon",
-   "times": [],
-   "venue": "올림픽공원 SK올림픽핸드볼경기장",
-   "limit": null,
-   "views": 6646,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-01T04:55:11.269951+09:00"
-  },
-  "melon:4154": {
-   "id": "4154",
-   "title": "［광주］번개맨 뮤지컬 〈검은 번개맨의 정체는？〉 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=4154",
-   "source": "melon",
-   "times": [],
-   "venue": "광주문화예술회관 대극장",
-   "limit": null,
-   "views": 1720,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-01T04:55:12.134561+09:00"
   },
   "interpark:26017327": {
    "id": "26017327",
@@ -4011,35 +3872,6 @@
    ],
    "found": "2026-12-17T11:10:53.388632+09:00"
   },
-  "melon:13517": {
-   "id": "13517",
-   "title": "2027 AHN HYO SEOP FANMEETING 〈In Orbit〉 in SEOUL 티켓 오픈 안내",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13517",
-   "source": "melon",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-23T20:00:00+09:00"
-    ],
-    [
-     "일반예매",
-     "2026-12-24T09:00:00+09:00"
-    ]
-   ],
-   "venue": "세종대학교 대양홀",
-   "limit": 2,
-   "views": 427,
-   "likes": null,
-   "genre": "팬미팅",
-   "exclusive": false,
-   "rank": null,
-   "score": 4,
-   "reasons": [
-    "1인 2매",
-    "팬미팅"
-   ],
-   "found": "2026-12-17T12:06:08.387370+09:00"
-  },
   "ticketlink:66834": {
    "id": "66834",
    "title": "(2027년 겨울특선 명작 가족뮤지컬) 미녀와야수 -전주 티켓오픈 안내",
@@ -4640,30 +4472,6 @@
    ],
    "found": "2026-12-21T09:51:11.639547+09:00"
   },
-  "interpark:26017954": {
-   "id": "26017954",
-   "title": "우리들합창단 제2회 정연주회 - 성남 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017954",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-24T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": 2,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "1인 2매"
-   ],
-   "found": "2026-12-21T09:51:12.339939+09:00"
-  },
   "interpark:26017955": {
    "id": "26017955",
    "title": "시나브로 가슴에 〈영(永)〉 - 2026 창작산실 올해의 신작 무용 무용 일정 및 예매",
@@ -4888,30 +4696,6 @@
    "score": 0,
    "reasons": [],
    "found": "2026-12-21T11:05:56.523141+09:00"
-  },
-  "interpark:26017966": {
-   "id": "26017966",
-   "title": "［2027 서울］아라리오뮤지엄 인 스페이스 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017966",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-24T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-21T11:05:57.923978+09:00"
   },
   "ticketlink:66856": {
    "id": "66856",
@@ -5170,30 +4954,6 @@
    "reasons": [],
    "found": "2026-12-21T15:20:52.750676+09:00"
   },
-  "interpark:26017980": {
-   "id": "26017980",
-   "title": "2027 겨울방학 체험전 브레드이발소 : 미래놀이터 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017980",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-24T09:00:00+09:00"
-    ]
-   ],
-   "venue": "아트랑",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-21T15:20:53.451175+09:00"
-  },
   "interpark:26017982": {
    "id": "26017982",
    "title": "까를로의 피노키오 여행 - 전주 아동/가족 일정 및 예매",
@@ -5217,28 +4977,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-21T16:53:42.313962+09:00"
-  },
-  "interpark:26017985": {
-   "id": "26017985",
-   "title": "심승엽 귀국 피아노 독주회 클래식 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017985",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-24T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [],
-   "found": "2026-12-21T17:46:00.917406+09:00"
   },
   "interpark:26017986": {
    "id": "26017986",
@@ -6012,30 +5750,6 @@
     "제외 키워드"
    ],
    "found": "2026-12-22T14:36:14.847258+09:00"
-  },
-  "interpark:26018020": {
-   "id": "26018020",
-   "title": "［얼리버드］ 우연히 웨스 앤더슨 부산전 전시/행사 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26018020",
-   "source": "interpark",
-   "times": [
-    [
-     "일반예매",
-     "2026-12-24T09:00:00+09:00"
-    ]
-   ],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-22T14:36:15.547752+09:00"
   },
   "interpark:26018021": {
    "id": "26018021",
@@ -11703,6 +11417,28 @@
     "선예매"
    ],
    "found": "2026-12-30T20:24:16.015351+09:00"
+  },
+  "interpark:26018243": {
+   "id": "26018243",
+   "title": "이영신 피아노 독주회 - 성남 클래식 일정 및 예매",
+   "url": "https://nol.yanolja.com/ticket/products/26018243",
+   "source": "interpark",
+   "times": [
+    [
+     "일반예매",
+     "2027-01-05T10:00:00+09:00"
+    ]
+   ],
+   "venue": "리뷰",
+   "limit": null,
+   "views": null,
+   "likes": null,
+   "genre": "기타",
+   "exclusive": false,
+   "rank": null,
+   "score": 0,
+   "reasons": [],
+   "found": "2026-12-31T09:13:04.619890+09:00"
   }
  },
  "rescan_v2": true
