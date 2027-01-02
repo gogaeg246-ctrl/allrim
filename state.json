@@ -1431,8 +1431,8 @@
    "found": "2026-12-31T15:58:25.616425+09:00"
   }
  },
- "last_summary": "2027-01-01",
- "updated": "2027-01-02T07:57:56.423372+09:00",
+ "last_summary": "2027-01-02",
+ "updated": "2027-01-02T12:04:37.471036+09:00",
  "threshold": 6,
  "nol_last_id": 26018264,
  "all": {
@@ -1589,141 +1589,6 @@
     "콘서트"
    ],
    "found": "2026-11-29T18:22:17.794159+09:00"
-  },
-  "interpark:26017433": {
-   "id": "26017433",
-   "title": "발레뮤지컬 〈호두까기 인형〉 무용 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017433",
-   "source": "interpark",
-   "times": [],
-   "venue": "리뷰",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-03T08:42:42.766917+09:00"
-  },
-  "interpark:26017435": {
-   "id": "26017435",
-   "title": "［클래시카우(Classicow)］ 숲속친구들 : The Little Forest Friends 아동/가족 일정 및 예매",
-   "url": "https://nol.yanolja.com/ticket/products/26017435",
-   "source": "interpark",
-   "times": [],
-   "venue": "부암아트센터 부암아트홀",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "기타",
-   "exclusive": false,
-   "rank": null,
-   "score": 0,
-   "reasons": [
-    "제외 키워드"
-   ],
-   "found": "2026-12-03T08:42:44.168233+09:00"
-  },
-  "ticketlink:66704": {
-   "id": "66704",
-   "title": "[이천] 가족뮤지컬 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66704",
-   "source": "ticketlink",
-   "times": [],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-03T08:42:45.015894+09:00"
-  },
-  "ticketlink:66705": {
-   "id": "66705",
-   "title": "뮤지컬 2차 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66705",
-   "source": "ticketlink",
-   "times": [],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": false,
-   "rank": null,
-   "score": 1,
-   "reasons": [
-    "뮤지컬"
-   ],
-   "found": "2026-12-03T10:45:43.647405+09:00"
-  },
-  "ticketlink:66706": {
-   "id": "66706",
-   "title": "[단독판매] 뮤지컬 리딩 쇼케이스 ​​ 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66706",
-   "source": "ticketlink",
-   "times": [],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": true,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "뮤지컬",
-    "단독판매"
-   ],
-   "found": "2026-12-03T10:45:44.522841+09:00"
-  },
-  "ticketlink:66708": {
-   "id": "66708",
-   "title": "2027 손태진 전국투어 콘서트 'Bon Voyage' - 성남 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66708",
-   "source": "ticketlink",
-   "times": [],
-   "venue": "성남아트센터 오페라하우스",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "콘서트",
-   "exclusive": false,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "콘서트"
-   ],
-   "found": "2026-12-03T10:45:45.393997+09:00"
-  },
-  "ticketlink:66709": {
-   "id": "66709",
-   "title": "[단독판매] [안동] 가족뮤지컬 ​ 티켓오픈 안내",
-   "url": "https://www.ticketlink.co.kr/help/notice/66709",
-   "source": "ticketlink",
-   "times": [],
-   "venue": "",
-   "limit": null,
-   "views": null,
-   "likes": null,
-   "genre": "뮤지컬",
-   "exclusive": true,
-   "rank": null,
-   "score": 2,
-   "reasons": [
-    "뮤지컬",
-    "단독판매"
-   ],
-   "found": "2026-12-03T10:45:46.272455+09:00"
   },
   "ticketlink:66710": {
    "id": "66710",
